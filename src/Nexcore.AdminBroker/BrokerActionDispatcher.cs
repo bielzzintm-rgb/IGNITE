@@ -48,7 +48,7 @@ public sealed class BrokerActionDispatcher
         {
             return Task.FromResult(new BrokerResponse(
                 true, "OK",
-                $"Ignite.AdminBroker v6.0.3 operacional ({BrokerConstants.AllowlistedOperations.Count} ops tipadas).",
+                $"Ignite.AdminBroker v6.0.4 operacional ({BrokerConstants.AllowlistedOperations.Count} ops tipadas).",
                 req.CorrelationId, null, DateTimeOffset.UtcNow, true));
         }
 

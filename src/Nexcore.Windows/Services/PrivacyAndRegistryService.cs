@@ -198,7 +198,7 @@ public sealed class PrivacyAndRegistryService
                 spec.Id,
                 UserPrivacyScope,
                 userSid: null,
-                providerVersion: "6.0.3",
+                providerVersion: "6.0.4",
                 existedBefore: existedBefore,
                 valueType: "REG_DWORD",
                 previousValue: prevPayload,

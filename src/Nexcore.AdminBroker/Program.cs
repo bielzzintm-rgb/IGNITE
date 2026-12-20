@@ -15,7 +15,7 @@ if (string.IsNullOrWhiteSpace(callerSid))
 
 if (args.Contains("--self-check", StringComparer.OrdinalIgnoreCase))
 {
-    Console.WriteLine($"IGNITE AdminBroker v6.0.3 | Protocol={BrokerConstants.ProtocolVersion} | AllowlistedOps={BrokerConstants.AllowlistedOperations.Count} | Mode=TypedVerifiedDispatch");
+    Console.WriteLine($"IGNITE AdminBroker v6.0.4 | Protocol={BrokerConstants.ProtocolVersion} | AllowlistedOps={BrokerConstants.AllowlistedOperations.Count} | Mode=TypedVerifiedDispatch");
     return 0;
 }
 

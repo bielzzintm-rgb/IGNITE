@@ -478,7 +478,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             : $"Diretório de dados IGNITE ativo em {BrandMigrationService.GetIgniteDataDirectory()}.";
 
         string elevLabel = inv.IsElevated ? "Administrador" : "Usuário padrão";
-        FooterStatusText = $"Nenhuma alteração acontece sem sua confirmação.  •  IGNITE v6.0.3  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
+        FooterStatusText = $"Nenhuma alteração acontece sem sua confirmação.  •  IGNITE v6.0.4  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
         RefreshAdvancedCapabilitySummary();
     }
 

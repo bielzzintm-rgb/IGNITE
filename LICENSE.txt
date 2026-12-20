@@ -1,4 +1,4 @@
-IGNITE (v6.0.3-dev) — Evolved from NEXCORE
+IGNITE (v6.0.4-dev) — Evolved from NEXCORE
 Copyright (c) 2026 IGNITE Contributors
 
 MIT License (Application Source Code)

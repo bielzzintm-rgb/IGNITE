@@ -137,8 +137,8 @@ public sealed class AppUpdaterService : IDisposable
         _journal = journal;
         _policy = policy ?? LoadChannelConfigFromAppDirectory();
         _currentBuild = currentBuild ?? new CurrentAppBuildInfo(
-            Version: "6.0.3",
-            Sequence: 7,
+            Version: "6.0.4",
+            Sequence: 8,
             Channel: string.IsNullOrWhiteSpace(_policy.Channel) ? "stable" : _policy.Channel,
             Rid: "win-x64",
             OsBuild: Environment.OSVersion.Version.Build,

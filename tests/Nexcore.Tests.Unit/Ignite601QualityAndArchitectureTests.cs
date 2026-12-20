@@ -342,6 +342,38 @@ public sealed class Ignite601QualityAndArchitectureTests
         Assert.Equal(10, PrivacyAndRegistryService.SafeUserPrivacyToggles.Count);
     }
 
+    [Fact]
+    public void V604_Windows11InstallerHardening_Manifests_NoRunTouchOnInstall_AndArtifactSigningReady()
+    {
+        string repoRoot = FindRepoRoot();
+
+        // 1. Inno Setup installer must NOT open HKCU\Run during installation (clean up strictly on uninstall)
+        //    and must support SignedUninstaller=yes for Windows 11 Smart App Control signed builds
+        string iss = File.ReadAllText(Path.Combine(repoRoot, "installer", "IGNITE.iss"));
+        Assert.DoesNotContain("[Registry]", iss, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("RegDeleteValue(HKEY_CURRENT_USER", iss, StringComparison.Ordinal);
+        Assert.Contains("SignedUninstaller=yes", iss, StringComparison.Ordinal);
+        Assert.Contains("SignTool={#SIGN_TOOL_NAME}", iss, StringComparison.Ordinal);
+
+        // 2. Both IGNITE.exe and Ignite.AdminBroker.exe must have explicit Win10/11 compatibility manifests (v6.0.4.0, asInvoker)
+        string desktopManifest = File.ReadAllText(Path.Combine(repoRoot, "src", "Nexcore.Desktop", "app.manifest"));
+        Assert.Contains("version=\"6.0.4.0\" name=\"IGNITE.Desktop\"", desktopManifest, StringComparison.Ordinal);
+        Assert.Contains("{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}", desktopManifest, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("level=\"asInvoker\"", desktopManifest, StringComparison.Ordinal);
+
+        string brokerManifest = File.ReadAllText(Path.Combine(repoRoot, "src", "Nexcore.AdminBroker", "app.manifest"));
+        Assert.Contains("version=\"6.0.4.0\" name=\"IGNITE.AdminBroker\"", brokerManifest, StringComparison.Ordinal);
+        Assert.Contains("{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}", brokerManifest, StringComparison.OrdinalIgnoreCase);
+        Assert.Contains("level=\"asInvoker\"", brokerManifest, StringComparison.Ordinal);
+
+        // 3. scripts/sign.ps1 must support Microsoft Artifact Signing (Trusted Signing) + BuildSignedInstaller stage
+        string signScript = File.ReadAllText(Path.Combine(repoRoot, "scripts", "sign.ps1"));
+        Assert.Contains("-ArtifactSigningMetadata", signScript, StringComparison.Ordinal);
+        Assert.Contains("Azure.CodeSigning.Dlib.dll", signScript, StringComparison.Ordinal);
+        Assert.Contains("http://timestamp.acs.microsoft.com", signScript, StringComparison.Ordinal);
+        Assert.Contains("BuildSignedInstaller", signScript, StringComparison.Ordinal);
+    }
+
     private static string FindRepoRoot()
     {
         var dir = new DirectoryInfo(AppContext.BaseDirectory);

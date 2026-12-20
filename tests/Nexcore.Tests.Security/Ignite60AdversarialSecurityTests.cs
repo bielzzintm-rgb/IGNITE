@@ -251,8 +251,8 @@ public sealed class Ignite60AdversarialSecurityTests
                 PinnedManifestKey = pubPem
             };
             using var updater = new AppUpdaterService(journal, policy);
-            Assert.Equal("6.0.3", updater.CurrentBuild.Version);
-            Assert.Equal(7, updater.CurrentBuild.Sequence);
+            Assert.Equal("6.0.4", updater.CurrentBuild.Version);
+            Assert.Equal(8, updater.CurrentBuild.Sequence);
 
             byte[] SignManifest(string version, int sequence, out string sigB64)
             {
@@ -281,18 +281,18 @@ public sealed class Ignite60AdversarialSecurityTests
             byte[] m55 = SignManifest("5.5.0", 3, out string s55);
             Assert.Equal("VERSION_NOT_NEWER", updater.EvaluateDownloadedManifestBytes(m55, s55, FixedNow).ReasonCode);
 
-            byte[] m602Old = SignManifest("6.0.2", 6, out string s602Old);
-            Assert.Equal("VERSION_NOT_NEWER", updater.EvaluateDownloadedManifestBytes(m602Old, s602Old, FixedNow).ReasonCode);
+            byte[] m603Old = SignManifest("6.0.3", 7, out string s603Old);
+            Assert.Equal("VERSION_NOT_NEWER", updater.EvaluateDownloadedManifestBytes(m603Old, s603Old, FixedNow).ReasonCode);
 
-            byte[] m60Same = SignManifest("6.0.3", 7, out string s60Same);
+            byte[] m60Same = SignManifest("6.0.4", 8, out string s60Same);
             var sameRes = updater.EvaluateDownloadedManifestBytes(m60Same, s60Same, FixedNow);
             Assert.False(sameRes.UpdateAvailable);
             Assert.Equal("UP_TO_DATE", sameRes.ReasonCode);
 
-            byte[] m61Replay = SignManifest("6.1.0", 7, out string s61Replay);
+            byte[] m61Replay = SignManifest("6.1.0", 8, out string s61Replay);
             Assert.Equal("SEQUENCE_REPLAY", updater.EvaluateDownloadedManifestBytes(m61Replay, s61Replay, FixedNow).ReasonCode);
 
-            byte[] m61Valid = SignManifest("6.1.0", 8, out string s61Valid);
+            byte[] m61Valid = SignManifest("6.1.0", 9, out string s61Valid);
             var okRes = updater.EvaluateDownloadedManifestBytes(m61Valid, s61Valid, FixedNow);
             Assert.True(okRes.UpdateAvailable);
             Assert.Equal("UPDATE_AVAILABLE", okRes.ReasonCode);

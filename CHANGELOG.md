@@ -1,5 +1,16 @@
 # CHANGELOG — IGNITE (anteriormente NEXCORE)
 
+## [6.0.4-dev] — 2026-12-20 (Endurecimento do Instalador para Windows 11, Manifestos e Microsoft Artifact Signing)
+
+### Correções e Melhorias de Compatibilidade Windows 11
+- **Remoção do acesso a `HKCU\...\Run` durante a instalação (`installer/IGNITE.iss`):** removida a seção `[Registry]` que abria `Software\Microsoft\Windows\CurrentVersion\Run` durante o setup (gatilho comum de falsos positivos heurísticos em antivírus); a limpeza da entrada opcional de inicialização agora ocorre estritamente na desinstalação via `RegDeleteValue`.
+- **Manifestos Windows 10/11 atualizados em ambos os executáveis:**
+  - `src/Nexcore.Desktop/app.manifest`: atualizado `assemblyIdentity` de `3.1.0.0` para `6.0.4.0` e adicionado `longPathAware=true`.
+  - `src/Nexcore.AdminBroker/app.manifest` (novo): identidade explícita `IGNITE.AdminBroker` (`6.0.4.0`), `level="asInvoker"`, `longPathAware=true` e GUID oficial de compatibilidade Windows 10/11 (`{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}`).
+- **Pipeline pronto para Windows 11 Smart App Control (`scripts/sign.ps1` + `installer/IGNITE.iss` + `docs/WINDOWS11_SIGNING_GUIDE.md`):**
+  - Suporte nativo ao **Microsoft Artifact Signing (antigo Azure Trusted Signing)** via `Azure.CodeSigning.Dlib.dll` + `timestamp.acs.microsoft.com`, além de certificados OV/EV locais.
+  - Suporte integrado ao `SignTool` + `SignedUninstaller=yes` no Inno Setup (`-Stage BuildSignedInstaller`), assinando `IGNITE.exe`, `Ignite.AdminBroker.exe`, `unins000.exe` e `IGNITE_Setup_x64.exe` em um único comando assim que o certificado público for conectado.
+
 ## [6.0.3-dev] — 2026-12-20 (Debloat Real: Copilot, Apps Inúteis e Privacidade/Telemetria HKCU Reversível)
 
 ### Melhorias e Correções (baseadas em Chris Titus WinUtil, Raphire Win11Debloat e Microsoft Learn)

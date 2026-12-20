@@ -4,6 +4,7 @@
     <TargetFramework>net10.0-windows</TargetFramework>
     <RootNamespace>Nexcore.AdminBroker</RootNamespace>
     <AssemblyName>Ignite.AdminBroker</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Nexcore.Core\Nexcore.Core.csproj" />
