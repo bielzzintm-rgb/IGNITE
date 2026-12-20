@@ -1,0 +1,112 @@
+{
+  "version": "3.1",
+  "primary": [
+    {
+      "title": "Início",
+      "modules": [
+        "F01"
+      ]
+    },
+    {
+      "title": "CPU",
+      "modules": [
+        "F02",
+        "F20"
+      ]
+    },
+    {
+      "title": "Desempenho",
+      "modules": [
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    {
+      "title": "Gaming",
+      "modules": [
+        "F13",
+        "F14",
+        "F15"
+      ]
+    },
+    {
+      "title": "Debloat",
+      "modules": [
+        "F06",
+        "F07",
+        "F08",
+        "F11"
+      ]
+    },
+    {
+      "title": "Aplicativos",
+      "modules": [
+        "F12"
+      ]
+    },
+    {
+      "title": "Drivers",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "title": "Sistema",
+      "modules": [
+        "F09",
+        "F10",
+        "F16"
+      ]
+    },
+    {
+      "title": "Recuperação",
+      "modules": [
+        "F17"
+      ]
+    }
+  ],
+  "footer": {
+    "title": "Configurações",
+    "modules": [
+      "F18"
+    ]
+  },
+  "gaming_children": [
+    "Perfis",
+    "Carga simultânea",
+    "Benchmark",
+    "Latência e rede"
+  ],
+  "advanced_default": "collapsed",
+  "quick_actions": [
+    "Otimizar agora",
+    "Abrir CPU",
+    "Debloat seletivo",
+    "Verificar drivers",
+    "Analisar processos",
+    "Limpeza",
+    "Desinstalar apps",
+    "Gaming + live",
+    "Recuperação"
+  ],
+  "cpu_children": [
+    "Visão geral CPU",
+    "Estacionamento",
+    "Energia",
+    "Overclock e tuning"
+  ],
+  "drivers_children": [
+    "Visão geral",
+    "Ausentes",
+    "Atualizações",
+    "Problemas",
+    "Histórico"
+  ],
+  "dashboard_excludes": [
+    "core parking map",
+    "core parking controls",
+    "energy controls",
+    "tuning controls"
+  ]
+}

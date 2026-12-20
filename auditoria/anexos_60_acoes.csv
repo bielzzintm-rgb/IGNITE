@@ -1,0 +1,23 @@
+origem,linhas_ou_evidencia,acao_observada,decisao_v60,motivo
+Windows10DebloaterGUI.ps1,16-32,Elevação UAC e ExecutionPolicy Bypass,BLOQUEAR_COMO_IMPLEMENTACAO,Não usar script com execução genérica ou elevação da UI
+Windows10DebloaterGUI.ps1,39-117,Lista de apps opcionais e preservados,REFERENCIA_PARA_CATALOGACAO,50/26 não significam serviços nem todas apps dispensáveis; recalcular conjunto pelo inventário
+Windows10DebloaterGUI.ps1,120-183,Consulta NonRemovable e fallback legado,ADAPTAR_NATIVO,Detectar suporte real e proteger dependências e identidade exata
+Windows10DebloaterGUI.ps1,186-205,Dot-sourcing de custom-lists.ps1 e regex unida,BLOQUEAR_COMO_IMPLEMENTACAO,Importação executável local e padrões não escapados
+Windows10DebloaterGUI.ps1,490-493,Transcript e ponto de restauração,ADAPTAR_NATIVO,Journal próprio e restore point apenas se disponível; não garante rollback
+Windows10DebloaterGUI.ps1,497-664,Checkbox de apps com whitelist/blocklist e inventário,ADAPTAR_NATIVO,Separar ações de apps e serviços; não marcar desconhecido automaticamente
+Windows10DebloaterGUI.ps1,667-681,Remove AppX local/provisionado/all users,CONDICIONAL,Somente pacote exato e escopo explícito; preservar dependências e recuperar quando possível
+Windows10DebloaterGUI.ps1,682-727,Remove all por complemento e serviços Store/DMW,BLOQUEAR,Não modificar serviços de Store ou MDM e não remover apps desconhecidos
+Windows10DebloaterGUI.ps1,732-773,Remove chaves HKCR ContractId recursivas,BLOQUEAR,Quebra registros de apps/protocolos e Xbox
+Windows10DebloaterGUI.ps1,775-879,Ajustes privacidade e sugestões / apagar CloudStore / tarefas,SEPARAR_CONDICIONAL,Preferências documentadas e específicas por build; não copiar política global ou tarefas
+Windows10DebloaterGUI.ps1,881-965,Reset layout Start/Menu e reiniciar Explorer,BLOQUEAR,Não apagar personalização nem finalizar shell para otimização
+Windows10DebloaterGUI.ps1,968-1073,Reversão por valores fixos e re-registro AppX,BLOQUEAR_COMO_ROLLBACK,Não restaura estado real e pode reverter política de terceiros
+Windows10DebloaterGUI.ps1,1074-1094 e 1128-1148,Cortana legado,CONDICIONAL,Somente quando suportado e separado da performance
+Windows10DebloaterGUI.ps1,1095-1127 e 1149-1182,Forçar associações PDF pelo registro,BLOQUEAR,Preservar escolha de aplicativo padrão
+Windows10DebloaterGUI.ps1,1183-1326,Desativar telemetria tarefas Xbox e serviços DiagTrack/dmwappushservice,BLOQUEAR_COMO_PRESET,Privacidade por controles suportados sem quebrar MDM/diagnóstico/serviços Xbox
+Windows10DebloaterGUI.ps1,1327-1369,Remover chaves AppX recursivamente,BLOQUEAR,Não operar em registros de apps fora de mecanismos oficiais
+Windows10DebloaterGUI.ps1,1370-1380,Desafixar todos itens Start,NAO_IMPORTAR,Pessoal e sem ganho comprovado
+Windows10DebloaterGUI.ps1,1382-1460,Remover OneDrive e mover/apagar arquivos,BLOQUEAR,Não mover/apagar dados pessoais; somente desinstalação oficial separada
+Windows10DebloaterGUI.ps1,1462-1467,Instalar .NET 3.5 via DISM,CONDICIONAL,Recurso opcional instalação/reparo explícito; fora do preset
+Windows10DebloaterGUI.ps1,1469-1485,Tema Windows,NAO_IMPORTAR,Temas Ignite já existem e não devem mudar o SO
+Pack Lite Xerife Tech.exe,PE32 x86 / diretório ZIP 15 entradas criptografadas,SFX AutoPlay Media Studio,QUARENTENA_DOCUMENTAL,Não executar ou distribuir payload; assinatura ausente no cabeçalho
+Pack Lite Xerife Tech.exe,win.bat; Win10.ps1; Win10.psm1; CompactOS.cmd,Arquivos candidatos de automação (nomes apenas),BLOQUEADO_SEM_FONTE,Não inferir operações por nome; solicitar fonte legível ou senha autorizada

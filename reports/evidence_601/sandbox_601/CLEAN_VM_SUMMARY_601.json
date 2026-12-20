@@ -1,0 +1,47 @@
+﻿{
+    "schema":  "ignite.clean_vm_sandbox.6.0.1.v1",
+    "started_utc":  "2026-12-19T23:02:15.8338643Z",
+    "os_caption":  "Microsoft Windows 11 Enterprise",
+    "os_build":  26100,
+    "dotnet_sdk_present":  false,
+    "checks":  {
+                   "01_fresh_install":  {
+                                            "forbidden_drivers":  0,
+                                            "pass":  true,
+                                            "file_version":  "6.0.1.0",
+                                            "exit_code":  0
+                                        },
+                   "02_broker_selfcheck":  {
+                                               "pass":  true,
+                                               "output":  "IGNITE AdminBroker v6.0.1 | Protocol=1 | AllowlistedOps=36 | Mode=TypedVerifiedDispatch"
+                                           },
+                   "03_compat_audit_offline":  {
+                                                   "exit_code":  0,
+                                                   "pass":  true
+                                               },
+                   "04_stress_optimize_100_vm":  {
+                                                     "preview_p95_ms":  2.495,
+                                                     "exit_code":  0,
+                                                     "failed_cycles":  0,
+                                                     "pass":  true,
+                                                     "passed_cycles":  100,
+                                                     "eventlog_crashes":  0,
+                                                     "execute_p95_ms":  1.57
+                                                 },
+                   "05_inplace_upgrade_preserves_db":  {
+                                                           "pass":  true,
+                                                           "journal_bytes_after":  196608,
+                                                           "journal_path":  "C:\\Users\\WDAGUtilityAccount\\AppData\\Local\\IGNITE\\recovery\\ignite_journal.db",
+                                                           "journal_bytes_before":  196608,
+                                                           "exit_code":  0
+                                                       },
+                   "06_clean_uninstall":  {
+                                              "user_data_preserved":  true,
+                                              "pass":  true,
+                                              "exe_removed":  true,
+                                              "exit_code":  0
+                                          }
+               },
+    "all_passed":  true,
+    "finished_utc":  "2026-12-19T23:04:14.3499666Z"
+}

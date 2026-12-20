@@ -1,0 +1,20 @@
+{
+  "type": "prototypes_only",
+  "new": [
+    "assets_60/00_atlas.png",
+    "assets_60/01_debloat_amplo.png",
+    "assets_60/02_debloat_compacto.png",
+    "assets_60/03_cpu_boost.png",
+    "assets_60/04_drivers_independentes.png",
+    "assets_60/05_sistema.png",
+    "assets_60/06_revisao_linguagem.png",
+    "assets_60/07_progresso.png"
+  ],
+  "inherited": [
+    "assets_55/",
+    "assets_rede_jogos/",
+    "assets/",
+    "baseline_4.0/assets/"
+  ],
+  "superseded": "6.0 prevails for debloat, resize/language, boost, independent drivers; all old screens are references only"
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "iGust Performance Tool/Aga.Controls.dll",
+    "size": 145920,
+    "kind": "0o100000",
+    "sha256": "830e520caf3e89dccaa3c12e3bfc992221c164f2319a2ba57e402499c24290e3",
+    "file": "000.bin"
+  },
+  {
+    "name": "iGust Performance Tool/Autoruns.exe",
+    "size": 1758240,
+    "kind": "0o100000",
+    "sha256": "f41051697b220757f3612ecd00749b952ce7bcaadd9dc782d79ef0338e45c3b6",
+    "file": "001.bin"
+  },
+  {
+    "name": "iGust Performance Tool/desktop.ini",
+    "size": 44,
+    "kind": "0o100000",
+    "sha256": "e84a7d82fe9741ae0b97585d0146c8cc1e3bafb2c7acdb00d11d664d0889841a",
+    "file": "002.bin"
+  },
+  {
+    "name": "iGust Performance Tool/DnsJumper.exe",
+    "size": 912304,
+    "kind": "0o100000",
+    "sha256": "6fe6bac71a82a58abcb06b0df4a836116543302efe6e076402fa518dfa455baa",
+    "file": "003.bin"
+  },
+  {
+    "name": "iGust Performance Tool/DnsJumper.ini",
+    "size": 8268,
+    "kind": "0o100000",
+    "sha256": "a34a3982b65cdef2a18f7846a407a2643d0565a91440ceca7cd83067c38b2d54",
+    "file": "004.bin"
+  },
+  {
+    "name": "iGust Performance Tool/EmptyStandbyList.exe",
+    "size": 139424,
+    "kind": "0o100000",
+    "sha256": "6d2b18f8a8ba787d3fa4c6e36ed6c7af66b10083ce555a21ec24b2ada3821cbe",
+    "file": "005.bin"
+  },
+  {
+    "name": "iGust Performance Tool/FilterKeysSetter.exe",
+    "size": 184320,
+    "kind": "0o100000",
+    "sha256": "1c838c8d8fff838cdb583cf76ff61c8002df9be7d617da6094175d4d78697023",
+    "file": "006.bin"
+  },
+  {
+    "name": "iGust Performance Tool/icon.ico",
+    "size": 38457,
+    "kind": "0o100000",
+    "sha256": "af647535b50bcaee01e202dc2707862157217b12557236f198adfc098e9d9d65",
+    "file": "007.bin"
+  },
+  {
+    "name": "iGust Performance Tool/iGust Performance Tool.bat",
+    "size": 120426,
+    "kind": "0o100000",
+    "sha256": "b518336307ceb69c793596f4864c2c7097ff20d8377ff7a85ae60c1eff32eb47",
+    "file": "008.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OpenHardwareMonitor.config",
+    "size": 16994,
+    "kind": "0o100000",
+    "sha256": "015aad8a04675c8055447dc572284dd2f81f49ebe4bbcfc7a72eae04816435c6",
+    "file": "009.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OpenHardwareMonitor.exe",
+    "size": 493568,
+    "kind": "0o100000",
+    "sha256": "ec767a74c5659a05bdb7ac10bd42c2ea6d44fa946286029b2866aed476ad83bc",
+    "file": "010.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OpenHardwareMonitorLib.dll",
+    "size": 311808,
+    "kind": "0o100000",
+    "sha256": "ef02b0991aac678052bb79dfdfd5bfa0b42b1f34b209e35819ba606909655f58",
+    "file": "011.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OpenHardwareMonitorLib.sys",
+    "size": 14544,
+    "kind": "0o100000",
+    "sha256": "11bd2c9f9e2397c9a16e0990e4ed2cf0679498fe0fd418a3dfdac60b5c160ee5",
+    "file": "012.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OxyPlot.dll",
+    "size": 305152,
+    "kind": "0o100000",
+    "sha256": "d3a00f3b9fbf82c4ee9fcf495a0fcc80f9f26711b4bb4fe15e0b769d47488b50",
+    "file": "013.bin"
+  },
+  {
+    "name": "iGust Performance Tool/OxyPlot.WindowsForms.dll",
+    "size": 21504,
+    "kind": "0o100000",
+    "sha256": "c92cfe4026ef2319c84aab392f274ebdeb135db85123ff0e44edf4a99b05c7d0",
+    "file": "014.bin"
+  },
+  {
+    "name": "iGust Performance Tool",
+    "size": 0,
+    "kind": "0o40000"
+  }
+]

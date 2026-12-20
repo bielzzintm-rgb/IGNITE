@@ -1,0 +1,21 @@
+id,module,criterion,status
+AC111,F26,Menu e cinco subabas preservam 25 módulos originais e header; status com fonte data e N/D,NOT_RUN
+AC112,F27,WSC identifica Defender e outro AV sem alterar política ou registrar IGNITE como antivírus,NOT_RUN
+AC113,F27,Scan rápido/completo/personalizado autorizado demonstra eventos correlacionados e efeito de política informado,NOT_RUN
+AC114,F27,Seleção local validada rejeita UNC/reparse e argumentos arbitrários,NOT_RUN
+AC115,F27,Definições atualizadas com readback versão/data; rede ausente ou política bloqueada não vira sucesso,NOT_RUN
+AC116,F27,Detecção EICAR oficial em VM isolada e histórico não confundem eventos antigos,NOT_RUN
+AC117,F27,Remediação oficial confirmada com escopo e estado pós-ação; não permitir restauração de ameaça,NOT_RUN
+AC118,F27,Offline só após confirmação e preflight WinRE/BitLocker; reconciliação reboot sem coleta de chave,NOT_RUN
+AC119,F28,SFC verifyonly e DISM CheckHealth/ScanHealth diferenciam diagnóstico de reparo sem falso sucesso,NOT_RUN
+AC120,F28,Fluxo RestoreHealth antes de SFC com readback; falha DISM não aprova reparo,NOT_RUN
+AC121,F28,Saída multilíngue logs CBS correlacionados e cancelamento seguro; sem kill de servicing,NOT_RUN
+AC122,F29,Inventário físico e sensores ausentes N/D; alerta de falha recomenda backup,NOT_RUN
+AC123,F29,CHKDSK NTFS scan e correção via método permitido somente escopo local e autorização separada,NOT_RUN
+AC124,F29,Preview/reutilização de F11 protege Downloads saves logs security Defender e reparse/hardlink escapes,NOT_RUN
+AC125,F29,Limpeza confirma itens e bytes efetivos; component store sem ResetBase; irreversível explícito,NOT_RUN
+AC126,F30,Fila evita concorrência de scan/servicing/update e operações pesadas em game/live/boot,NOT_RUN
+AC127,F30,Journal job reconcilia crash/reboot; progress real ou indeterminado e sem falso sucesso,NOT_RUN
+AC128,F26,IPC e broker rejeitam origem indevida replay parâmetros fora do catálogo; UAC cancelado sem mutação,NOT_RUN
+AC129,F26,Regressão AC01–110 e proteção residente intacta após Debloat/Gaming/privacidade; teste idle e jogo/live,NOT_RUN
+AC130,F26,Build e upgrade 4.0→5.1 assinatura e VM/hardware autorizados comprovados; auditoria final e logs,NOT_RUN

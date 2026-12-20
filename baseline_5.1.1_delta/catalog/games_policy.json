@@ -1,0 +1,33 @@
+{
+  "discovery": [
+    "supported_local_metadata",
+    "manual_verified_executable"
+  ],
+  "auto_profile_default": false,
+  "execution_engine": "gaming.rules.apply",
+  "allow_target": [
+    "Normal",
+    "AboveNormal"
+  ],
+  "allow_background": [
+    "Normal",
+    "BelowNormal"
+  ],
+  "no_ifeo": true,
+  "no_injection": true,
+  "no_anticheat_mutation": true,
+  "no_protected_process": true,
+  "no_kernel_driver": true,
+  "no_global_dns_or_power": true,
+  "proof": [
+    "identity",
+    "consent",
+    "capability",
+    "baseline",
+    "readback",
+    "cas_restore",
+    "benchmark",
+    "quality_live"
+  ],
+  "unknown": "observe_only"
+}

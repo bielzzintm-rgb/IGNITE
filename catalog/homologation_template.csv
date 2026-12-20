@@ -1,0 +1,2 @@
+case_id,commit,os_build,arch,hardware_id_or_sku,driver_version,provider_version,action_id,capability,policy,pre_state,post_state,rollback_status,thermal_limits_source,result,evidence
+EXAMPLE,,,,,,,,,,,,,,NOT_RUN,

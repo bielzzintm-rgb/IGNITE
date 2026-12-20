@@ -1,0 +1,13 @@
+# Auditoria de revisão 3.1 — análise documental e alterações
+## Mudanças implementadas na especificação (não no app)
+- Marca: NEXCORE → IGNITE, visual orbital roxo, novo catálogo de tokens e pranchas. Nome ainda sujeito a busca formal. Não alterar identidade de assinatura ou dado persistente cegamente. Nove áreas principais, Debloat e Drivers visíveis; F19/F20 adicionados e extensões F01/F02/F07. Preservados 18 módulos originais, IDs e critérios anteriores, revisados AC20/29/35. Novos AC41–AC76. Novo fluxo de ciclo express e atalhos.
+- CPU: corrige confusão entre núcleo físico, lógico, estacionado e ocioso; perfil de energia separado de overclock. Risco: política OEM, bateria, calor, grupos >64, competição Quick CPU/ISLC. Mitigação: cap, snapshot, perfil clonado, evidência A/B, bloqueio quando desconhecido. Runtime pendente.
+- Debloat: risco de remover apps/dependências e serviços essenciais, privacidade e controle corporativo; preservar segurança, permitir somente operações documentadas, prévia, escopo e confirmação. Candidatos desativados. Runtime pendente.
+- Drivers: risco alto de pacote incorreto/boot, rollback incompleto, origem/assinatura e política; WUA + SetupAPI, sem catálogo externo, atualização selecionada candidata com gates e reprodução de recuperação. Inicialmente inventário, scan oficial e encaminhamento. Runtime pendente.
+- Tuning: risco alto de dano/instabilidade e anti-cheat, diagnóstico + acesso ferramenta fabricante; sem mutadores e sem driver de kernel adicional. Etapa futura não homologada. Runtime pendente.
+- UX: mais informações visíveis sem 20 guias; estados honestos, toolbar, progresso real, reduced motion. Auditoria visual de pranchas não equivale a teste WPF. Os dados das imagens são ilustrativos ou N/D. Marca e nomes de executáveis são meta de migração, não artefatos já produzidos.
+## Evidências
+Curadoria documental de APIs Microsoft, fabricantes e projetos GitHub. Não houve revisão linha a linha de dependência/driver, execução de um EXE antigo, alteração do PC, compilação WPF, instalação de drivers, overclock ou benchmark real. A validação do kit é estática; ver validation/RESULTADO.md. O Antigravity deverá revisar o código existente, mapear AC aos testes, compilar e rodar em ambientes Windows, e auditar cada mudança pelo módulo. Nenhum AC do produto é PASS aqui.
+
+## Complemento normativo 3.1
+Docs/28–33 e catalog/navigation.json prevalecem: CPU e Aplicativos próprias, mapa/controle de estacionamento apenas CPU/Estacionamento; quatro temas, drivers ausentes distintos de ofertas, checklist granular. AC01–AC76. Nenhuma alteração privilegiada no host de desenvolvimento nem PASS sem evidência.

@@ -1,0 +1,77 @@
+{
+  "revision": "6.0-fontes",
+  "product_version": "6.0",
+  "purpose": "analysis_only",
+  "all_product_policies_preserved": true,
+  "attachments": {
+    "execute": false,
+    "redistribute": false,
+    "external_upload_without_authorization": false,
+    "checkout_into_product_repo": false,
+    "password_guessing": false,
+    "decrypt_without_authorized_password": false,
+    "execute_to_reveal": false,
+    "secret_in_logs": false,
+    "path_traversal_allowed": false,
+    "allowlist_only": true,
+    "max_entry_bytes": 2097152,
+    "max_total_bytes": 8388608,
+    "allowed_pack_text_entries": [
+      "AutoPlay/Docs/win.bat",
+      "AutoPlay/Docs/Win10.ps1",
+      "AutoPlay/Docs/Win10.psm1",
+      "AutoPlay/Docs/CompactOS.cmd"
+    ]
+  },
+  "youtube": {
+    "ids": [
+      "3CD-_-XQEfk",
+      "ss3zyXrv1NU",
+      "DWH3-pnRE1k",
+      "JFeSR2LWmsk",
+      "5REm6GPZRHk",
+      "GPZjUsXD5HU",
+      "r9f6yRrXZgk"
+    ],
+    "native_transcript_if_available": true,
+    "no_access_bypass": true,
+    "invent_metadata": false,
+    "require_observed_timestamps": true,
+    "technical_verification_required": true
+  },
+  "approval": {
+    "source_read_is_product_validation": false,
+    "blocked_sources_enable_actions": false,
+    "new_actions_require_scope_review": true,
+    "require_official_reference": true,
+    "require_compatibility_license_security_and_tests": true,
+    "runtime_dependencies_from_attachments": false
+  },
+  "baseline": {
+    "actions": 127,
+    "acceptance": 245,
+    "supplemental_source_gates": 17
+  },
+  "references": [
+    {
+      "url": "https://antigravity.google/docs/agent-settings/",
+      "status": "CONSULTED"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/15930243",
+      "status": "CONSULTED"
+    },
+    {
+      "url": "https://www.7-zip.org/",
+      "status": "CONSULTED"
+    },
+    {
+      "url": "https://learn.microsoft.com/pt-br/nuget/concepts/auditing-packages",
+      "status": "CONSULTED"
+    },
+    {
+      "url": "https://docs.python.org/3/library/zipfile.html",
+      "status": "CANDIDATE_VERIFY_LOCAL"
+    }
+  ]
+}

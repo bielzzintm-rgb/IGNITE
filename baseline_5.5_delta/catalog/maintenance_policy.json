@@ -1,0 +1,37 @@
+{
+  "heavy_lock": "machine_global",
+  "auto_boot": false,
+  "auto_one_click": false,
+  "block_on": [
+    "game",
+    "live",
+    "servicing",
+    "pending_reboot",
+    "low_space",
+    "thermals",
+    "physical_disk_failure",
+    "active_severe_infection",
+    "managed_policy_conflict"
+  ],
+  "repair_order": [
+    "preflight",
+    "DISM RestoreHealth",
+    "verify DISM",
+    "SFC scannow",
+    "recheck"
+  ],
+  "reuse": [
+    "storage.preview",
+    "storage.temp.confirmed",
+    "diagnostics.events"
+  ],
+  "prohibit": [
+    "ResetBase",
+    "forced_dismount",
+    "disable_security",
+    "kill_servicing",
+    "arbitrary_shell",
+    "manual_WinSxS_deletion"
+  ],
+  "progress": "measured_or_indeterminate"
+}

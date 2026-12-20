@@ -1,0 +1,2 @@
+# Prompt curto para iniciar
+Leia AGENTS.md e MASTER_PROMPT_IGNITE_4.0.md do novo kit. Abra o repositório real IGNITE, preserve C#/.NET 10 WPF e todos os módulos. Use apenas essa ordem ativa e consulte baseline_3.1 para requisitos anteriores. Audite dossiê, execute P0 -> P1 -> P2 por evidência, distribua Gemini/Claude/revisor conforme disponível e checkpoints, sem consumir cota extra sem autorização. Não apenas documente: implemente, compile e teste; resolva 110 AC, publique só com gates assinados. Se faltar recurso, declare BLOCKED e solicite exatamente o necessário. 

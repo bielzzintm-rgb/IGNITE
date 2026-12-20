@@ -1,0 +1,1 @@
+run_id,machine_id,cohort,game,game_build,os_build,cpu,gpu,ram_gb,driver,resolution,preset,condition,repeat,duration_s,frame_count,mean_fps,p95_ms,p99_ms,one_percent_low,capture_quality,collector_cpu,collector_ram_mb,status,evidence_path

@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "default": "deny_write",
+  "areas": [
+    {
+      "id": "mmcss",
+      "mode": "read_only",
+      "source_ids": [
+        "S04"
+      ]
+    },
+    {
+      "id": "diagnostic_preferences",
+      "mode": "read_only",
+      "source_ids": [
+        "S11"
+      ]
+    },
+    {
+      "id": "security_audit",
+      "mode": "read_only",
+      "source_ids": [
+        "S05"
+      ]
+    },
+    {
+      "id": "undocumented_tweaks",
+      "mode": "deny",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    {
+      "id": "app_local_preferences",
+      "mode": "candidate",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    {
+      "id": "svchost_grouping",
+      "mode": "read_only",
+      "source_ids": [
+        "S217"
+      ],
+      "key": "HKLM\\SYSTEM\\CurrentControlSet\\Control",
+      "value": "SvcHostSplitThresholdInKB",
+      "note": "read only; no write action in release catalog; experiment not implemented except isolated authorized research"
+    }
+  ],
+  "approved_write_keys": []
+}

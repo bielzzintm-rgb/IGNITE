@@ -1,0 +1,157 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T23:06:00Z",
+    "component": {
+      "type": "application",
+      "name": "IGNITE",
+      "version": "6.0.1-dev",
+      "licenses": [
+        {
+          "license": {
+            "name": "Proprietary / MIT-compatible components"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2bdfeca8734ffe1d448b7c545ca2aa61b175b71d2b7733a03d9846fbe48929e8"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "IGNITE.exe",
+      "version": "6.0.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2bdfeca8734ffe1d448b7c545ca2aa61b175b71d2b7733a03d9846fbe48929e8"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "Ignite.AdminBroker.exe",
+      "version": "6.0.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27bffe910b9cf91af74327ca4871af46c1bc48c5db68b613272d235caf1ecc1b"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "IGNITE_Setup_x64.exe",
+      "version": "6.0.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67d1106b4af6b644f7944a5c76cb9e36990cfbba38b78f9dfddea878ad92ad8b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "CommunityToolkit.Mvvm",
+      "version": "8.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Diagnostics.Tracing.TraceEvent",
+      "version": "3.1.16",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Management",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.ServiceProcess.ServiceController",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Diagnostics.PerformanceCounter",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Diagnostics.EventLog",
+      "version": "10.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# IGNITE 5.1 — instruções aos agentes
+Este kit complementa o projeto IGNITE 4.0 em andamento. Não começar do zero. Leia MASTER_PROMPT_IGNITE_5.1.md, docs/01–05 e catálogo ativo. A base histórica 4.0/3.1 preserva todos os contratos; a proposta 5.1 preliminar é apenas histórico, não tarefa. Prioridade: novo contrato 5.1 para Saúde, segurança e correções; base 4.0 para demais módulos.
+- Não alterar Windows real, executar scan/reparos, instalar pacote/driver ou iniciar OC sem autorização específica. Testar em VM descartável autorizada e hardware de teste. Sem desativar AV, Defender, WSC, firewall, Windows Update ou logs.
+- C#/.NET/WPF; preservar stack real e reportar conflito; app EXE + instalador verificável. Nada de stubs ou botões falsos. Engine ClamAV sob demanda independente, Defender opcional; cofre R2 separado; YARA-X/MSERT opcionais com gates. Não alegar realtime ou cura total.
+- Toda ação por catálogo tipado, capability/preflight/consent/log/readback; falha fechada. Nenhum scan/repair/isolamento/update no one-click ou boot. Priorize baixo impacto e não interromper jogo/live.
+- Aplique design tokens, telas e quatro temas; apenas uma nova área Saúde do PC. Animações leves e sons opcionais; reduzir motion, acessibilidade.
+- Rode validações, mantenha checkpoints e logs. Sem declarar aprovado sem evidência do código e Windows. Documente limitações e reteste após correção. Use auditoria separada se possível, Gemini sozinho em fases se não houver Claude. Não confunda modelos e linguagens.

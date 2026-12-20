@@ -1,0 +1,42 @@
+﻿{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": [
+    "https://api.nuget.org/v3/index.json"
+  ],
+  "projects": [
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Core/Nexcore.Core.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Recovery/Nexcore.Recovery.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Hardware/Nexcore.Hardware.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Monitor/Nexcore.Monitor.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Windows/Nexcore.Windows.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Benchmark/Nexcore.Benchmark.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.AdminBroker/Nexcore.AdminBroker.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/src/Nexcore.Desktop/Nexcore.Desktop.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/tests/Nexcore.Tests.Unit/Nexcore.Tests.Unit.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/tests/Nexcore.Tests.Integration/Nexcore.Tests.Integration.csproj"
+    },
+    {
+      "path": "D:/Antigravity Projetos/NEXCORE/tests/Nexcore.Tests.Security/Nexcore.Tests.Security.csproj"
+    }
+  ]
+}

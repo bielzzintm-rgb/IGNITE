@@ -1,0 +1,15 @@
+{
+  "configured": true,
+  "channel": "dev",
+  "github_repository": "bielzzintm-rgb/IGNITE",
+  "feed_url": "https://github.com/bielzzintm-rgb/IGNITE/releases/latest/download/manifest.json",
+  "pinned_manifest_key": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEoflU21sTrNPEnC0eij/RKSf3fofs\n6RInOT1YsZ5bPVHRta0aF4\u002BalSdS/sGRf7nduu9yt9zmboWMsJXe\u002BurrnA==\n-----END PUBLIC KEY-----",
+  "allowed_hosts": [
+    "github.com",
+    "objects.githubusercontent.com",
+    "release-assets.githubusercontent.com",
+    "raw.githubusercontent.com"
+  ],
+  "allow_unsigned_dev_installer": true,
+  "notes": "Canal configurado para GitHub Releases (bielzzintm-rgb/IGNITE) com chave p\u00FAblica ECDSA P-256 pinada."
+}

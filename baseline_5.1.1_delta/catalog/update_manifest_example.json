@@ -1,0 +1,16 @@
+{
+  "example_only": true,
+  "schema": 1,
+  "version": "4.0.0-dev",
+  "sequence": 0,
+  "channel": "dev",
+  "rid": "win-x64",
+  "min_os_build": null,
+  "issued_utc": null,
+  "expires_utc": null,
+  "asset_name": "IGNITE_Setup_x64.exe",
+  "asset_size": null,
+  "asset_sha256": null,
+  "asset_url": null,
+  "publisher_policy": null
+}

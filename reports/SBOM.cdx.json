@@ -1,0 +1,220 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:07d617d6-4518-4d10-9cdc-1f812abe748b",
+  "version": 2,
+  "metadata": {
+    "timestamp": "2026-12-18T05:50:00+00:00",
+    "component": {
+      "type": "application",
+      "name": "IGNITE",
+      "version": "3.1.0-dev",
+      "description": "IGNITE 3.1 (.NET 10 LTS / WPF / Driver-Free)"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "Microsoft.CodeCoverage",
+      "version": "17.13.0",
+      "purl": "pkg:nuget/Microsoft.CodeCoverage@17.13.0",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.NET.Test.Sdk",
+      "version": "17.13.0",
+      "purl": "pkg:nuget/Microsoft.NET.Test.Sdk@17.13.0",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.TestPlatform.ObjectModel",
+      "version": "17.13.0",
+      "purl": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@17.13.0",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.TestPlatform.TestHost",
+      "version": "17.13.0",
+      "purl": "pkg:nuget/Microsoft.TestPlatform.TestHost@17.13.0",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "Newtonsoft.Json",
+      "version": "13.0.1",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.1",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit",
+      "version": "2.9.3",
+      "purl": "pkg:nuget/xunit@2.9.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.abstractions",
+      "version": "2.0.3",
+      "purl": "pkg:nuget/xunit.abstractions@2.0.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.analyzers",
+      "version": "1.18.0",
+      "purl": "pkg:nuget/xunit.analyzers@1.18.0",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.assert",
+      "version": "2.9.3",
+      "purl": "pkg:nuget/xunit.assert@2.9.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.core",
+      "version": "2.9.3",
+      "purl": "pkg:nuget/xunit.core@2.9.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.extensibility.core",
+      "version": "2.9.3",
+      "purl": "pkg:nuget/xunit.extensibility.core@2.9.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.extensibility.execution",
+      "version": "2.9.3",
+      "purl": "pkg:nuget/xunit.extensibility.execution@2.9.3",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "xunit.runner.visualstudio",
+      "version": "3.0.2",
+      "purl": "pkg:nuget/xunit.runner.visualstudio@3.0.2",
+      "scope": "optional"
+    },
+    {
+      "type": "library",
+      "name": "CommunityToolkit.Mvvm",
+      "version": "8.4.0",
+      "purl": "pkg:nuget/CommunityToolkit.Mvvm@8.4.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Data.Sqlite",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Data.Sqlite.Core",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/Microsoft.Data.Sqlite.Core@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "SQLitePCLRaw.bundle_e_sqlite3",
+      "version": "2.1.11",
+      "purl": "pkg:nuget/SQLitePCLRaw.bundle_e_sqlite3@2.1.11",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "SQLitePCLRaw.core",
+      "version": "2.1.11",
+      "purl": "pkg:nuget/SQLitePCLRaw.core@2.1.11",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "SQLitePCLRaw.lib.e_sqlite3",
+      "version": "2.1.14",
+      "purl": "pkg:nuget/SQLitePCLRaw.lib.e_sqlite3@2.1.14",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "SQLitePCLRaw.provider.e_sqlite3",
+      "version": "2.1.11",
+      "purl": "pkg:nuget/SQLitePCLRaw.provider.e_sqlite3@2.1.11",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.CodeDom",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.CodeDom@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.Configuration.ConfigurationManager",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.Configuration.ConfigurationManager@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.Diagnostics.EventLog",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.Diagnostics.EventLog@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.Diagnostics.PerformanceCounter",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.Diagnostics.PerformanceCounter@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.Management",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.Management@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.Security.Cryptography.ProtectedData",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.Security.Cryptography.ProtectedData@10.0.0",
+      "scope": "required"
+    },
+    {
+      "type": "library",
+      "name": "System.ServiceProcess.ServiceController",
+      "version": "10.0.0",
+      "purl": "pkg:nuget/System.ServiceProcess.ServiceController@10.0.0",
+      "scope": "required"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+name: IGNITE Release & Update Feed (GitHub Releases)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versão SemVer (ex: 5.6.0)'
+        required: true
+        type: string
+      sequence:
+        description: 'Sequência monotônica inteira (ex: 4)'
+        required: true
+        type: string
+      channel:
+        description: 'Canal (dev ou stable)'
+        required: true
+        default: 'dev'
+        type: choice
+        options:
+          - dev
+          - stable
+
+permissions:
+  contents: write
+
+jobs:
+  build-sign-publish:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Determine release version & sequence
+        id: meta
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            $ver = "${{ inputs.version }}"
+            $seq = "${{ inputs.sequence }}"
+            $ch  = "${{ inputs.channel }}"
+            $tag = "v$ver"
+          } else {
+            $tag = "${{ github.ref_name }}"
+            $ver = $tag.TrimStart('v').Split('-')[0]
+            $seq = 5 + [int]"${{ github.run_number }}"
+            $ch  = if ($tag -match '-dev') { "dev" } else { "stable" }
+          }
+          echo "version=$ver" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          echo "sequence=$seq" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          echo "channel=$ch" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          echo "tag=$tag" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+
+      - name: Restore, Build & Test (Release -warnaserror)
+        shell: pwsh
+        run: |
+          dotnet restore Nexcore.sln
+          dotnet test Nexcore.sln -c Release -warnaserror --no-restore
+
+      - name: Publish win-x64 Self-Contained (IGNITE + AdminBroker)
+        shell: pwsh
+        run: |
+          dotnet publish src/Nexcore.AdminBroker/Nexcore.AdminBroker.csproj -c Release -r win-x64 --self-contained true -o artifacts/publish/win-x64
+          dotnet publish src/Nexcore.Desktop/Nexcore.Desktop.csproj -c Release -r win-x64 --self-contained true -o artifacts/publish/win-x64
+
+      - name: Compile Inno Setup x64 Installer
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y }
+          & $iscc "installer\IGNITE.iss"
+
+      - name: Optional Commercial Authenticode Signing
+        if: ${{ secrets.AUTHENTICODE_PFX_BASE64 != '' }}
+        shell: pwsh
+        env:
+          PFX_B64: ${{ secrets.AUTHENTICODE_PFX_BASE64 }}
+          PFX_PWD: ${{ secrets.AUTHENTICODE_PFX_PASSWORD }}
+        run: |
+          $pfxPath = "$env:RUNNER_TEMP\codesign.pfx"
+          [IO.File]::WriteAllBytes($pfxPath, [Convert]::FromBase64String($env:PFX_B64))
+          $signtool = (Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe" | Sort-Object FullName -Descending | Select-Object -First 1).FullName
+          & $signtool sign /f $pfxPath /p $env:PFX_PWD /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 artifacts\installer\IGNITE_Setup_x64.exe
+          Remove-Item -Force $pfxPath
+
+      - name: Generate & ECDSA-Sign manifest.json + manifest.json.sig
+        shell: pwsh
+        env:
+          IGNITE_MANIFEST_PRIVATE_KEY_PEM: ${{ secrets.IGNITE_MANIFEST_PRIVATE_KEY_PEM }}
+        run: |
+          dotnet run --project tools/Ignite.ReleasePublisher/Ignite.ReleasePublisher.csproj -c Release -- sign `
+            --installer artifacts/installer/IGNITE_Setup_x64.exe `
+            --version "${{ steps.meta.outputs.version }}" `
+            --sequence "${{ steps.meta.outputs.sequence }}" `
+            --channel "${{ steps.meta.outputs.channel }}" `
+            --repo "${{ github.repository }}" `
+            --tag "${{ steps.meta.outputs.tag }}" `
+            --private-key env:IGNITE_MANIFEST_PRIVATE_KEY_PEM `
+            --out-dir dist-release `
+            --notes "IGNITE ${{ steps.meta.outputs.version }} (${{ steps.meta.outputs.channel }}) — atualização verificada via GitHub Releases."
+          Copy-Item artifacts/installer/IGNITE_Setup_x64.exe dist-release/IGNITE_Setup_x64.exe
+          Get-FileHash dist-release/IGNITE_Setup_x64.exe, dist-release/manifest.json, dist-release/manifest.json.sig -Algorithm SHA256 | Out-File dist-release/SHA256SUMS.txt -Encoding utf8
+
+      - name: Publish GitHub Release (Official HTTPS Update Endpoint)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $tag = "${{ steps.meta.outputs.tag }}"
+          if (gh release view "$tag" 2>$null) {
+            gh release upload "$tag" `
+              dist-release/IGNITE_Setup_x64.exe `
+              dist-release/manifest.json `
+              dist-release/manifest.json.sig `
+              dist-release/SHA256SUMS.txt `
+              --clobber
+          } else {
+            gh release create "$tag" `
+              dist-release/IGNITE_Setup_x64.exe `
+              dist-release/manifest.json `
+              dist-release/manifest.json.sig `
+              dist-release/SHA256SUMS.txt `
+              --latest `
+              --title "IGNITE ${{ steps.meta.outputs.version }}" `
+              --notes "Release oficial de atualização IGNITE ${{ steps.meta.outputs.version }} (sequência ${{ steps.meta.outputs.sequence }}, canal ${{ steps.meta.outputs.channel }})."
+          }

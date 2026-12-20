@@ -1,0 +1,65 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- IGNITE 3.1 — Neutral Graphite Dark Theme (exact tokens from catalog/design_tokens.json) -->
+    <Color x:Key="BgColor">#111214</Color>
+    <Color x:Key="SidebarColor">#151618</Color>
+    <Color x:Key="SurfaceColor">#1B1D20</Color>
+    <Color x:Key="ElevatedColor">#26292D</Color>
+    <Color x:Key="HoverColor">#2F3338</Color>
+    <Color x:Key="BorderColor">#53575D</Color>
+    <Color x:Key="PrimaryColor">#E0E4E8</Color>
+    <Color x:Key="PrimaryHoverColor">#FFFFFF</Color>
+    <Color x:Key="ActionBgColor">#D6DAE0</Color>
+    <Color x:Key="ActionHoverColor">#FFFFFF</Color>
+    <Color x:Key="PrimaryPillBgColor">#34383D</Color>
+    <Color x:Key="PrimaryPillBorderColor">#7B828D</Color>
+    <Color x:Key="PrimaryOnAccentColor">#16181A</Color>
+    <Color x:Key="ActiveCardColor">#263A31</Color>
+    <Color x:Key="ActiveCardBorderColor">#73AF8A</Color>
+    <Color x:Key="MutedCardColor">#343032</Color>
+    <Color x:Key="MutedCardBorderColor">#9D886D</Color>
+    <Color x:Key="InfoColor">#E0E4E8</Color>
+    <Color x:Key="InfoPillBgColor">#26292D</Color>
+    <Color x:Key="TextColor">#F3F4F6</Color>
+    <Color x:Key="SecondaryTextColor">#E0E4E8</Color>
+    <Color x:Key="MutedTextColor">#B6BDC6</Color>
+    <Color x:Key="SuccessColor">#83D8A9</Color>
+    <Color x:Key="WarningColor">#F7CB7D</Color>
+    <Color x:Key="WarningPillBgColor">#343032</Color>
+    <Color x:Key="ErrorColor">#FF9A9A</Color>
+    <Color x:Key="ErrorPillBgColor">#3A2326</Color>
+
+    <SolidColorBrush x:Key="BgBrush" Color="{StaticResource BgColor}" />
+    <SolidColorBrush x:Key="SidebarBrush" Color="{StaticResource SidebarColor}" />
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource SurfaceColor}" />
+    <SolidColorBrush x:Key="ElevatedBrush" Color="{StaticResource ElevatedColor}" />
+    <SolidColorBrush x:Key="HoverBrush" Color="{StaticResource HoverColor}" />
+    <SolidColorBrush x:Key="BorderBrushTheme" Color="{StaticResource BorderColor}" />
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}" />
+    <SolidColorBrush x:Key="PrimaryHoverBrush" Color="{StaticResource PrimaryHoverColor}" />
+    <SolidColorBrush x:Key="ActionBgBrush" Color="{StaticResource ActionBgColor}" />
+    <SolidColorBrush x:Key="ActionHoverBrush" Color="{StaticResource ActionHoverColor}" />
+    <SolidColorBrush x:Key="PrimaryPillBgBrush" Color="{StaticResource PrimaryPillBgColor}" />
+    <SolidColorBrush x:Key="PrimaryPillBorderBrush" Color="{StaticResource PrimaryPillBorderColor}" />
+    <SolidColorBrush x:Key="PrimaryOnAccentBrush" Color="{StaticResource PrimaryOnAccentColor}" />
+    <SolidColorBrush x:Key="ActiveCardBrush" Color="{StaticResource ActiveCardColor}" />
+    <SolidColorBrush x:Key="ActiveCardBorderBrush" Color="{StaticResource ActiveCardBorderColor}" />
+    <SolidColorBrush x:Key="MutedCardBrush" Color="{StaticResource MutedCardColor}" />
+    <SolidColorBrush x:Key="MutedCardBorderBrush" Color="{StaticResource MutedCardBorderColor}" />
+    <SolidColorBrush x:Key="InfoBrush" Color="{StaticResource InfoColor}" />
+    <SolidColorBrush x:Key="InfoPillBgBrush" Color="{StaticResource InfoPillBgColor}" />
+    <SolidColorBrush x:Key="TextBrush" Color="{StaticResource TextColor}" />
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="{StaticResource SecondaryTextColor}" />
+    <SolidColorBrush x:Key="MutedTextBrush" Color="{StaticResource MutedTextColor}" />
+    <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource SuccessColor}" />
+    <SolidColorBrush x:Key="WarningBrush" Color="{StaticResource WarningColor}" />
+    <SolidColorBrush x:Key="WarningPillBgBrush" Color="{StaticResource WarningPillBgColor}" />
+    <SolidColorBrush x:Key="ErrorBrush" Color="{StaticResource ErrorColor}" />
+    <SolidColorBrush x:Key="ErrorPillBgBrush" Color="{StaticResource ErrorPillBgColor}" />
+
+    <Thickness x:Key="CardBorderThickness">1</Thickness>
+    <Thickness x:Key="ActionButtonBorderThickness">0</Thickness>
+    <Visibility x:Key="HeaderStarsVisibility">Collapsed</Visibility>
+    <sys:Boolean x:Key="IsContrastTheme">False</sys:Boolean>
+</ResourceDictionary>

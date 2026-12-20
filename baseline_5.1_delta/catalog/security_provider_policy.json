@@ -1,0 +1,36 @@
+{
+  "version": "5.1",
+  "mandatory_engine": "ClamAV",
+  "provider_independent_of_defender": true,
+  "defender_optional": true,
+  "windows_realtime_claim": false,
+  "register_wsc": false,
+  "disable_resident_protection": false,
+  "auto_remediate": false,
+  "auto_run_boot": false,
+  "scan_upload": false,
+  "stale_db_hours": 48,
+  "missing_invalid_db": "blocked",
+  "stale_valid_db": "warning_read_only_scan_no_quarantine",
+  "engine_package_required": [
+    "verified_signed_manifest",
+    "official_origin",
+    "pinned_digest",
+    "supported_version",
+    "supported_rid",
+    "license_approval",
+    "sbom",
+    "secure_staging"
+  ],
+  "scan_forbidden": [
+    "--remove",
+    "--move",
+    "--copy",
+    "shell",
+    "daemon",
+    "network",
+    "arbitrary_arguments"
+  ],
+  "yarax": "optional_read_only_gated",
+  "msert": "optional_license_gated_not_bundled"
+}

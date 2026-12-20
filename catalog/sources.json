@@ -1,0 +1,1195 @@
+{
+  "S01": {
+    "name": "Microsoft: .NET no Windows",
+    "url": "https://learn.microsoft.com/dotnet/core/install/windows",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S02": {
+    "name": "Microsoft: Registry functions",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/SysInfo/registry-functions",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S03": {
+    "name": "Microsoft: registry security",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/SysInfo/registry-key-security-and-access-rights",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S04": {
+    "name": "Microsoft: MMCSS",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/ProcThread/multimedia-class-scheduler-service",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S05": {
+    "name": "Microsoft: audit policy",
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S06": {
+    "name": "Microsoft: processor power",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/configure-processor-power-management-options",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S07": {
+    "name": "Microsoft: memory metrics",
+    "url": "https://learn.microsoft.com/windows/win32/memory/memory-performance-information",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S08": {
+    "name": "Microsoft: WPR diagnosis",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/test/wpt/recording-for-basic-system-diagnosis",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S09": {
+    "name": "Microsoft: AppX removal",
+    "url": "https://learn.microsoft.com/powershell/module/appx/remove-appxpackage",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S10": {
+    "name": "Microsoft: WinGet uninstall",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/uninstall",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S11": {
+    "name": "Microsoft: diagnostic data",
+    "url": "https://learn.microsoft.com/windows/privacy/configure-windows-diagnostic-data-in-your-organization",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S12": {
+    "name": "Microsoft: client area animation",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/winauto/client-area-animation",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S13": {
+    "name": "Google Antigravity rules",
+    "url": "https://antigravity.google/docs/rules/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S14": {
+    "name": "Google Antigravity skills",
+    "url": "https://antigravity.google/docs/skills/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S15": {
+    "name": "LibreHardwareMonitor",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S16": {
+    "name": "Win11Debloat",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S17": {
+    "name": "WinUtil",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S18": {
+    "name": "Sophia Script",
+    "url": "https://github.com/farag2/Sophia-Script-for-Windows",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S19": {
+    "name": "PresentMon",
+    "url": "https://github.com/GameTechDev/PresentMon",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S20": {
+    "name": "TraceEvent / PerfView",
+    "url": "https://github.com/microsoft/perfview",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S21": {
+    "name": "CsWin32",
+    "url": "https://github.com/microsoft/CsWin32",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S22": {
+    "name": "CommunityToolkit.Mvvm",
+    "url": "https://github.com/CommunityToolkit/dotnet",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S23": {
+    "name": "NVML",
+    "url": "https://developer.nvidia.com/management-library-nvml",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S24": {
+    "name": "AMD ADLX",
+    "url": "https://gpuopen.com/adlx/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S25": {
+    "name": "Microsoft: CPU topology",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformationex",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S26": {
+    "name": "Microsoft: process/thread",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/process-and-thread-functions",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S27": {
+    "name": "Microsoft: registry notification",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winreg/nf-winreg-regnotifychangekeyvalue",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S28": {
+    "name": "Microsoft: powercfg",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S29": {
+    "name": "Microsoft: service control manager",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S30": {
+    "name": "Microsoft: WPF overview",
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S31": {
+    "name": "Microsoft: Win32 RegistryKey",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/microsoft.win32.registrykey",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S32": {
+    "name": "Microsoft: RAMMap",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/rammap",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S33": {
+    "name": "Google Antigravity feature overview",
+    "url": "https://antigravity.google/docs/features/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S34": {
+    "name": "Microsoft: Storage Sense",
+    "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S35": {
+    "name": "Microsoft: reparse points",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/reparse-points",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S36": {
+    "name": "Microsoft: Edge uninstall",
+    "url": "https://support.microsoft.com/en-gb/edge/why-can-t-i-uninstall-microsoft-edge",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S37": {
+    "name": "Microsoft SmartScreen reputation",
+    "url": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S38": {
+    "name": "Microsoft code signing options",
+    "url": "https://learn.microsoft.com/en-au/windows/apps/package-and-deploy/code-signing-options",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S39": {
+    "name": "Artifact Signing quickstart",
+    "url": "https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S40": {
+    "name": "Microsoft SignTool",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/seccrypto/using-signtool-to-sign-a-file",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S41": {
+    "name": "WACK",
+    "url": "https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-app-certification-kit",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S42": {
+    "name": "Smart App Control",
+    "url": "https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S43": {
+    "name": "MSIX signing",
+    "url": "https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S44": {
+    "name": "PresentMon CLI",
+    "url": "https://github.com/GameTechDev/PresentMon/blob/main/README-ConsoleApplication.md",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S45": {
+    "name": "OBS encoding performance",
+    "url": "https://obsproject.com/kb/encoding-performance-troubleshooting",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S46": {
+    "name": "Riot memory integrity",
+    "url": "https://support.riotgames.com/en-us/riot/support-tools/enable-memory-integrity/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S47": {
+    "name": "LibreHardwareMonitor",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S48": {
+    "name": "LHM legacy driver report",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2104",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S49": {
+    "name": "NuGet audit",
+    "url": "https://learn.microsoft.com/en-us/nuget/concepts/auditing-packages",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S50": {
+    "name": "dotnet package list",
+    "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-package-list",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S51": {
+    "name": "CPU Sets API",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getsystemcpusetinformation",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S52": {
+    "name": "CPU Set flags, Group, EfficiencyClass",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/api/winnt/ns-winnt-system_cpu_set_information",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S53": {
+    "name": "CPU topology",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformationex",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S54": {
+    "name": "Core parking CPMinCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S55": {
+    "name": "DISM Optional Features",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dism/get-windowsoptionalfeature",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S56": {
+    "name": "Win11Debloat wiki & repository",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S57": {
+    "name": "WinUtil",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S58": {
+    "name": "Sophia Script",
+    "url": "https://github.com/farag2/Sophia-Script-for-Windows",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S59": {
+    "name": "PnPUtil reference",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-command-syntax",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S60": {
+    "name": "SetupAPI and driver version",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-driverversion",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S61": {
+    "name": "WUA IUpdateSearcher Search",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/wuapi/nf-wuapi-iupdatesearcher-search",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S62": {
+    "name": "WUA IWindowsDriverUpdate properties",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/wua_sdk/iwindowsdriverupdate-properties",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S63": {
+    "name": "Driver package ranking",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/overview-of-the-driver-selection-process",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S64": {
+    "name": "Microsoft recommended and optional drivers",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S65": {
+    "name": "Driver Store Explorer reference",
+    "url": "https://github.com/lostindark/DriverStoreExplorer",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S66": {
+    "name": "Driver Booster user manual (functional comparison)",
+    "url": "https://www.iobit.com/product-manuals/db-help/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S67": {
+    "name": "AMD GPU ADLX tuning warning",
+    "url": "https://gpuopen.com/manuals/adlx/adlx-sdk-references/adlx-interfaces/gpu-tuning/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S68": {
+    "name": "AMD Ryzen Master",
+    "url": "https://www.amd.com/en/products/software/ryzen-master.html",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S69": {
+    "name": "Intel XTU supported hardware",
+    "url": "https://www.intel.com/content/www/us/en/support/articles/000006636/processors.html",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S70": {
+    "name": "NVIDIA App tuning",
+    "url": "https://www.nvidia.com/en-gb/software/nvidia-app/release-highlights/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S71": {
+    "name": "PnPUtil driver management examples",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-examples",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S72": {
+    "name": "AMD ADLX SDK",
+    "url": "https://gpuopen.com/adlx/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S73": {
+    "name": "SetupAPI device instance properties",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/accessing-device-instance-properties--windows-vista-and-later-",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S74": {
+    "name": "Quick CPU: configurações de desempenho",
+    "url": "https://coderbag.com/product/quickcpu/docs/general-performance-settings",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S75": {
+    "name": "Power Scheme Management",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/power/managing-power-schemes",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S76": {
+    "name": "MinPerformance",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-minperformance",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S77": {
+    "name": "MaxPerformance",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-maxperformance",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S78": {
+    "name": "PerfEnergyPreference",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfenergypreference",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S79": {
+    "name": "PERFBOOSTMODE",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfboostmode",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S80": {
+    "name": "CPMaxCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmaxcores",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S81": {
+    "name": "CM_PROB_FAILED_INSTALL 28",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-failed-install",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S82": {
+    "name": "CM_PROB_NOT_CONFIGURED 1",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-not-configured",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S83": {
+    "name": "CM_Get_DevNode_Status",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/api/cfgmgr32/nf-cfgmgr32-cm_get_devnode_status",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S84": {
+    "name": "Device Manager problem codes",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/device-manager-problem-codes",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S85": {
+    "name": "IWindowsDriverUpdate properties",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/wua_sdk/iwindowsdriverupdate-properties",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S86": {
+    "name": "Process.GetProcesses",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.getprocesses",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S87": {
+    "name": "TotalProcessorTime",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.totalprocessortime",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S88": {
+    "name": "Process.StartTime",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.starttime",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S89": {
+    "name": "WinGet uninstall",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/uninstall",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S90": {
+    "name": "Remove-AppxPackage",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/appx/remove-appxpackage",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S91": {
+    "name": "Inbox apps NonRemovable",
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/shell-experience/modern-inbox-store-apps-troubleshooting-guidance",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S92": {
+    "name": "Edge non-removable explained",
+    "url": "https://support.microsoft.com/pt-br/edge/why-can-t-i-uninstall-microsoft-edge",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S93": {
+    "name": "Windows DMA EEA Edge removal",
+    "url": "https://blogs.windows.com/windows-insider/2023/11/16/previewing-changes-in-windows-to-comply-with-the-digital-markets-act-in-the-european-economic-area/",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S94": {
+    "name": "WPF SystemParameters.HighContrast",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.windows.systemparameters.highcontrast",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S95": {
+    "name": "MSIX package lifetime",
+    "url": "https://learn.microsoft.com/en-us/windows/msix/package/package-lifetime",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S96": {
+    "name": "Win11Debloat upstream",
+    "url": "https://github.com/raphire/win11debloat",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S97": {
+    "name": "WinUtil upstream",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S98": {
+    "name": "CPMinCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores",
+    "review": "herdada da curadoria 3.1; verificar na integração"
+  },
+  "S99": {
+    "name": "PresentMon console e análise ETW",
+    "url": "https://github.com/GameTechDev/PresentMon",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S100": {
+    "name": "PresentMon SDK Service API2",
+    "url": "https://github.com/GameTechDev/PresentMon/blob/main/README-Service.md",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S101": {
+    "name": "ADLX GPU Tuning",
+    "url": "https://gpuopen.com/manuals/adlx/adlx-sdk-references/adlx-interfaces/gpu-tuning/",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S102": {
+    "name": "ADLX AutoTuning capability",
+    "url": "https://gpuopen.com/manuals/adlx/adlx-sdk-references/adlx-interfaces/gpu-tuning/iadlxgpuautotuning/",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S103": {
+    "name": "AMD Ryzen Master Monitoring SDK read-only",
+    "url": "https://www.amd.com/en/developer/ryzen-master-monitoring-sdk.html",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S104": {
+    "name": "ADLX SDK",
+    "url": "https://gpuopen.com/adlx/",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S105": {
+    "name": "NVIDIA NVML reference",
+    "url": "https://docs.nvidia.com/deploy/nvml-api/latest/nvml-api-reference.html",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S106": {
+    "name": "Intel IGCL",
+    "url": "https://github.com/intel/drivers.gpu.control-library",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S107": {
+    "name": "WUA install",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/wuapi/nn-wuapi-iupdateinstaller",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S108": {
+    "name": "WUA search download install",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/wua_sdk/searching--downloading--and-installing-updates",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S109": {
+    "name": "Task Scheduler ILogonTrigger",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/taskschd/nn-taskschd-iLogontrigger",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S110": {
+    "name": "Task Scheduler LogonType",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/taskschd/principal-logontype",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S111": {
+    "name": "GitHub API latest releases",
+    "url": "https://docs.github.com/en/rest/releases/releases",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S112": {
+    "name": "GitHub API release assets",
+    "url": "https://docs.github.com/en/rest/releases/assets",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S113": {
+    "name": "Velopack update sources",
+    "url": "https://docs.velopack.io/integrating/update-sources",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária alternativa"
+  },
+  "S114": {
+    "name": "BITS",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/bits/background-intelligent-transfer-service-portal",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S115": {
+    "name": "WinVerifyTrust",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/api/wintrust/nf-wintrust-winverifytrust",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S116": {
+    "name": "Microsoft WPR",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/test/wpt/introduction-to-wpr",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S117": {
+    "name": "TraceEvent .NET",
+    "url": "https://github.com/microsoft/perfview/blob/main/documentation/TraceEvent/TraceEventLibrary.md",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S118": {
+    "name": "Quality of Service",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/quality-of-service",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S119": {
+    "name": "SetPriorityClass",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setpriorityclass",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S120": {
+    "name": "timeBeginPeriod",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/timeapi/nf-timeapi-timebeginperiod",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S121": {
+    "name": "OBS websocket outputs",
+    "url": "https://github.com/obsproject/obs-websocket/blob/master/src/requesthandler/RequestHandler_Outputs.cpp",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "primária"
+  },
+  "S122": {
+    "name": "Process Lasso documentação",
+    "url": "https://bitsum.com/apps/process-lasso/docs/getting-started/setup-guide/",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "referência produto, não prova de FPS"
+  },
+  "S123": {
+    "name": "CapFrameX issue #386 métrica displayed/presented",
+    "url": "https://github.com/CXWorld/CapFrameX/issues/386",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "issue técnica"
+  },
+  "S124": {
+    "name": "PresentMon issue #449 integração CLI e LHM",
+    "url": "https://github.com/GameTechDev/PresentMon/issues/449",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "issue técnica"
+  },
+  "S125": {
+    "name": "Blur Busters fórum timer",
+    "url": "https://forums.blurbusters.com/viewtopic.php?start=10&t=882",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "anedótico, não recomendação"
+  },
+  "S126": {
+    "name": "RyzenAdj APU/mobile",
+    "url": "https://github.com/flygoat/ryzenadj",
+    "review": "consultada na pesquisa 4.0, não homologada",
+    "type": "avaliado e rejeitado"
+  },
+  "S127": {
+    "name": "Microsoft Defender PowerShell module",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/defender/index",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S128": {
+    "name": "Start-MpScan",
+    "url": "https://learn.microsoft.com/powershell/module/defender/start-mpscan",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S129": {
+    "name": "Defender Offline",
+    "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-antivirus/microsoft-defender-offline",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S130": {
+    "name": "Compatibility with other products",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S131": {
+    "name": "IWSCProductList::Initialize",
+    "url": "https://learn.microsoft.com/pt-br/windows/win32/api/iwscapi/nf-iwscapi-iwscproductlist-initialize",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S132": {
+    "name": "WscGetSecurityProviderHealth",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/wscapi/nf-wscapi-wscgetsecurityproviderhealth",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S133": {
+    "name": "Defender event IDs",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S134": {
+    "name": "MpCmdRun official",
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/command-line-arguments-microsoft-defender-antivirus",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S135": {
+    "name": "EICAR non-malicious validation",
+    "url": "https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Tool%3AWin32%2FEICAR_Test_File",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S136": {
+    "name": "SFC",
+    "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sfc",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S137": {
+    "name": "Ordem RestoreHealth + SFC",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/backup-recovery/using-system-file-checker-in-windows",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S138": {
+    "name": "DISM image repair",
+    "url": "https://learn.microsoft.com/windows-hardware/manufacture/desktop/repair-a-windows-image?view=windows-11",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S139": {
+    "name": "DISM API",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/dism/dismrestoreimagehealth-function?view=windows-11",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S140": {
+    "name": "CBS [SR] logs",
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/installing-updates-features-roles/analyze-sfc-program-log-file-entries",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S141": {
+    "name": "DISM component options",
+    "url": "https://learn.microsoft.com/windows-hardware/manufacture/desktop/dism-operating-system-package-servicing-command-line-options",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S142": {
+    "name": "CHKDSK",
+    "url": "https://learn.microsoft.com/pt-br/windows-server/administration/windows-commands/chkdsk",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S143": {
+    "name": "Storage Sense",
+    "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S144": {
+    "name": "Space cleanup",
+    "url": "https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/free-up-drive-space-in-windows",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S145": {
+    "name": "DiskReliabilityCounter",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/storage/get-storagereliabilitycounter?view=windowsserver2022-ps",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S146": {
+    "name": "Get-PhysicalDisk",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/storage/get-physicaldisk",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S147": {
+    "name": "Windows Update corruptions",
+    "url": "https://learn.microsoft.com/troubleshoot/windows-server/installing-updates-features-roles/fix-windows-update-errors",
+    "review": "curadoria preliminar; revalidar versão e cliente na integração"
+  },
+  "S148": {
+    "name": "ClamAV releases",
+    "url": "https://github.com/Cisco-Talos/clamav/releases",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S149": {
+    "name": "ClamAV Windows FAQ",
+    "url": "https://docs.clamav.net/faq/faq-win32.html",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S150": {
+    "name": "ClamAV scan",
+    "url": "https://docs.clamav.net/manual/Usage/Scanning.html",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S151": {
+    "name": "ClamAV signatures/FreshClam",
+    "url": "https://docs.clamav.net/manual/Usage/SignatureManagement.html",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S152": {
+    "name": "ClamAV EOL",
+    "url": "https://docs.clamav.net/faq/faq-eol.html",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S153": {
+    "name": "ClamAV on-access Linux only",
+    "url": "https://docs.clamav.net/manual/OnAccess.html",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S154": {
+    "name": "ClamAV license and source",
+    "url": "https://github.com/Cisco-Talos/clamav",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S155": {
+    "name": "YARA-X CLI",
+    "url": "https://virustotal.github.io/yara-x/docs/cli/commands/",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S156": {
+    "name": "YARA-X releases/license",
+    "url": "https://github.com/VirusTotal/yara-x",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S157": {
+    "name": "MSERT",
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/safety-scanner-download",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S158": {
+    "name": "Microsoft DPAPI",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S159": {
+    "name": "Microsoft file IDs",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winbase/ns-winbase-file_id_info",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S160": {
+    "name": "Microsoft job objects",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/job-objects",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S161": {
+    "name": "EICAR official",
+    "url": "https://www.eicar.org/download-anti-malware-testfile/",
+    "review": "fonte oficial candidata; validar release, contrato e licença no repo/VM"
+  },
+  "S162": {
+    "name": "DNS Jumper official reference",
+    "url": "https://www.sordum.org/7952/dns-jumper-v2-3/",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S163": {
+    "name": "DnsClient.NET Apache-2.0",
+    "url": "https://github.com/MichaCo/DnsClient.NET",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S164": {
+    "name": "GetInterfaceDnsSettings",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/netioapi/nf-netioapi-getinterfacednssettings",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S165": {
+    "name": "SetInterfaceDnsSettings",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/netioapi/nf-netioapi-setinterfacednssettings",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S166": {
+    "name": "DNS_INTERFACE_SETTINGS",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/netioapi/ns-netioapi-dns_interface_settings",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S167": {
+    "name": "Get-DnsClientServerAddress",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dnsclient/get-dnsclientserveraddress",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S168": {
+    "name": "Set-DnsClientServerAddress",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dnsclient/set-dnsclientserveraddress",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S169": {
+    "name": "DnsQueryEx request",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/windns/ns-windns-dns_query_request",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S170": {
+    "name": "Clear DNS client cache",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dnsclient/clear-dnsclientcache",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S171": {
+    "name": "DoH readback",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dnsclient/get-dnsclientdohserveraddress",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S172": {
+    "name": "Cloudflare official addresses",
+    "url": "https://developers.cloudflare.com/1.1.1.1/ip-addresses/",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S173": {
+    "name": "Google DNS official",
+    "url": "https://developers.google.com/speed/public-dns/docs/using/",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S174": {
+    "name": "Quad9 official services",
+    "url": "https://docs.quad9.net/services/",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S175": {
+    "name": "SetPriorityClass",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setpriorityclass",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S176": {
+    "name": "PresentMon",
+    "url": "https://github.com/GameTechDev/PresentMon",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S177": {
+    "name": "Autoruns official",
+    "url": "https://learn.microsoft.com/sysinternals/downloads/autoruns",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S178": {
+    "name": "Sysinternals license FAQ",
+    "url": "https://learn.microsoft.com/sysinternals/license-faq",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S179": {
+    "name": "LibreHardwareMonitor MPL-2.0",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S180": {
+    "name": "Windows vulnerable driver block rules",
+    "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-driver-block-rules",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S181": {
+    "name": "SystemParametersInfo",
+    "url": "https://learn.microsoft.com/windows/win32/api/winuser/nf-winuser-systemparametersinfoa",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S182": {
+    "name": "Windows windowed games",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S183": {
+    "name": "Network adapter tuning caveats",
+    "url": "https://learn.microsoft.com/en-us/windows-server/networking/technologies/network-subsystem/net-sub-performance-tuning-nics",
+    "review": "curadoria oficial candidata 18/12/2026; revalidar API/licença no release"
+  },
+  "S184": {
+    "name": "PowrProf — duplicar plano",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/powersetting/nf-powersetting-powerduplicatescheme",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S185": {
+    "name": "PowrProf — escrever índice CA",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/powrprof/nf-powrprof-powerwriteacvalueindex",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S186": {
+    "name": "CPU mínimo",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-minperformance",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S187": {
+    "name": "CPU máximo",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-maxperformance",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S188": {
+    "name": "EPP",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfenergypreference",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S189": {
+    "name": "Boost mode",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfboostmode",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S190": {
+    "name": "AMD SDK monitoramento: leitura",
+    "url": "https://www.amd.com/en/developer/ryzen-master-monitoring-sdk.html",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S191": {
+    "name": "PnPUtil sintaxe",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-command-syntax",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S192": {
+    "name": "DiInstallDriver",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/newdev/nf-newdev-diinstalldriverw",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S193": {
+    "name": "Ranking Windows",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/how-windows-selects-drivers",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S194": {
+    "name": "Catálogo de assinatura de driver",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/catalog-files",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S195": {
+    "name": "Assinatura driver",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/driver-signing",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S196": {
+    "name": "SetupAPI",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/setupapi",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S197": {
+    "name": "Microsoft Update Catalog",
+    "url": "https://www.catalog.update.microsoft.com/",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S198": {
+    "name": "Dell catálogos de driver pack",
+    "url": "https://www.dell.com/support/kbdoc/en-us/000122176/driver-pack-catalog",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S199": {
+    "name": "Driver Booster — referência funcional, marketing",
+    "url": "https://www.iobit.com/en/driver-booster.php",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S200": {
+    "name": "AMD drivers oficiais",
+    "url": "https://www.amd.com/en/support/download/drivers.html",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S201": {
+    "name": "NVIDIA drivers oficiais",
+    "url": "https://www.nvidia.com/Download/index.aspx",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S202": {
+    "name": "Intel fontes oficiais",
+    "url": "https://www.intel.com/content/www/us/en/download-center/home.html",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S203": {
+    "name": "DiRollbackDriver",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/newdev/nf-newdev-dirollbackdriver",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S204": {
+    "name": "PDH CollectQueryData",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/pdh/nf-pdh-pdhcollectquerydata",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S205": {
+    "name": "PDH timestamp",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/pdh/nf-pdh-pdhcollectquerydatawithtime",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S206": {
+    "name": "CPU time versus utility",
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/cpu-usage-exceeds-100",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S207": {
+    "name": "GPU Task Manager",
+    "url": "https://devblogs.microsoft.com/directx/gpus-in-the-task-manager/",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S208": {
+    "name": "RAM GlobalMemoryStatusEx",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-globalmemorystatusex",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S209": {
+    "name": "WPF threading",
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/threading-model",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S210": {
+    "name": "Lucide license",
+    "url": "https://lucide.dev/license",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S211": {
+    "name": "Lucide icons",
+    "url": "https://lucide.dev/icons/",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S212": {
+    "name": "GetSystemTimes",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getsystemtimes",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S213": {
+    "name": "GetDiskFreeSpaceEx",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-getdiskfreespaceexw",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S214": {
+    "name": "PDH English counter",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/pdh/nf-pdh-pdhaddenglishcounterw",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S215": {
+    "name": "Volume disk extents",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winioctl/ni-winioctl-ioctl_volume_get_volume_disk_extents",
+    "review": "Referência técnica candidata 18/12/2026; verificar versão, contrato, licença e capacidade no código real; não implica homologação."
+  },
+  "S216": {
+    "name": "AMD Ryzen 5 5500: clock base e boost",
+    "url": "https://www.amd.com/pt/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5500.html",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S217": {
+    "name": "Microsoft: Service host grouping",
+    "url": "https://learn.microsoft.com/en-us/windows/application-management/svchost-service-refactoring",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S218": {
+    "name": "Microsoft: hibernação",
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/setup-upgrade-and-drivers/disable-and-re-enable-hibernation",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S219": {
+    "name": "Microsoft: powercfg options",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S220": {
+    "name": "Microsoft: automatic layout WPF",
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/use-automatic-layout-overview",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S221": {
+    "name": "Microsoft: Grid layout WPF",
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/how-to-use-a-grid-for-automatic-layout",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S222": {
+    "name": "Microsoft: service config",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-configuration",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S223": {
+    "name": "Microsoft: SCM enumeration",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-installation-removal-and-enumeration",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S224": {
+    "name": "Microsoft: service rights",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-security-and-access-rights",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S225": {
+    "name": "Microsoft: services IoT only (not desktop allowlist)",
+    "url": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S226": {
+    "name": "WinUtil — inspect source only",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S227": {
+    "name": "Win11Debloat — inspect source only",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S228": {
+    "name": "Sycnex archived Windows10Debloater — inspect source only",
+    "url": "https://github.com/Sycnex/Windows10Debloater",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S229": {
+    "name": "Google Antigravity agent skills",
+    "url": "https://antigravity.google/docs/skills/",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S230": {
+    "name": "Quick CPU scaling and boost policy",
+    "url": "https://coderbag.com/product/quickcpu/docs/general-performance-settings",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S231": {
+    "name": "Microsoft: PERFBOOSTMODE",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfboostmode",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S232": {
+    "name": "Microsoft: service config details",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryserviceconfig2w",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  },
+  "S233": {
+    "name": "Microsoft: PDH counters",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/pdh/nf-pdh-pdhcollectquerydatawithtime",
+    "review": "referência técnica para 6.0; conferir documentação versão/licença e matriz real antes de homologar; não implica aprovação"
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "S01": {
+    "name": "Microsoft: .NET no Windows",
+    "url": "https://learn.microsoft.com/dotnet/core/install/windows",
+    "review": "verificada nesta pesquisa"
+  },
+  "S02": {
+    "name": "Microsoft: Registry functions",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/SysInfo/registry-functions",
+    "review": "verificada nesta pesquisa"
+  },
+  "S03": {
+    "name": "Microsoft: registry security",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/SysInfo/registry-key-security-and-access-rights",
+    "review": "verificada nesta pesquisa"
+  },
+  "S04": {
+    "name": "Microsoft: MMCSS",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/ProcThread/multimedia-class-scheduler-service",
+    "review": "verificada nesta pesquisa"
+  },
+  "S05": {
+    "name": "Microsoft: audit policy",
+    "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration",
+    "review": "verificada nesta pesquisa"
+  },
+  "S06": {
+    "name": "Microsoft: processor power",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/configure-processor-power-management-options",
+    "review": "verificada nesta pesquisa"
+  },
+  "S07": {
+    "name": "Microsoft: memory metrics",
+    "url": "https://learn.microsoft.com/windows/win32/memory/memory-performance-information",
+    "review": "verificada nesta pesquisa"
+  },
+  "S08": {
+    "name": "Microsoft: WPR diagnosis",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/test/wpt/recording-for-basic-system-diagnosis",
+    "review": "verificada nesta pesquisa"
+  },
+  "S09": {
+    "name": "Microsoft: AppX removal",
+    "url": "https://learn.microsoft.com/powershell/module/appx/remove-appxpackage",
+    "review": "verificada nesta pesquisa"
+  },
+  "S10": {
+    "name": "Microsoft: WinGet uninstall",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/uninstall",
+    "review": "verificada nesta pesquisa"
+  },
+  "S11": {
+    "name": "Microsoft: diagnostic data",
+    "url": "https://learn.microsoft.com/windows/privacy/configure-windows-diagnostic-data-in-your-organization",
+    "review": "verificada nesta pesquisa"
+  },
+  "S12": {
+    "name": "Microsoft: client area animation",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/winauto/client-area-animation",
+    "review": "verificada nesta pesquisa"
+  },
+  "S13": {
+    "name": "Google Antigravity rules",
+    "url": "https://antigravity.google/docs/rules/",
+    "review": "verificada nesta pesquisa"
+  },
+  "S14": {
+    "name": "Google Antigravity skills",
+    "url": "https://antigravity.google/docs/skills/",
+    "review": "verificada nesta pesquisa"
+  },
+  "S15": {
+    "name": "LibreHardwareMonitor",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "review": "repositório consultado; driver e licença por versão pendentes"
+  },
+  "S16": {
+    "name": "Win11Debloat",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "review": "repositório consultado; revisão por ação pendente"
+  },
+  "S17": {
+    "name": "WinUtil",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "repositório consultado; revisão por ação pendente"
+  },
+  "S18": {
+    "name": "Sophia Script",
+    "url": "https://github.com/farag2/Sophia-Script-for-Windows",
+    "review": "candidato; revisão por versão pendente"
+  },
+  "S19": {
+    "name": "PresentMon",
+    "url": "https://github.com/GameTechDev/PresentMon",
+    "review": "candidato; integração, licença e build pendentes"
+  },
+  "S20": {
+    "name": "TraceEvent / PerfView",
+    "url": "https://github.com/microsoft/perfview",
+    "review": "candidato; integração pendente"
+  },
+  "S21": {
+    "name": "CsWin32",
+    "url": "https://github.com/microsoft/CsWin32",
+    "review": "candidato; integração pendente"
+  },
+  "S22": {
+    "name": "CommunityToolkit.Mvvm",
+    "url": "https://github.com/CommunityToolkit/dotnet",
+    "review": "candidato; integração pendente"
+  },
+  "S23": {
+    "name": "NVML",
+    "url": "https://developer.nvidia.com/management-library-nvml",
+    "review": "candidato somente leitura; SDK e driver pendentes"
+  },
+  "S24": {
+    "name": "AMD ADLX",
+    "url": "https://gpuopen.com/adlx/",
+    "review": "candidato somente leitura; SDK e driver pendentes"
+  },
+  "S25": {
+    "name": "Microsoft: CPU topology",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformationex",
+    "review": "verificada nesta pesquisa"
+  },
+  "S26": {
+    "name": "Microsoft: process/thread",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/procthread/process-and-thread-functions",
+    "review": "verificada nesta pesquisa"
+  },
+  "S27": {
+    "name": "Microsoft: registry notification",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/winreg/nf-winreg-regnotifychangekeyvalue",
+    "review": "verificada nesta pesquisa"
+  },
+  "S28": {
+    "name": "Microsoft: powercfg",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/powercfg-command-line-options",
+    "review": "candidato; validar operações específicas"
+  },
+  "S29": {
+    "name": "Microsoft: service control manager",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/services/service-control-manager",
+    "review": "candidato; validar operações específicas"
+  },
+  "S30": {
+    "name": "Microsoft: WPF overview",
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/overview/",
+    "review": "candidato; validar SDK"
+  },
+  "S31": {
+    "name": "Microsoft: Win32 RegistryKey",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/microsoft.win32.registrykey",
+    "review": "candidato; validar overloads e tipos"
+  },
+  "S32": {
+    "name": "Microsoft: RAMMap",
+    "url": "https://learn.microsoft.com/en-us/sysinternals/downloads/rammap",
+    "review": "referência de diagnóstico; não redistribuir sem licença"
+  },
+  "S33": {
+    "name": "Google Antigravity feature overview",
+    "url": "https://antigravity.google/docs/features/",
+    "review": "verificada nesta pesquisa"
+  },
+  "S34": {
+    "name": "Microsoft: Storage Sense",
+    "url": "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense",
+    "review": "verificada nesta pesquisa"
+  },
+  "S35": {
+    "name": "Microsoft: reparse points",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/fileio/reparse-points",
+    "review": "verificada nesta pesquisa"
+  },
+  "S36": {
+    "name": "Microsoft: Edge uninstall",
+    "url": "https://support.microsoft.com/en-gb/edge/why-can-t-i-uninstall-microsoft-edge",
+    "review": "verificada nesta pesquisa"
+  },
+  "S37": {
+    "name": "Microsoft SmartScreen reputation",
+    "url": "https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S38": {
+    "name": "Microsoft code signing options",
+    "url": "https://learn.microsoft.com/en-au/windows/apps/package-and-deploy/code-signing-options",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S39": {
+    "name": "Artifact Signing quickstart",
+    "url": "https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S40": {
+    "name": "Microsoft SignTool",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/seccrypto/using-signtool-to-sign-a-file",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S41": {
+    "name": "WACK",
+    "url": "https://learn.microsoft.com/en-us/windows/uwp/debug-test-perf/windows-app-certification-kit",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S42": {
+    "name": "Smart App Control",
+    "url": "https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/code-signing-for-smart-app-control",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S43": {
+    "name": "MSIX signing",
+    "url": "https://learn.microsoft.com/en-us/windows/msix/package/sign-msix-package-guide",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S44": {
+    "name": "PresentMon CLI",
+    "url": "https://github.com/GameTechDev/PresentMon/blob/main/README-ConsoleApplication.md",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S45": {
+    "name": "OBS encoding performance",
+    "url": "https://obsproject.com/kb/encoding-performance-troubleshooting",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S46": {
+    "name": "Riot memory integrity",
+    "url": "https://support.riotgames.com/en-us/riot/support-tools/enable-memory-integrity/",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S47": {
+    "name": "LibreHardwareMonitor",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S48": {
+    "name": "LHM legacy driver report",
+    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/issues/2104",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S49": {
+    "name": "NuGet audit",
+    "url": "https://learn.microsoft.com/en-us/nuget/concepts/auditing-packages",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S50": {
+    "name": "dotnet package list",
+    "url": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-package-list",
+    "review": "documentação consultada 17/12/2026; versão runtime não homologada"
+  },
+  "S51": {
+    "name": "CPU Sets API",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getsystemcpusetinformation",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S52": {
+    "name": "CPU Set flags, Group, EfficiencyClass",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/api/winnt/ns-winnt-system_cpu_set_information",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S53": {
+    "name": "CPU topology",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/nf-sysinfoapi-getlogicalprocessorinformationex",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S54": {
+    "name": "Core parking CPMinCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S55": {
+    "name": "DISM Optional Features",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/dism/get-windowsoptionalfeature",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S56": {
+    "name": "Win11Debloat wiki & repository",
+    "url": "https://github.com/Raphire/Win11Debloat",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S57": {
+    "name": "WinUtil",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S58": {
+    "name": "Sophia Script",
+    "url": "https://github.com/farag2/Sophia-Script-for-Windows",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S59": {
+    "name": "PnPUtil reference",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-command-syntax",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S60": {
+    "name": "SetupAPI and driver version",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/devpkey-device-driverversion",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S61": {
+    "name": "WUA IUpdateSearcher Search",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/api/wuapi/nf-wuapi-iupdatesearcher-search",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S62": {
+    "name": "WUA IWindowsDriverUpdate properties",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/wua_sdk/iwindowsdriverupdate-properties",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S63": {
+    "name": "Driver package ranking",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/overview-of-the-driver-selection-process",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S64": {
+    "name": "Microsoft recommended and optional drivers",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S65": {
+    "name": "Driver Store Explorer reference",
+    "url": "https://github.com/lostindark/DriverStoreExplorer",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S66": {
+    "name": "Driver Booster user manual (functional comparison)",
+    "url": "https://www.iobit.com/product-manuals/db-help/",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S67": {
+    "name": "AMD GPU ADLX tuning warning",
+    "url": "https://gpuopen.com/manuals/adlx/adlx-sdk-references/adlx-interfaces/gpu-tuning/",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S68": {
+    "name": "AMD Ryzen Master",
+    "url": "https://www.amd.com/en/products/software/ryzen-master.html",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S69": {
+    "name": "Intel XTU supported hardware",
+    "url": "https://www.intel.com/content/www/us/en/support/articles/000006636/processors.html",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S70": {
+    "name": "NVIDIA App tuning",
+    "url": "https://www.nvidia.com/en-gb/software/nvidia-app/release-highlights/",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S71": {
+    "name": "PnPUtil driver management examples",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-examples",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S72": {
+    "name": "AMD ADLX SDK",
+    "url": "https://gpuopen.com/adlx/",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S73": {
+    "name": "SetupAPI device instance properties",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/accessing-device-instance-properties--windows-vista-and-later-",
+    "review": "consultada documentalmente em 18/12/2026; versão, integração, licença e runtime ainda não homologados"
+  },
+  "S74": {
+    "name": "Quick CPU: configurações de desempenho",
+    "url": "https://coderbag.com/product/quickcpu/docs/general-performance-settings",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S75": {
+    "name": "Power Scheme Management",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/power/managing-power-schemes",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S76": {
+    "name": "MinPerformance",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-minperformance",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S77": {
+    "name": "MaxPerformance",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-maxperformance",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S78": {
+    "name": "PerfEnergyPreference",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfenergypreference",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S79": {
+    "name": "PERFBOOSTMODE",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-perf-state-engine-perfboostmode",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S80": {
+    "name": "CPMaxCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmaxcores",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S81": {
+    "name": "CM_PROB_FAILED_INSTALL 28",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-failed-install",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S82": {
+    "name": "CM_PROB_NOT_CONFIGURED 1",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/install/cm-prob-not-configured",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S83": {
+    "name": "CM_Get_DevNode_Status",
+    "url": "https://learn.microsoft.com/en-us/windows/desktop/api/cfgmgr32/nf-cfgmgr32-cm_get_devnode_status",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S84": {
+    "name": "Device Manager problem codes",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/device-manager-problem-codes",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S85": {
+    "name": "IWindowsDriverUpdate properties",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/wua_sdk/iwindowsdriverupdate-properties",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S86": {
+    "name": "Process.GetProcesses",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.getprocesses",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S87": {
+    "name": "TotalProcessorTime",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.totalprocessortime",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S88": {
+    "name": "Process.StartTime",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.starttime",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S89": {
+    "name": "WinGet uninstall",
+    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/uninstall",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S90": {
+    "name": "Remove-AppxPackage",
+    "url": "https://learn.microsoft.com/en-us/powershell/module/appx/remove-appxpackage",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S91": {
+    "name": "Inbox apps NonRemovable",
+    "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/shell-experience/modern-inbox-store-apps-troubleshooting-guidance",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S92": {
+    "name": "Edge non-removable explained",
+    "url": "https://support.microsoft.com/pt-br/edge/why-can-t-i-uninstall-microsoft-edge",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S93": {
+    "name": "Windows DMA EEA Edge removal",
+    "url": "https://blogs.windows.com/windows-insider/2023/11/16/previewing-changes-in-windows-to-comply-with-the-digital-markets-act-in-the-european-economic-area/",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S94": {
+    "name": "WPF SystemParameters.HighContrast",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.windows.systemparameters.highcontrast",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S95": {
+    "name": "MSIX package lifetime",
+    "url": "https://learn.microsoft.com/en-us/windows/msix/package/package-lifetime",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S96": {
+    "name": "Win11Debloat upstream",
+    "url": "https://github.com/raphire/win11debloat",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S97": {
+    "name": "WinUtil upstream",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  },
+  "S98": {
+    "name": "CPMinCores",
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/customize/power-settings/options-for-core-parking-cpmincores",
+    "review": "documentação consultada nesta revisão; validar integração/build/licença"
+  }
+}

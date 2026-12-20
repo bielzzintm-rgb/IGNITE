@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="ada745d6-3ebe-45ba-97e4-960adb8d7c73" name="Admin@BI3L 2026-12-18 04:54:14" runUser="BI3L\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-18T04:54:14.6035492-03:00" queuing="2026-12-18T04:54:14.6035494-03:00" start="2026-12-18T04:54:12.1746245-03:00" finish="2026-12-18T04:54:17.3308330-03:00" />
+  <TestSettings name="default" id="11454b95-39f6-445c-a49c-05087c5dc527">
+    <Deployment runDeploymentRoot="Admin_BI3L_2026-12-18_04_54_14" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="47797406-5d93-4936-ab75-3686744770b0" testId="5bde6a1f-ddf1-eb4c-7662-dd3de9946cb5" testName="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.WorkloadRules_DisposableChildProcess_AppliesVerifiesAndRestoresPriorityViaCas" computerName="BI3L" duration="00:00:00.3708671" startTime="2026-12-18T04:54:15.5833048-03:00" endTime="2026-12-18T04:54:15.9539296-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47797406-5d93-4936-ab75-3686744770b0" />
+    <UnitTestResult executionId="801723aa-ae61-41b6-9e6d-824c7360aebc" testId="6e7c01b6-d67a-e9be-a0da-3ab8bfa7926f" testName="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.WindowsReadOnlyInventories_EnumerateRealDataWithoutMutatingHost" computerName="BI3L" duration="00:00:00.2740468" startTime="2026-12-18T04:54:16.6798746-03:00" endTime="2026-12-18T04:54:16.9537161-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="801723aa-ae61-41b6-9e6d-824c7360aebc" />
+    <UnitTestResult executionId="68a6a598-4df9-497e-929c-4dce42c930b0" testId="9494dd41-ba6e-e8b4-d089-ce5409f756b8" testName="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.SystemInventoryAndHardwareProviders_ReturnRealDataAndRespectDriverFreePolicy" computerName="BI3L" duration="00:00:00.2821877" startTime="2026-12-18T04:54:16.9540030-03:00" endTime="2026-12-18T04:54:17.2360364-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68a6a598-4df9-497e-929c-4dce42c930b0" />
+    <UnitTestResult executionId="0c39f7c3-1388-4701-ad5d-de44eb04b1f6" testId="21d81d08-abfb-f765-43d1-110b2c642286" testName="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.Ignite31NativeProviders_CpuTopologyDriversPowerDebloatAndTuning_WorkReadOnly" computerName="BI3L" duration="00:00:00.5434984" startTime="2026-12-18T04:54:16.1362324-03:00" endTime="2026-12-18T04:54:16.6795578-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0c39f7c3-1388-4701-ad5d-de44eb04b1f6" />
+    <UnitTestResult executionId="3e125b84-4c56-439f-b027-5cbbc5df27ba" testId="c0d9900c-3ae1-7ba9-3aaf-8064cd093cd6" testName="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.BrokerPipeServer_AcceptsValidPingAndRejectsReplayOverLocalNamedPipe" computerName="BI3L" duration="00:00:00.3712430" startTime="2026-12-18T04:54:13.3681274-03:00" endTime="2026-12-18T04:54:13.7536672-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e125b84-4c56-439f-b027-5cbbc5df27ba" />
+    <UnitTestResult executionId="9cbd503b-6755-4f17-90d7-79826909c7c7" testId="57afa377-3689-26e0-bc0d-6b8e066daf73" testName="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.SessionAgent_SingleInstanceMutexAndOptInStartupReadback_WorkOnRealWindows" computerName="BI3L" duration="00:00:00.2730066" startTime="2026-12-18T04:54:13.3655526-03:00" endTime="2026-12-18T04:54:13.6542541-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9cbd503b-6755-4f17-90d7-79826909c7c7" />
+    <UnitTestResult executionId="dbd6ed15-8f74-45bd-b07d-7c543913e7dc" testId="5ba3a9c0-ed67-3c6d-58ba-ab8f865ad122" testName="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.ActionExecution_IsolatedHkcuStartupToggle_ExecutesVerifiesAndRollsBackViaCas" computerName="BI3L" duration="00:00:00.1016992" startTime="2026-12-18T04:54:15.4817142-03:00" endTime="2026-12-18T04:54:15.5829504-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dbd6ed15-8f74-45bd-b07d-7c543913e7dc" />
+    <UnitTestResult executionId="704884b0-16b5-44a8-9d93-efc0fb69435a" testId="a57015bd-4e2a-47e2-3160-3cf049d9356b" testName="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.VendorSensorProbe_AndDpapiRoundTrip_AndPresentMonBuffer_WorkCleanlyOnHost" computerName="BI3L" duration="00:00:01.8256223" startTime="2026-12-18T04:54:13.6763327-03:00" endTime="2026-12-18T04:54:15.4810232-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="704884b0-16b5-44a8-9d93-efc0fb69435a" />
+    <UnitTestResult executionId="4e9888cb-f22a-4be2-aaca-fc9ec893a68b" testId="4359f2e0-b68b-063a-84ed-bf090653afae" testName="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.GuidedOptimizationOrchestrator_EnforcesIgnite31FlowContractAndCreatesVerifiedSnapshot" computerName="BI3L" duration="00:00:02.3789809" startTime="2026-12-18T04:54:13.7561453-03:00" endTime="2026-12-18T04:54:16.1357925-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e9888cb-f22a-4be2-aaca-fc9ec893a68b" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.GuidedOptimizationOrchestrator_EnforcesIgnite31FlowContractAndCreatesVerifiedSnapshot" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="4359f2e0-b68b-063a-84ed-bf090653afae">
+      <Execution id="4e9888cb-f22a-4be2-aaca-fc9ec893a68b" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests" name="GuidedOptimizationOrchestrator_EnforcesIgnite31FlowContractAndCreatesVerifiedSnapshot" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.Ignite31NativeProviders_CpuTopologyDriversPowerDebloatAndTuning_WorkReadOnly" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="21d81d08-abfb-f765-43d1-110b2c642286">
+      <Execution id="0c39f7c3-1388-4701-ad5d-de44eb04b1f6" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests" name="Ignite31NativeProviders_CpuTopologyDriversPowerDebloatAndTuning_WorkReadOnly" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.SystemInventoryAndHardwareProviders_ReturnRealDataAndRespectDriverFreePolicy" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="9494dd41-ba6e-e8b4-d089-ce5409f756b8">
+      <Execution id="68a6a598-4df9-497e-929c-4dce42c930b0" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests" name="SystemInventoryAndHardwareProviders_ReturnRealDataAndRespectDriverFreePolicy" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.WindowsReadOnlyInventories_EnumerateRealDataWithoutMutatingHost" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="6e7c01b6-d67a-e9be-a0da-3ab8bfa7926f">
+      <Execution id="801723aa-ae61-41b6-9e6d-824c7360aebc" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests" name="WindowsReadOnlyInventories_EnumerateRealDataWithoutMutatingHost" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.ActionExecution_IsolatedHkcuStartupToggle_ExecutesVerifiesAndRollsBackViaCas" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="5ba3a9c0-ed67-3c6d-58ba-ab8f865ad122">
+      <Execution id="dbd6ed15-8f74-45bd-b07d-7c543913e7dc" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests" name="ActionExecution_IsolatedHkcuStartupToggle_ExecutesVerifiesAndRollsBackViaCas" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.WorkloadRules_DisposableChildProcess_AppliesVerifiesAndRestoresPriorityViaCas" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="5bde6a1f-ddf1-eb4c-7662-dd3de9946cb5">
+      <Execution id="47797406-5d93-4936-ab75-3686744770b0" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests" name="WorkloadRules_DisposableChildProcess_AppliesVerifiesAndRestoresPriorityViaCas" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.VendorSensorProbe_AndDpapiRoundTrip_AndPresentMonBuffer_WorkCleanlyOnHost" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="a57015bd-4e2a-47e2-3160-3cf049d9356b">
+      <Execution id="704884b0-16b5-44a8-9d93-efc0fb69435a" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests" name="VendorSensorProbe_AndDpapiRoundTrip_AndPresentMonBuffer_WorkCleanlyOnHost" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests.SessionAgent_SingleInstanceMutexAndOptInStartupReadback_WorkOnRealWindows" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="57afa377-3689-26e0-bc0d-6b8e066daf73">
+      <Execution id="9cbd503b-6755-4f17-90d7-79826909c7c7" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.Ignite40RealWindowsExecutionTests" name="SessionAgent_SingleInstanceMutexAndOptInStartupReadback_WorkOnRealWindows" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests.BrokerPipeServer_AcceptsValidPingAndRejectsReplayOverLocalNamedPipe" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.integration\bin\release\net10.0-windows\nexcore.tests.integration.dll" id="c0d9900c-3ae1-7ba9-3aaf-8064cd093cd6">
+      <Execution id="3e125b84-4c56-439f-b027-5cbbc5df27ba" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Integration.WindowsReadOnlyIntegrationTests" name="BrokerPipeServer_AcceptsValidPingAndRejectsReplayOverLocalNamedPipe" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="5bde6a1f-ddf1-eb4c-7662-dd3de9946cb5" executionId="47797406-5d93-4936-ab75-3686744770b0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e7c01b6-d67a-e9be-a0da-3ab8bfa7926f" executionId="801723aa-ae61-41b6-9e6d-824c7360aebc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9494dd41-ba6e-e8b4-d089-ce5409f756b8" executionId="68a6a598-4df9-497e-929c-4dce42c930b0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21d81d08-abfb-f765-43d1-110b2c642286" executionId="0c39f7c3-1388-4701-ad5d-de44eb04b1f6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c0d9900c-3ae1-7ba9-3aaf-8064cd093cd6" executionId="3e125b84-4c56-439f-b027-5cbbc5df27ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57afa377-3689-26e0-bc0d-6b8e066daf73" executionId="9cbd503b-6755-4f17-90d7-79826909c7c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ba3a9c0-ed67-3c6d-58ba-ab8f865ad122" executionId="dbd6ed15-8f74-45bd-b07d-7c543913e7dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a57015bd-4e2a-47e2-3160-3cf049d9356b" executionId="704884b0-16b5-44a8-9d93-efc0fb69435a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4359f2e0-b68b-063a-84ed-bf090653afae" executionId="4e9888cb-f22a-4be2-aaca-fc9ec893a68b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados que não estão em uma lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos os resultados carregados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="9" executed="9" passed="9" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.2+dd36e86129 (64-bit .NET 10.0.16)&#xD;
+[xUnit.net 00:00:00.16]   Discovering: Nexcore.Tests.Integration&#xD;
+[xUnit.net 00:00:00.24]   Discovered:  Nexcore.Tests.Integration&#xD;
+[xUnit.net 00:00:00.28]   Starting:    Nexcore.Tests.Integration&#xD;
+[xUnit.net 00:00:04.19]   Finished:    Nexcore.Tests.Integration&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

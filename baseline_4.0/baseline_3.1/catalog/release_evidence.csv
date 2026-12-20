@@ -1,0 +1,8 @@
+gate,owner,status,commit,environment,evidence,blocking_reason
+Build Release,Release,BLOCKED,,,,SDK Windows unavailable
+Code audit,Security,BLOCKED,,,,Final application absent
+Runtime AC,QA,NOT_RUN,,,,No app
+Benchmarks,Performance,NOT_RUN,,,,No hardware or captures
+Signing,Release,BLOCKED,,,,No verified identity or certificate
+VM install,QA,NOT_RUN,,,,No installer
+Public distribution,Release,BLOCKED,,,,Upstream gates pending

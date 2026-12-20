@@ -1,0 +1,1498 @@
+{
+  "schema_version": 5,
+  "status": "specification_only",
+  "actions": [
+    {
+      "id": "inventory.system",
+      "module": "F01",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S01",
+        "S25"
+      ],
+      "ac_ids": [
+        "AC01",
+        "AC21"
+      ],
+      "rollback": "none",
+      "description": "Detectar SO/arquitetura/usuário",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "cpu.topology",
+      "module": "F02",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S25"
+      ],
+      "ac_ids": [
+        "AC02",
+        "AC41",
+        "AC42"
+      ],
+      "rollback": "none",
+      "description": "Topologia e métricas",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "power.plan.switch",
+      "module": "F02",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S06",
+        "S28"
+      ],
+      "ac_ids": [
+        "AC03",
+        "AC18",
+        "AC21",
+        "AC43",
+        "AC63",
+        "AC65"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Troca de plano existente suportado",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "cpu.parking.inspect",
+      "module": "F02",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S06"
+      ],
+      "ac_ids": [
+        "AC02",
+        "AC21"
+      ],
+      "rollback": "none",
+      "description": "Consultar estacionamento quando exposto",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "gpu.sensors",
+      "module": "F03",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S15",
+        "S23",
+        "S24"
+      ],
+      "ac_ids": [
+        "AC04"
+      ],
+      "rollback": "none",
+      "description": "Sensores somente leitura",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "memory.pressure",
+      "module": "F04",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S07"
+      ],
+      "ac_ids": [
+        "AC05"
+      ],
+      "rollback": "none",
+      "description": "Diagnóstico de pressão e commit",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "process.graceful.close",
+      "module": "F05",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S26"
+      ],
+      "ac_ids": [
+        "AC06",
+        "AC21"
+      ],
+      "rollback": "none",
+      "description": "Solicitar fechamento de app selecionado",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "startup.inspect",
+      "module": "F06",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S02",
+        "S26"
+      ],
+      "ac_ids": [
+        "AC07"
+      ],
+      "rollback": "none",
+      "description": "Inventário da inicialização",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "startup.thirdparty.preference",
+      "module": "F06",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S02"
+      ],
+      "ac_ids": [
+        "AC07",
+        "AC18"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Gerenciar preferência de app opcional documentada",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "debloat.inventory",
+      "module": "F07",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S09",
+        "S16",
+        "S17"
+      ],
+      "ac_ids": [
+        "AC08",
+        "AC44",
+        "AC45"
+      ],
+      "rollback": "none",
+      "description": "Inventariar apps e componentes opcionais",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "service.inspect",
+      "module": "F08",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S29"
+      ],
+      "ac_ids": [
+        "AC09"
+      ],
+      "rollback": "none",
+      "description": "Estado e dependências",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "service.optional.thirdparty",
+      "module": "F08",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S29"
+      ],
+      "ac_ids": [
+        "AC09",
+        "AC18",
+        "AC21"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Somente serviço de terceiros independente e homologado",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "privacy.inspect",
+      "module": "F09",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S11"
+      ],
+      "ac_ids": [
+        "AC10"
+      ],
+      "rollback": "none",
+      "description": "Preferências e política efetiva",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "registry.inspect",
+      "module": "F10",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S27",
+        "S31"
+      ],
+      "ac_ids": [
+        "AC11"
+      ],
+      "rollback": "none",
+      "description": "Inventário de valores restritos",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "storage.preview",
+      "module": "F11",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S34",
+        "S35"
+      ],
+      "ac_ids": [
+        "AC12"
+      ],
+      "rollback": "none",
+      "description": "Inventário temporário e espaço",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "storage.temp.confirmed",
+      "module": "F11",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S34",
+        "S35"
+      ],
+      "ac_ids": [
+        "AC12",
+        "AC19"
+      ],
+      "rollback": "none",
+      "description": "Limpeza seletiva explicitamente confirmada",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "apps.inventory",
+      "module": "F12",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S09",
+        "S10"
+      ],
+      "ac_ids": [
+        "AC13"
+      ],
+      "rollback": "none",
+      "description": "Inventário Win32/MSIX/WinGet",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "apps.uninstall.official",
+      "module": "F12",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S36"
+      ],
+      "ac_ids": [
+        "AC08",
+        "AC13",
+        "AC19",
+        "AC46",
+        "AC47",
+        "AC69"
+      ],
+      "rollback": "none",
+      "description": "Desinstalação suportada interativa",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "gaming.profile",
+      "module": "F13",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S06",
+        "S28"
+      ],
+      "ac_ids": [
+        "AC03",
+        "AC14",
+        "AC18"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Perfil temporário limitado a ações R1 homologadas",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "latency.capture",
+      "module": "F14",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S08",
+        "S20"
+      ],
+      "ac_ids": [
+        "AC15",
+        "AC25"
+      ],
+      "rollback": "none",
+      "description": "Captura autorizada e limitada",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "benchmark.frames",
+      "module": "F15",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S19",
+        "S08"
+      ],
+      "ac_ids": [
+        "AC16",
+        "AC22",
+        "AC28"
+      ],
+      "rollback": "none",
+      "description": "Captura de frames autorizada",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "diagnostics.events",
+      "module": "F16",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S08"
+      ],
+      "ac_ids": [
+        "AC17",
+        "AC25"
+      ],
+      "rollback": "none",
+      "description": "Eventos operacionais sanitizados",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "recovery.inspect",
+      "module": "F17",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S02"
+      ],
+      "ac_ids": [
+        "AC18"
+      ],
+      "rollback": "none",
+      "description": "Journal e snapshots",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "settings.local",
+      "module": "F18",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S12"
+      ],
+      "ac_ids": [
+        "AC20",
+        "AC25",
+        "AC70",
+        "AC71"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Preferências locais do IGNITE",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "gaming.workload.observe",
+      "module": "F13",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S44",
+        "S45",
+        "S46"
+      ],
+      "ac_ids": [
+        "AC30",
+        "AC31",
+        "AC32",
+        "AC33",
+        "AC34"
+      ],
+      "rollback": "none",
+      "description": "Diagnóstico explícito de cargas simultâneas; sem mutação",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "cpu.logical.parked",
+      "module": "F02",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S51",
+        "S52",
+        "S53"
+      ],
+      "ac_ids": [
+        "AC41",
+        "AC42",
+        "AC61",
+        "AC64"
+      ],
+      "rollback": "none",
+      "description": "Consultar mapa lógico real e classes; sem escrita",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "power.parking.profile",
+      "module": "F02",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S54",
+        "S28"
+      ],
+      "ac_ids": [
+        "AC43",
+        "AC18",
+        "AC21",
+        "AC64",
+        "AC65"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Perfil clonado e validado; não modificar OEM",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "debloat.features.inspect",
+      "module": "F07",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S55",
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC44",
+        "AC45"
+      ],
+      "rollback": "none",
+      "description": "Inventário de features e capacidades",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "debloat.tasks.inspect",
+      "module": "F07",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC44",
+        "AC45"
+      ],
+      "rollback": "none",
+      "description": "Inventário de tarefas e dependências",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "debloat.preflight",
+      "module": "F07",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S55",
+        "S56",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC45",
+        "AC46",
+        "AC47",
+        "AC68"
+      ],
+      "rollback": "none",
+      "description": "Plano granular, cálculo do escopo e proteção",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "debloat.optional.feature",
+      "module": "F07",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S55",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC45",
+        "AC46",
+        "AC47"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Candidato: recurso opcional específico com reversão comprovada e fonte disponível, nunca segurança",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "debloat.thirdparty.task",
+      "module": "F07",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC45",
+        "AC46",
+        "AC47"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Candidato: tarefa de terceiro independente, sem função protetiva",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "drivers.inventory",
+      "module": "F19",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S59",
+        "S60",
+        "S73"
+      ],
+      "ac_ids": [
+        "AC48",
+        "AC58",
+        "AC66"
+      ],
+      "rollback": "none",
+      "description": "Mapeamento de dispositivos e drivers ativos",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "drivers.scan.offers",
+      "module": "F19",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S61",
+        "S62",
+        "S63",
+        "S64"
+      ],
+      "ac_ids": [
+        "AC49",
+        "AC50",
+        "AC67"
+      ],
+      "rollback": "none",
+      "description": "Consulta oficial explícita, sem mudar sistema/política",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "drivers.export.backup",
+      "module": "F19",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S59",
+        "S71"
+      ],
+      "ac_ids": [
+        "AC52",
+        "AC19"
+      ],
+      "rollback": "none",
+      "description": "Exportação de pacote quando suportada, via caminho aprovado; sem prometer restauração",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "drivers.open.official",
+      "module": "F19",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S64",
+        "S66"
+      ],
+      "ac_ids": [
+        "AC50",
+        "AC51"
+      ],
+      "rollback": "none",
+      "description": "Ajuda opcional; nunca considerar operação concluída via redirecionamento.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "drivers.update.selected",
+      "module": "F19",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S107",
+        "S108"
+      ],
+      "ac_ids": [
+        "AC49",
+        "AC50",
+        "AC51",
+        "AC52",
+        "AC19",
+        "AC97",
+        "AC98"
+      ],
+      "rollback": "none",
+      "description": "Atualizar uma oferta oficial WUA homologada após prévia/consentimento; bloqueada por padrão",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "verification": "required"
+    },
+    {
+      "id": "tuning.capability",
+      "module": "F20",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S67",
+        "S68",
+        "S69",
+        "S70",
+        "S72"
+      ],
+      "ac_ids": [
+        "AC53",
+        "AC54"
+      ],
+      "rollback": "none",
+      "description": "Diagnóstico de compatibilidade e métricas disponíveis",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "tuning.official.handoff",
+      "module": "F20",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S68",
+        "S69",
+        "S70",
+        "S72"
+      ],
+      "ac_ids": [
+        "AC53",
+        "AC54"
+      ],
+      "rollback": "none",
+      "description": "Ajuda opcional; nunca considerar operação concluída via redirecionamento.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "optimization.preview",
+      "module": "F01",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "ac_ids": [
+        "AC55",
+        "AC57"
+      ],
+      "rollback": "none",
+      "description": "Gerar plano real e relatório; não aplica mudanças sozinho",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "cpu.process.snapshot",
+      "module": "F02",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S86",
+        "S87",
+        "S88"
+      ],
+      "ac_ids": [
+        "AC62"
+      ],
+      "rollback": "none",
+      "description": "Contar processos e uso observado na janela",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "power.profile.preview",
+      "module": "F02",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79"
+      ],
+      "ac_ids": [
+        "AC63",
+        "AC65"
+      ],
+      "rollback": "none",
+      "description": "Prévia máximo desempenho CA",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "power.profile.maximum",
+      "module": "F02",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79"
+      ],
+      "ac_ids": [
+        "AC63",
+        "AC65"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ativar clone homologado, consentido, sem ajuste físico",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "drivers.missing.inspect",
+      "module": "F19",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S81",
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "ac_ids": [
+        "AC66"
+      ],
+      "rollback": "none",
+      "description": "Presentes com 28/1, distinguir falha e unknown",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "drivers.missing.offer",
+      "module": "F19",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S85",
+        "S81"
+      ],
+      "ac_ids": [
+        "AC67"
+      ],
+      "rollback": "none",
+      "description": "Relacionar oferta oficial sem instalar",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "debloat.selection.preview",
+      "module": "F07",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S96",
+        "S97"
+      ],
+      "ac_ids": [
+        "AC68"
+      ],
+      "rollback": "none",
+      "description": "Checklist e todos elegíveis; plano imutável",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "apps.removability.inspect",
+      "module": "F12",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S89",
+        "S90",
+        "S91",
+        "S92",
+        "S93",
+        "S95"
+      ],
+      "ac_ids": [
+        "AC69"
+      ],
+      "rollback": "none",
+      "description": "Classificar capacidade oficial de remoção",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "appearance.theme",
+      "module": "F18",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S94"
+      ],
+      "ac_ids": [
+        "AC70",
+        "AC71"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Persistir preferência local e respeitar HC do SO",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "monitor.realtime",
+      "module": "F21",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S99",
+        "S100",
+        "S104",
+        "S105",
+        "S106"
+      ],
+      "ac_ids": [
+        "AC81",
+        "AC82",
+        "AC83",
+        "AC84"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "fps.capture",
+      "module": "F22",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S99",
+        "S100"
+      ],
+      "ac_ids": [
+        "AC83",
+        "AC84",
+        "AC85"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "gaming.rules.apply",
+      "module": "F13",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S118",
+        "S119"
+      ],
+      "ac_ids": [
+        "AC87",
+        "AC88",
+        "AC80"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "background.startup",
+      "module": "F23",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S109",
+        "S110"
+      ],
+      "ac_ids": [
+        "AC77",
+        "AC78",
+        "AC79",
+        "AC80"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "profile.restore.compare",
+      "module": "F23",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S109",
+        "S110"
+      ],
+      "ac_ids": [
+        "AC79",
+        "AC80",
+        "AC81"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "diagnostics.etw",
+      "module": "F24",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S116",
+        "S117"
+      ],
+      "ac_ids": [
+        "AC90",
+        "AC91"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "gpu.vendor.tuning.auto",
+      "module": "F20",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S101",
+        "S102",
+        "S104"
+      ],
+      "ac_ids": [
+        "AC92",
+        "AC93",
+        "AC94",
+        "AC95"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "app.update.check",
+      "module": "F25",
+      "risk": "R0",
+      "mode": "read_only",
+      "source_ids": [
+        "S111",
+        "S112"
+      ],
+      "ac_ids": [
+        "AC100",
+        "AC101"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope"
+      ],
+      "verification": "provider_quality"
+    },
+    {
+      "id": "app.update.download",
+      "module": "F25",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S111",
+        "S112",
+        "S114",
+        "S115"
+      ],
+      "ac_ids": [
+        "AC100",
+        "AC101",
+        "AC102"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "app.update.install",
+      "module": "F25",
+      "risk": "R2",
+      "mode": "candidate",
+      "source_ids": [
+        "S114",
+        "S115"
+      ],
+      "ac_ids": [
+        "AC101",
+        "AC102",
+        "AC103",
+        "AC104"
+      ],
+      "rollback": "none",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    },
+    {
+      "id": "hud.local.preferences",
+      "module": "F22",
+      "risk": "R1",
+      "mode": "candidate",
+      "source_ids": [
+        "S99",
+        "S100"
+      ],
+      "ac_ids": [
+        "AC85",
+        "AC86",
+        "AC106"
+      ],
+      "rollback": "compare_and_swap",
+      "description": "Ver docs 4.0 e matriz de capacidades; não executar sem gate.",
+      "approved": false,
+      "automatic": false,
+      "prerequisites": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "verification": "observed_post_state"
+    }
+  ]
+}

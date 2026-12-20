@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "states": [
+    "idle",
+    "discovering",
+    "plan_ready",
+    "awaiting_consent",
+    "preparing",
+    "applying",
+    "verifying",
+    "done",
+    "partial",
+    "cancelled",
+    "blocked",
+    "restart_pending"
+  ],
+  "progress": "determinate only when bounded actionable/verification units are known; count attempted and verified separately; indeterminate for discovery; show 100% of executed work only after terminal, label partial vs success",
+  "rules": [
+    "start read-only",
+    "freeze approved plan hash",
+    "separate R1 from R2 per-item",
+    "no drivers/tuning in one-click cycle",
+    "journal before write",
+    "no fake time",
+    "report before-after measured only",
+    "no power profile/core parking mutation in one-click cycle",
+    "no background startup/update/tuning/driver installation in one-click cycle",
+    "no auto-reapply R2 at boot"
+  ]
+}

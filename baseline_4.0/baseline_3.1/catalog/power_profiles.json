@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "default": "read_only",
+  "approved_profiles": [],
+  "profiles": [
+    {
+      "id": "balanced",
+      "label": "Equilibrado",
+      "settings": {}
+    },
+    {
+      "id": "high",
+      "label": "Alto desempenho",
+      "settings": {}
+    },
+    {
+      "id": "maximum_ac",
+      "label": "Máximo desempenho (CA)",
+      "kind": "clone_candidate",
+      "settings": {
+        "PROCTHROTTLEMIN": 100,
+        "PROCTHROTTLEMAX": 100,
+        "PERFEPP": 0,
+        "PERFBOOSTMODE": "preserve OEM enabled boost / supported validated choice"
+      },
+      "not_parking": true,
+      "dc_unchanged": true,
+      "automatic": false
+    }
+  ],
+  "parking_separate": {
+    "CPMINCORES": 100,
+    "CPMAXCORES": "must support 100 or block",
+    "explicit_only": true,
+    "not_in_maximum_profile": true
+  },
+  "gates": [
+    "AC mains stable",
+    "supported setting indices",
+    "OEM policy allows",
+    "thermal/power limits known",
+    "no ownership conflict",
+    "journal durable",
+    "consent",
+    "physical hardware homologation",
+    "verify effective values",
+    "compare-and-swap rollback"
+  ],
+  "never": [
+    "voltage",
+    "MSR",
+    "firmware",
+    "disable thermal protection",
+    "remove OEM policy",
+    "force frequency",
+    "automatic battery changes"
+  ]
+}

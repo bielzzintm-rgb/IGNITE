@@ -1,0 +1,2375 @@
+﻿2026-12-19 20:02:22.466   Log opened. (Time zone: UTC-03:00)
+2026-12-19 20:02:22.466   Setup version: Inno Setup version 6.7.3
+2026-12-19 20:02:22.466   Original Setup EXE: C:\IgniteSandboxIn\IGNITE_Setup_x64.exe
+2026-12-19 20:02:22.466   Setup command line: /SL5="$40202,48635653,937984,C:\IgniteSandboxIn\IGNITE_Setup_x64.exe" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\IgniteSandboxOut\install.log" 
+2026-12-19 20:02:22.466   Windows version: 10.0.26100
+2026-12-19 20:02:22.482   Windows architecture: x64 (64-bit)
+2026-12-19 20:02:22.482   Machine types supported by system: x86 x64
+2026-12-19 20:02:22.482   User privileges: Administrative
+2026-12-19 20:02:22.482   Administrative install mode: Yes
+2026-12-19 20:02:22.482   Install mode root key: HKEY_LOCAL_MACHINE
+2026-12-19 20:02:24.159   64-bit install mode: Yes
+2026-12-19 20:02:24.159   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-19 20:02:24.160   Created protected temporary directory: C:\Users\WDAGUtilityAccount\AppData\Local\Temp\is-S96R39IFYJ.tmp
+2026-12-19 20:02:24.537   Found 415 files to register with RestartManager.
+2026-12-19 20:02:24.538   Calling RestartManager's RmGetList.
+2026-12-19 20:02:24.693   RmGetList finished successfully.
+2026-12-19 20:02:24.693   RestartManager found no applications using one of our files.
+2026-12-19 20:02:24.696   Starting the installation process.
+2026-12-19 20:02:24.696   Creating directory: C:\Program Files\IGNITE
+2026-12-19 20:02:24.696   Directory for uninstall files: C:\Program Files\IGNITE
+2026-12-19 20:02:24.696   Creating new uninstall log: C:\Program Files\IGNITE\unins000.dat
+2026-12-19 20:02:24.744   -- File entry --
+2026-12-19 20:02:24.746   Dest filename: C:\Program Files\IGNITE\unins000.exe
+2026-12-19 20:02:24.747   Non-default bitness: 32-bit
+2026-12-19 20:02:24.760   Time stamp of our file: 2026-12-19 20:02:22.143
+2026-12-19 20:02:24.760   Installing the file.
+2026-12-19 20:02:24.787   Successfully installed the file.
+2026-12-19 20:02:24.793   -- File entry --
+2026-12-19 20:02:24.793   Dest filename: C:\Program Files\IGNITE\Accessibility.dll
+2026-12-19 20:02:24.793   Time stamp of our file: 2026-11-19 21:31:36.000
+2026-12-19 20:02:24.793   Installing the file.
+2026-12-19 20:02:24.793   Successfully installed the file.
+2026-12-19 20:02:24.793   -- File entry --
+2026-12-19 20:02:24.793   Dest filename: C:\Program Files\IGNITE\clretwrc.dll
+2026-12-19 20:02:24.793   Time stamp of our file: 2026-11-19 20:25:56.000
+2026-12-19 20:02:24.793   Installing the file.
+2026-12-19 20:02:24.808   Successfully installed the file.
+2026-12-19 20:02:24.808   -- File entry --
+2026-12-19 20:02:24.808   Dest filename: C:\Program Files\IGNITE\clrgc.dll
+2026-12-19 20:02:24.808   Time stamp of our file: 2026-11-19 20:25:10.000
+2026-12-19 20:02:24.808   Installing the file.
+2026-12-19 20:02:24.840   Successfully installed the file.
+2026-12-19 20:02:24.846   -- File entry --
+2026-12-19 20:02:24.846   Dest filename: C:\Program Files\IGNITE\clrgcexp.dll
+2026-12-19 20:02:24.846   Time stamp of our file: 2026-11-19 20:25:10.000
+2026-12-19 20:02:24.846   Installing the file.
+2026-12-19 20:02:24.856   Successfully installed the file.
+2026-12-19 20:02:24.856   -- File entry --
+2026-12-19 20:02:24.856   Dest filename: C:\Program Files\IGNITE\clrjit.dll
+2026-12-19 20:02:24.872   Time stamp of our file: 2026-11-19 20:26:10.000
+2026-12-19 20:02:24.872   Installing the file.
+2026-12-19 20:02:24.951   Successfully installed the file.
+2026-12-19 20:02:24.951   -- File entry --
+2026-12-19 20:02:24.951   Dest filename: C:\Program Files\IGNITE\CommunityToolkit.Mvvm.dll
+2026-12-19 20:02:24.951   Time stamp of our file: 2024-12-12 04:54:40.000
+2026-12-19 20:02:24.951   Installing the file.
+2026-12-19 20:02:24.967   Successfully installed the file.
+2026-12-19 20:02:24.967   -- File entry --
+2026-12-19 20:02:24.967   Dest filename: C:\Program Files\IGNITE\coreclr.dll
+2026-12-19 20:02:24.967   Time stamp of our file: 2026-11-19 20:27:00.000
+2026-12-19 20:02:24.967   Installing the file.
+2026-12-19 20:02:25.140   Successfully installed the file.
+2026-12-19 20:02:25.140   -- File entry --
+2026-12-19 20:02:25.140   Dest filename: C:\Program Files\IGNITE\createdump.exe
+2026-12-19 20:02:25.140   Time stamp of our file: 2026-11-19 20:25:58.000
+2026-12-19 20:02:25.140   Installing the file.
+2026-12-19 20:02:25.140   Successfully installed the file.
+2026-12-19 20:02:25.140   -- File entry --
+2026-12-19 20:02:25.140   Dest filename: C:\Program Files\IGNITE\D3DCompiler_47_cor3.dll
+2026-12-19 20:02:25.140   Time stamp of our file: 2026-01-27 03:18:40.000
+2026-12-19 20:02:25.140   Installing the file.
+2026-12-19 20:02:25.329   Successfully installed the file.
+2026-12-19 20:02:25.329   -- File entry --
+2026-12-19 20:02:25.329   Dest filename: C:\Program Files\IGNITE\DirectWriteForwarder.dll
+2026-12-19 20:02:25.329   Time stamp of our file: 2026-11-19 22:04:20.000
+2026-12-19 20:02:25.329   Installing the file.
+2026-12-19 20:02:25.345   Successfully installed the file.
+2026-12-19 20:02:25.345   -- File entry --
+2026-12-19 20:02:25.345   Dest filename: C:\Program Files\IGNITE\e_sqlite3.dll
+2026-12-19 20:02:25.345   Time stamp of our file: 2026-10-12 16:09:38.000
+2026-12-19 20:02:25.345   Installing the file.
+2026-12-19 20:02:25.439   Successfully installed the file.
+2026-12-19 20:02:25.439   -- File entry --
+2026-12-19 20:02:25.439   Dest filename: C:\Program Files\IGNITE\hostfxr.dll
+2026-12-19 20:02:25.439   Time stamp of our file: 2026-11-19 20:43:16.000
+2026-12-19 20:02:25.439   Installing the file.
+2026-12-19 20:02:25.455   Successfully installed the file.
+2026-12-19 20:02:25.455   -- File entry --
+2026-12-19 20:02:25.455   Dest filename: C:\Program Files\IGNITE\hostpolicy.dll
+2026-12-19 20:02:25.455   Time stamp of our file: 2026-11-19 20:43:16.000
+2026-12-19 20:02:25.455   Installing the file.
+2026-12-19 20:02:25.471   Successfully installed the file.
+2026-12-19 20:02:25.471   -- File entry --
+2026-12-19 20:02:25.471   Dest filename: C:\Program Files\IGNITE\Ignite.AdminBroker.deps.json
+2026-12-19 20:02:25.471   Time stamp of our file: 2026-12-19 19:36:38.000
+2026-12-19 20:02:25.471   Installing the file.
+2026-12-19 20:02:25.471   Successfully installed the file.
+2026-12-19 20:02:25.471   -- File entry --
+2026-12-19 20:02:25.471   Dest filename: C:\Program Files\IGNITE\Ignite.AdminBroker.dll
+2026-12-19 20:02:25.471   Time stamp of our file: 2026-12-19 19:36:38.000
+2026-12-19 20:02:25.471   Installing the file.
+2026-12-19 20:02:25.487   Successfully installed the file.
+2026-12-19 20:02:25.487   -- File entry --
+2026-12-19 20:02:25.487   Dest filename: C:\Program Files\IGNITE\Ignite.AdminBroker.exe
+2026-12-19 20:02:25.487   Time stamp of our file: 2026-12-19 19:36:38.000
+2026-12-19 20:02:25.487   Installing the file.
+2026-12-19 20:02:25.487   Successfully installed the file.
+2026-12-19 20:02:25.487   -- File entry --
+2026-12-19 20:02:25.487   Dest filename: C:\Program Files\IGNITE\Ignite.AdminBroker.pdb
+2026-12-19 20:02:25.487   Time stamp of our file: 2026-12-19 19:36:38.000
+2026-12-19 20:02:25.487   Installing the file.
+2026-12-19 20:02:25.502   Successfully installed the file.
+2026-12-19 20:02:25.502   -- File entry --
+2026-12-19 20:02:25.502   Dest filename: C:\Program Files\IGNITE\Ignite.AdminBroker.runtimeconfig.json
+2026-12-19 20:02:25.502   Time stamp of our file: 2026-12-19 19:36:38.000
+2026-12-19 20:02:25.502   Installing the file.
+2026-12-19 20:02:25.502   Successfully installed the file.
+2026-12-19 20:02:25.502   -- File entry --
+2026-12-19 20:02:25.502   Dest filename: C:\Program Files\IGNITE\IGNITE.deps.json
+2026-12-19 20:02:25.502   Time stamp of our file: 2026-12-19 19:36:50.000
+2026-12-19 20:02:25.502   Installing the file.
+2026-12-19 20:02:25.502   Successfully installed the file.
+2026-12-19 20:02:25.502   -- File entry --
+2026-12-19 20:02:25.502   Dest filename: C:\Program Files\IGNITE\IGNITE.dll
+2026-12-19 20:02:25.502   Time stamp of our file: 2026-12-19 19:36:50.000
+2026-12-19 20:02:25.502   Installing the file.
+2026-12-19 20:02:25.550   Successfully installed the file.
+2026-12-19 20:02:25.550   -- File entry --
+2026-12-19 20:02:25.550   Dest filename: C:\Program Files\IGNITE\IGNITE.exe
+2026-12-19 20:02:25.550   Time stamp of our file: 2026-12-19 19:36:50.000
+2026-12-19 20:02:25.550   Installing the file.
+2026-12-19 20:02:25.550   Successfully installed the file.
+2026-12-19 20:02:25.550   -- File entry --
+2026-12-19 20:02:25.550   Dest filename: C:\Program Files\IGNITE\IGNITE.pdb
+2026-12-19 20:02:25.550   Time stamp of our file: 2026-12-19 19:36:50.000
+2026-12-19 20:02:25.550   Installing the file.
+2026-12-19 20:02:25.566   Successfully installed the file.
+2026-12-19 20:02:25.566   -- File entry --
+2026-12-19 20:02:25.566   Dest filename: C:\Program Files\IGNITE\IGNITE.runtimeconfig.json
+2026-12-19 20:02:25.566   Time stamp of our file: 2026-12-19 19:36:50.000
+2026-12-19 20:02:25.566   Installing the file.
+2026-12-19 20:02:25.581   Successfully installed the file.
+2026-12-19 20:02:25.581   -- File entry --
+2026-12-19 20:02:25.581   Dest filename: C:\Program Files\IGNITE\Microsoft.CSharp.dll
+2026-12-19 20:02:25.581   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:25.581   Installing the file.
+2026-12-19 20:02:25.613   Successfully installed the file.
+2026-12-19 20:02:25.613   -- File entry --
+2026-12-19 20:02:25.613   Dest filename: C:\Program Files\IGNITE\Microsoft.Data.Sqlite.dll
+2026-12-19 20:02:25.629   Time stamp of our file: 2025-10-23 21:51:04.000
+2026-12-19 20:02:25.629   Installing the file.
+2026-12-19 20:02:25.629   Successfully installed the file.
+2026-12-19 20:02:25.629   -- File entry --
+2026-12-19 20:02:25.629   Dest filename: C:\Program Files\IGNITE\Microsoft.DiaSymReader.Native.amd64.dll
+2026-12-19 20:02:25.629   Time stamp of our file: 2026-10-14 13:08:44.000
+2026-12-19 20:02:25.629   Installing the file.
+2026-12-19 20:02:25.723   Successfully installed the file.
+2026-12-19 20:02:25.723   -- File entry --
+2026-12-19 20:02:25.723   Dest filename: C:\Program Files\IGNITE\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+2026-12-19 20:02:25.723   Time stamp of our file: 2025-10-23 21:11:28.000
+2026-12-19 20:02:25.723   Installing the file.
+2026-12-19 20:02:25.723   Successfully installed the file.
+2026-12-19 20:02:25.723   -- File entry --
+2026-12-19 20:02:25.723   Dest filename: C:\Program Files\IGNITE\Microsoft.Extensions.DependencyInjection.dll
+2026-12-19 20:02:25.739   Time stamp of our file: 2025-10-23 21:15:54.000
+2026-12-19 20:02:25.739   Installing the file.
+2026-12-19 20:02:25.739   Successfully installed the file.
+2026-12-19 20:02:25.739   -- File entry --
+2026-12-19 20:02:25.739   Dest filename: C:\Program Files\IGNITE\Microsoft.VisualBasic.Core.dll
+2026-12-19 20:02:25.739   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:25.739   Installing the file.
+2026-12-19 20:02:25.787   Successfully installed the file.
+2026-12-19 20:02:25.787   -- File entry --
+2026-12-19 20:02:25.787   Dest filename: C:\Program Files\IGNITE\Microsoft.VisualBasic.dll
+2026-12-19 20:02:25.787   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:25.787   Installing the file.
+2026-12-19 20:02:25.802   Successfully installed the file.
+2026-12-19 20:02:25.802   -- File entry --
+2026-12-19 20:02:25.802   Dest filename: C:\Program Files\IGNITE\Microsoft.Win32.Primitives.dll
+2026-12-19 20:02:25.802   Time stamp of our file: 2026-11-19 20:44:12.000
+2026-12-19 20:02:25.802   Installing the file.
+2026-12-19 20:02:25.802   Successfully installed the file.
+2026-12-19 20:02:25.802   -- File entry --
+2026-12-19 20:02:25.802   Dest filename: C:\Program Files\IGNITE\Microsoft.Win32.Registry.AccessControl.dll
+2026-12-19 20:02:25.802   Time stamp of our file: 2026-11-19 22:04:02.000
+2026-12-19 20:02:25.802   Installing the file.
+2026-12-19 20:02:25.802   Successfully installed the file.
+2026-12-19 20:02:25.802   -- File entry --
+2026-12-19 20:02:25.802   Dest filename: C:\Program Files\IGNITE\Microsoft.Win32.Registry.dll
+2026-12-19 20:02:25.802   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:25.802   Installing the file.
+2026-12-19 20:02:25.818   Successfully installed the file.
+2026-12-19 20:02:25.818   -- File entry --
+2026-12-19 20:02:25.818   Dest filename: C:\Program Files\IGNITE\Microsoft.Win32.SystemEvents.dll
+2026-12-19 20:02:25.818   Time stamp of our file: 2026-11-19 22:04:04.000
+2026-12-19 20:02:25.818   Installing the file.
+2026-12-19 20:02:25.818   Successfully installed the file.
+2026-12-19 20:02:25.818   -- File entry --
+2026-12-19 20:02:25.818   Dest filename: C:\Program Files\IGNITE\mscordaccore.dll
+2026-12-19 20:02:25.818   Time stamp of our file: 2026-11-19 20:25:12.000
+2026-12-19 20:02:25.834   Installing the file.
+2026-12-19 20:02:25.881   Successfully installed the file.
+2026-12-19 20:02:25.881   -- File entry --
+2026-12-19 20:02:25.881   Dest filename: C:\Program Files\IGNITE\mscordaccore_amd64_amd64_10.0.1626.57010.dll
+2026-12-19 20:02:25.881   Time stamp of our file: 2026-11-19 20:25:12.000
+2026-12-19 20:02:25.881   Installing the file.
+2026-12-19 20:02:25.897   Successfully installed the file.
+2026-12-19 20:02:25.897   -- File entry --
+2026-12-19 20:02:25.897   Dest filename: C:\Program Files\IGNITE\mscordbi.dll
+2026-12-19 20:02:25.897   Time stamp of our file: 2026-11-19 20:25:12.000
+2026-12-19 20:02:25.897   Installing the file.
+2026-12-19 20:02:25.944   Successfully installed the file.
+2026-12-19 20:02:25.944   -- File entry --
+2026-12-19 20:02:25.944   Dest filename: C:\Program Files\IGNITE\mscorlib.dll
+2026-12-19 20:02:25.944   Time stamp of our file: 2026-11-19 20:47:56.000
+2026-12-19 20:02:25.944   Installing the file.
+2026-12-19 20:02:25.944   Successfully installed the file.
+2026-12-19 20:02:25.944   -- File entry --
+2026-12-19 20:02:25.944   Dest filename: C:\Program Files\IGNITE\mscorrc.dll
+2026-12-19 20:02:25.944   Time stamp of our file: 2026-11-19 20:26:04.000
+2026-12-19 20:02:25.944   Installing the file.
+2026-12-19 20:02:25.960   Successfully installed the file.
+2026-12-19 20:02:25.960   -- File entry --
+2026-12-19 20:02:25.960   Dest filename: C:\Program Files\IGNITE\msquic.dll
+2026-12-19 20:02:25.960   Time stamp of our file: 2026-11-12 21:07:46.000
+2026-12-19 20:02:25.960   Installing the file.
+2026-12-19 20:02:25.975   Successfully installed the file.
+2026-12-19 20:02:25.975   -- File entry --
+2026-12-19 20:02:25.991   Dest filename: C:\Program Files\IGNITE\netstandard.dll
+2026-12-19 20:02:25.991   Time stamp of our file: 2026-11-19 20:48:22.000
+2026-12-19 20:02:25.991   Installing the file.
+2026-12-19 20:02:25.991   Successfully installed the file.
+2026-12-19 20:02:25.991   -- File entry --
+2026-12-19 20:02:25.991   Dest filename: C:\Program Files\IGNITE\Nexcore.Benchmark.dll
+2026-12-19 20:02:25.991   Time stamp of our file: 2026-12-19 19:36:42.000
+2026-12-19 20:02:25.991   Installing the file.
+2026-12-19 20:02:25.991   Successfully installed the file.
+2026-12-19 20:02:25.991   -- File entry --
+2026-12-19 20:02:25.991   Dest filename: C:\Program Files\IGNITE\Nexcore.Benchmark.pdb
+2026-12-19 20:02:26.007   Time stamp of our file: 2026-12-19 19:36:42.000
+2026-12-19 20:02:26.007   Installing the file.
+2026-12-19 20:02:26.007   Successfully installed the file.
+2026-12-19 20:02:26.007   -- File entry --
+2026-12-19 20:02:26.007   Dest filename: C:\Program Files\IGNITE\Nexcore.Core.dll
+2026-12-19 20:02:26.007   Time stamp of our file: 2026-12-19 19:36:32.000
+2026-12-19 20:02:26.007   Installing the file.
+2026-12-19 20:02:26.023   Successfully installed the file.
+2026-12-19 20:02:26.023   -- File entry --
+2026-12-19 20:02:26.023   Dest filename: C:\Program Files\IGNITE\Nexcore.Core.pdb
+2026-12-19 20:02:26.023   Time stamp of our file: 2026-12-19 19:36:32.000
+2026-12-19 20:02:26.023   Installing the file.
+2026-12-19 20:02:26.023   Successfully installed the file.
+2026-12-19 20:02:26.023   -- File entry --
+2026-12-19 20:02:26.023   Dest filename: C:\Program Files\IGNITE\Nexcore.Hardware.dll
+2026-12-19 20:02:26.023   Time stamp of our file: 2026-12-19 19:36:34.000
+2026-12-19 20:02:26.038   Installing the file.
+2026-12-19 20:02:26.038   Successfully installed the file.
+2026-12-19 20:02:26.038   -- File entry --
+2026-12-19 20:02:26.038   Dest filename: C:\Program Files\IGNITE\Nexcore.Hardware.pdb
+2026-12-19 20:02:26.038   Time stamp of our file: 2026-12-19 19:36:34.000
+2026-12-19 20:02:26.038   Installing the file.
+2026-12-19 20:02:26.038   Successfully installed the file.
+2026-12-19 20:02:26.038   -- File entry --
+2026-12-19 20:02:26.038   Dest filename: C:\Program Files\IGNITE\Nexcore.Monitor.dll
+2026-12-19 20:02:26.038   Time stamp of our file: 2026-12-19 19:36:42.000
+2026-12-19 20:02:26.038   Installing the file.
+2026-12-19 20:02:26.054   Successfully installed the file.
+2026-12-19 20:02:26.054   -- File entry --
+2026-12-19 20:02:26.054   Dest filename: C:\Program Files\IGNITE\Nexcore.Monitor.pdb
+2026-12-19 20:02:26.054   Time stamp of our file: 2026-12-19 19:36:42.000
+2026-12-19 20:02:26.054   Installing the file.
+2026-12-19 20:02:26.054   Successfully installed the file.
+2026-12-19 20:02:26.054   -- File entry --
+2026-12-19 20:02:26.054   Dest filename: C:\Program Files\IGNITE\Nexcore.Recovery.dll
+2026-12-19 20:02:26.054   Time stamp of our file: 2026-12-19 19:36:34.000
+2026-12-19 20:02:26.054   Installing the file.
+2026-12-19 20:02:26.054   Successfully installed the file.
+2026-12-19 20:02:26.054   -- File entry --
+2026-12-19 20:02:26.070   Dest filename: C:\Program Files\IGNITE\Nexcore.Recovery.pdb
+2026-12-19 20:02:26.070   Time stamp of our file: 2026-12-19 19:36:34.000
+2026-12-19 20:02:26.070   Installing the file.
+2026-12-19 20:02:26.070   Successfully installed the file.
+2026-12-19 20:02:26.070   -- File entry --
+2026-12-19 20:02:26.070   Dest filename: C:\Program Files\IGNITE\Nexcore.Windows.dll
+2026-12-19 20:02:26.070   Time stamp of our file: 2026-12-19 19:36:36.000
+2026-12-19 20:02:26.070   Installing the file.
+2026-12-19 20:02:26.102   Successfully installed the file.
+2026-12-19 20:02:26.102   -- File entry --
+2026-12-19 20:02:26.102   Dest filename: C:\Program Files\IGNITE\Nexcore.Windows.pdb
+2026-12-19 20:02:26.102   Time stamp of our file: 2026-12-19 19:36:36.000
+2026-12-19 20:02:26.102   Installing the file.
+2026-12-19 20:02:26.102   Successfully installed the file.
+2026-12-19 20:02:26.102   -- File entry --
+2026-12-19 20:02:26.102   Dest filename: C:\Program Files\IGNITE\PenImc_cor3.dll
+2026-12-19 20:02:26.102   Time stamp of our file: 2026-11-19 21:48:24.000
+2026-12-19 20:02:26.117   Installing the file.
+2026-12-19 20:02:26.117   Successfully installed the file.
+2026-12-19 20:02:26.117   -- File entry --
+2026-12-19 20:02:26.117   Dest filename: C:\Program Files\IGNITE\PresentationCore.dll
+2026-12-19 20:02:26.117   Time stamp of our file: 2026-11-19 22:04:22.000
+2026-12-19 20:02:26.117   Installing the file.
+2026-12-19 20:02:26.432   Successfully installed the file.
+2026-12-19 20:02:26.432   -- File entry --
+2026-12-19 20:02:26.432   Dest filename: C:\Program Files\IGNITE\PresentationFramework-SystemCore.dll
+2026-12-19 20:02:26.432   Time stamp of our file: 2026-11-19 22:04:22.000
+2026-12-19 20:02:26.432   Installing the file.
+2026-12-19 20:02:26.432   Successfully installed the file.
+2026-12-19 20:02:26.432   -- File entry --
+2026-12-19 20:02:26.432   Dest filename: C:\Program Files\IGNITE\PresentationFramework-SystemData.dll
+2026-12-19 20:02:26.432   Time stamp of our file: 2026-11-19 22:04:22.000
+2026-12-19 20:02:26.432   Installing the file.
+2026-12-19 20:02:26.448   Successfully installed the file.
+2026-12-19 20:02:26.448   -- File entry --
+2026-12-19 20:02:26.448   Dest filename: C:\Program Files\IGNITE\PresentationFramework-SystemDrawing.dll
+2026-12-19 20:02:26.448   Time stamp of our file: 2026-11-19 22:04:22.000
+2026-12-19 20:02:26.448   Installing the file.
+2026-12-19 20:02:26.448   Successfully installed the file.
+2026-12-19 20:02:26.448   -- File entry --
+2026-12-19 20:02:26.448   Dest filename: C:\Program Files\IGNITE\PresentationFramework-SystemXml.dll
+2026-12-19 20:02:26.448   Time stamp of our file: 2026-11-19 22:04:22.000
+2026-12-19 20:02:26.448   Installing the file.
+2026-12-19 20:02:26.448   Successfully installed the file.
+2026-12-19 20:02:26.448   -- File entry --
+2026-12-19 20:02:26.448   Dest filename: C:\Program Files\IGNITE\PresentationFramework-SystemXmlLinq.dll
+2026-12-19 20:02:26.448   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:26.464   Installing the file.
+2026-12-19 20:02:26.464   Successfully installed the file.
+2026-12-19 20:02:26.464   -- File entry --
+2026-12-19 20:02:26.464   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Aero.dll
+2026-12-19 20:02:26.464   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:26.464   Installing the file.
+2026-12-19 20:02:26.480   Successfully installed the file.
+2026-12-19 20:02:26.480   -- File entry --
+2026-12-19 20:02:26.480   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Aero2.dll
+2026-12-19 20:02:26.480   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:26.480   Installing the file.
+2026-12-19 20:02:26.496   Successfully installed the file.
+2026-12-19 20:02:26.496   -- File entry --
+2026-12-19 20:02:26.496   Dest filename: C:\Program Files\IGNITE\PresentationFramework.AeroLite.dll
+2026-12-19 20:02:26.496   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:26.496   Installing the file.
+2026-12-19 20:02:26.511   Successfully installed the file.
+2026-12-19 20:02:26.511   -- File entry --
+2026-12-19 20:02:26.511   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Classic.dll
+2026-12-19 20:02:26.511   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:26.511   Installing the file.
+2026-12-19 20:02:26.511   Successfully installed the file.
+2026-12-19 20:02:26.527   -- File entry --
+2026-12-19 20:02:26.527   Dest filename: C:\Program Files\IGNITE\PresentationFramework.dll
+2026-12-19 20:02:26.527   Time stamp of our file: 2026-11-19 22:04:32.000
+2026-12-19 20:02:26.527   Installing the file.
+2026-12-19 20:02:27.142   Successfully installed the file.
+2026-12-19 20:02:27.142   -- File entry --
+2026-12-19 20:02:27.142   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Fluent.dll
+2026-12-19 20:02:27.142   Time stamp of our file: 2026-11-19 22:04:24.000
+2026-12-19 20:02:27.142   Installing the file.
+2026-12-19 20:02:27.157   Successfully installed the file.
+2026-12-19 20:02:27.157   -- File entry --
+2026-12-19 20:02:27.157   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Luna.dll
+2026-12-19 20:02:27.173   Time stamp of our file: 2026-11-19 22:04:26.000
+2026-12-19 20:02:27.173   Installing the file.
+2026-12-19 20:02:27.189   Successfully installed the file.
+2026-12-19 20:02:27.189   -- File entry --
+2026-12-19 20:02:27.189   Dest filename: C:\Program Files\IGNITE\PresentationFramework.Royale.dll
+2026-12-19 20:02:27.189   Time stamp of our file: 2026-11-19 22:04:26.000
+2026-12-19 20:02:27.189   Installing the file.
+2026-12-19 20:02:27.205   Successfully installed the file.
+2026-12-19 20:02:27.205   -- File entry --
+2026-12-19 20:02:27.205   Dest filename: C:\Program Files\IGNITE\PresentationNative_cor3.dll
+2026-12-19 20:02:27.205   Time stamp of our file: 2026-11-02 02:08:52.000
+2026-12-19 20:02:27.205   Installing the file.
+2026-12-19 20:02:27.252   Successfully installed the file.
+2026-12-19 20:02:27.252   -- File entry --
+2026-12-19 20:02:27.252   Dest filename: C:\Program Files\IGNITE\PresentationUI.dll
+2026-12-19 20:02:27.252   Time stamp of our file: 2026-11-19 22:04:32.000
+2026-12-19 20:02:27.252   Installing the file.
+2026-12-19 20:02:27.300   Successfully installed the file.
+2026-12-19 20:02:27.300   -- File entry --
+2026-12-19 20:02:27.300   Dest filename: C:\Program Files\IGNITE\ReachFramework.dll
+2026-12-19 20:02:27.315   Time stamp of our file: 2026-11-19 22:04:34.000
+2026-12-19 20:02:27.315   Installing the file.
+2026-12-19 20:02:27.363   Successfully installed the file.
+2026-12-19 20:02:27.378   -- File entry --
+2026-12-19 20:02:27.378   Dest filename: C:\Program Files\IGNITE\SQLitePCLRaw.batteries_v2.dll
+2026-12-19 20:02:27.378   Time stamp of our file: 2025-03-07 16:46:32.000
+2026-12-19 20:02:27.378   Installing the file.
+2026-12-19 20:02:27.378   Successfully installed the file.
+2026-12-19 20:02:27.378   -- File entry --
+2026-12-19 20:02:27.378   Dest filename: C:\Program Files\IGNITE\SQLitePCLRaw.core.dll
+2026-12-19 20:02:27.378   Time stamp of our file: 2025-03-07 16:45:06.000
+2026-12-19 20:02:27.378   Installing the file.
+2026-12-19 20:02:27.378   Successfully installed the file.
+2026-12-19 20:02:27.378   -- File entry --
+2026-12-19 20:02:27.378   Dest filename: C:\Program Files\IGNITE\SQLitePCLRaw.provider.e_sqlite3.dll
+2026-12-19 20:02:27.378   Time stamp of our file: 2025-03-07 16:45:20.000
+2026-12-19 20:02:27.394   Installing the file.
+2026-12-19 20:02:27.394   Successfully installed the file.
+2026-12-19 20:02:27.394   -- File entry --
+2026-12-19 20:02:27.394   Dest filename: C:\Program Files\IGNITE\System.AppContext.dll
+2026-12-19 20:02:27.394   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:27.394   Installing the file.
+2026-12-19 20:02:27.394   Successfully installed the file.
+2026-12-19 20:02:27.394   -- File entry --
+2026-12-19 20:02:27.394   Dest filename: C:\Program Files\IGNITE\System.Buffers.dll
+2026-12-19 20:02:27.394   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:27.394   Installing the file.
+2026-12-19 20:02:27.394   Successfully installed the file.
+2026-12-19 20:02:27.394   -- File entry --
+2026-12-19 20:02:27.410   Dest filename: C:\Program Files\IGNITE\System.CodeDom.dll
+2026-12-19 20:02:27.410   Time stamp of our file: 2026-11-19 22:04:04.000
+2026-12-19 20:02:27.410   Installing the file.
+2026-12-19 20:02:27.426   Successfully installed the file.
+2026-12-19 20:02:27.426   -- File entry --
+2026-12-19 20:02:27.426   Dest filename: C:\Program Files\IGNITE\System.Collections.Concurrent.dll
+2026-12-19 20:02:27.426   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.426   Installing the file.
+2026-12-19 20:02:27.441   Successfully installed the file.
+2026-12-19 20:02:27.441   -- File entry --
+2026-12-19 20:02:27.441   Dest filename: C:\Program Files\IGNITE\System.Collections.dll
+2026-12-19 20:02:27.441   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.441   Installing the file.
+2026-12-19 20:02:27.457   Successfully installed the file.
+2026-12-19 20:02:27.457   -- File entry --
+2026-12-19 20:02:27.457   Dest filename: C:\Program Files\IGNITE\System.Collections.Immutable.dll
+2026-12-19 20:02:27.457   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.457   Installing the file.
+2026-12-19 20:02:27.489   Successfully installed the file.
+2026-12-19 20:02:27.489   -- File entry --
+2026-12-19 20:02:27.489   Dest filename: C:\Program Files\IGNITE\System.Collections.NonGeneric.dll
+2026-12-19 20:02:27.504   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.504   Installing the file.
+2026-12-19 20:02:27.504   Successfully installed the file.
+2026-12-19 20:02:27.504   -- File entry --
+2026-12-19 20:02:27.504   Dest filename: C:\Program Files\IGNITE\System.Collections.Specialized.dll
+2026-12-19 20:02:27.504   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.504   Installing the file.
+2026-12-19 20:02:27.520   Successfully installed the file.
+2026-12-19 20:02:27.520   -- File entry --
+2026-12-19 20:02:27.520   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.Annotations.dll
+2026-12-19 20:02:27.520   Time stamp of our file: 2026-11-19 20:59:16.000
+2026-12-19 20:02:27.520   Installing the file.
+2026-12-19 20:02:27.520   Successfully installed the file.
+2026-12-19 20:02:27.520   -- File entry --
+2026-12-19 20:02:27.520   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.DataAnnotations.dll
+2026-12-19 20:02:27.536   Time stamp of our file: 2026-11-19 20:48:06.000
+2026-12-19 20:02:27.536   Installing the file.
+2026-12-19 20:02:27.536   Successfully installed the file.
+2026-12-19 20:02:27.536   -- File entry --
+2026-12-19 20:02:27.536   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.dll
+2026-12-19 20:02:27.536   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.536   Installing the file.
+2026-12-19 20:02:27.536   Successfully installed the file.
+2026-12-19 20:02:27.536   -- File entry --
+2026-12-19 20:02:27.536   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.EventBasedAsync.dll
+2026-12-19 20:02:27.536   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.536   Installing the file.
+2026-12-19 20:02:27.536   Successfully installed the file.
+2026-12-19 20:02:27.552   -- File entry --
+2026-12-19 20:02:27.552   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.Primitives.dll
+2026-12-19 20:02:27.552   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.552   Installing the file.
+2026-12-19 20:02:27.552   Successfully installed the file.
+2026-12-19 20:02:27.552   -- File entry --
+2026-12-19 20:02:27.552   Dest filename: C:\Program Files\IGNITE\System.ComponentModel.TypeConverter.dll
+2026-12-19 20:02:27.552   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.552   Installing the file.
+2026-12-19 20:02:27.583   Successfully installed the file.
+2026-12-19 20:02:27.583   -- File entry --
+2026-12-19 20:02:27.583   Dest filename: C:\Program Files\IGNITE\System.Configuration.ConfigurationManager.dll
+2026-12-19 20:02:27.583   Time stamp of our file: 2026-11-19 22:04:06.000
+2026-12-19 20:02:27.583   Installing the file.
+2026-12-19 20:02:27.630   Successfully installed the file.
+2026-12-19 20:02:27.630   -- File entry --
+2026-12-19 20:02:27.630   Dest filename: C:\Program Files\IGNITE\System.Configuration.dll
+2026-12-19 20:02:27.630   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:27.630   Installing the file.
+2026-12-19 20:02:27.630   Successfully installed the file.
+2026-12-19 20:02:27.630   -- File entry --
+2026-12-19 20:02:27.630   Dest filename: C:\Program Files\IGNITE\System.Console.dll
+2026-12-19 20:02:27.630   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.646   Installing the file.
+2026-12-19 20:02:27.646   Successfully installed the file.
+2026-12-19 20:02:27.646   -- File entry --
+2026-12-19 20:02:27.646   Dest filename: C:\Program Files\IGNITE\System.Core.dll
+2026-12-19 20:02:27.646   Time stamp of our file: 2026-11-19 20:47:44.000
+2026-12-19 20:02:27.646   Installing the file.
+2026-12-19 20:02:27.646   Successfully installed the file.
+2026-12-19 20:02:27.646   -- File entry --
+2026-12-19 20:02:27.646   Dest filename: C:\Program Files\IGNITE\System.Data.Common.dll
+2026-12-19 20:02:27.646   Time stamp of our file: 2026-11-19 20:59:18.000
+2026-12-19 20:02:27.662   Installing the file.
+2026-12-19 20:02:27.756   Successfully installed the file.
+2026-12-19 20:02:27.756   -- File entry --
+2026-12-19 20:02:27.756   Dest filename: C:\Program Files\IGNITE\System.Data.DataSetExtensions.dll
+2026-12-19 20:02:27.772   Time stamp of our file: 2026-11-19 20:48:20.000
+2026-12-19 20:02:27.772   Installing the file.
+2026-12-19 20:02:27.772   Successfully installed the file.
+2026-12-19 20:02:27.772   -- File entry --
+2026-12-19 20:02:27.772   Dest filename: C:\Program Files\IGNITE\System.Data.dll
+2026-12-19 20:02:27.772   Time stamp of our file: 2026-11-19 20:48:22.000
+2026-12-19 20:02:27.772   Installing the file.
+2026-12-19 20:02:27.772   Successfully installed the file.
+2026-12-19 20:02:27.772   -- File entry --
+2026-12-19 20:02:27.772   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.Contracts.dll
+2026-12-19 20:02:27.772   Time stamp of our file: 2026-11-19 20:47:42.000
+2026-12-19 20:02:27.772   Installing the file.
+2026-12-19 20:02:27.772   Successfully installed the file.
+2026-12-19 20:02:27.772   -- File entry --
+2026-12-19 20:02:27.772   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.Debug.dll
+2026-12-19 20:02:27.772   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:27.772   Installing the file.
+2026-12-19 20:02:27.787   Successfully installed the file.
+2026-12-19 20:02:27.787   -- File entry --
+2026-12-19 20:02:27.787   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.DiagnosticSource.dll
+2026-12-19 20:02:27.787   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.787   Installing the file.
+2026-12-19 20:02:27.803   Successfully installed the file.
+2026-12-19 20:02:27.803   -- File entry --
+2026-12-19 20:02:27.803   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.EventLog.dll
+2026-12-19 20:02:27.803   Time stamp of our file: 2026-11-19 22:04:06.000
+2026-12-19 20:02:27.803   Installing the file.
+2026-12-19 20:02:27.819   Successfully installed the file.
+2026-12-19 20:02:27.819   -- File entry --
+2026-12-19 20:02:27.835   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.EventLog.Messages.dll
+2026-12-19 20:02:27.835   Time stamp of our file: 2026-11-19 20:50:56.000
+2026-12-19 20:02:27.835   Installing the file.
+2026-12-19 20:02:27.835   Successfully installed the file.
+2026-12-19 20:02:27.850   -- File entry --
+2026-12-19 20:02:27.850   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.FileVersionInfo.dll
+2026-12-19 20:02:27.850   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.850   Installing the file.
+2026-12-19 20:02:27.850   Successfully installed the file.
+2026-12-19 20:02:27.850   -- File entry --
+2026-12-19 20:02:27.850   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.PerformanceCounter.dll
+2026-12-19 20:02:27.850   Time stamp of our file: 2026-11-19 22:04:06.000
+2026-12-19 20:02:27.850   Installing the file.
+2026-12-19 20:02:27.866   Successfully installed the file.
+2026-12-19 20:02:27.866   -- File entry --
+2026-12-19 20:02:27.866   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.Process.dll
+2026-12-19 20:02:27.866   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.866   Installing the file.
+2026-12-19 20:02:27.882   Successfully installed the file.
+2026-12-19 20:02:27.882   -- File entry --
+2026-12-19 20:02:27.882   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.StackTrace.dll
+2026-12-19 20:02:27.882   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.882   Installing the file.
+2026-12-19 20:02:27.898   Successfully installed the file.
+2026-12-19 20:02:27.898   -- File entry --
+2026-12-19 20:02:27.898   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.TextWriterTraceListener.dll
+2026-12-19 20:02:27.898   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.898   Installing the file.
+2026-12-19 20:02:27.898   Successfully installed the file.
+2026-12-19 20:02:27.898   -- File entry --
+2026-12-19 20:02:27.898   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.Tools.dll
+2026-12-19 20:02:27.898   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:27.898   Installing the file.
+2026-12-19 20:02:27.898   Successfully installed the file.
+2026-12-19 20:02:27.898   -- File entry --
+2026-12-19 20:02:27.898   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.TraceSource.dll
+2026-12-19 20:02:27.914   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:27.914   Installing the file.
+2026-12-19 20:02:27.914   Successfully installed the file.
+2026-12-19 20:02:27.914   -- File entry --
+2026-12-19 20:02:27.914   Dest filename: C:\Program Files\IGNITE\System.Diagnostics.Tracing.dll
+2026-12-19 20:02:27.914   Time stamp of our file: 2026-11-19 20:44:08.000
+2026-12-19 20:02:27.914   Installing the file.
+2026-12-19 20:02:27.914   Successfully installed the file.
+2026-12-19 20:02:27.914   -- File entry --
+2026-12-19 20:02:27.914   Dest filename: C:\Program Files\IGNITE\System.DirectoryServices.dll
+2026-12-19 20:02:27.930   Time stamp of our file: 2026-11-19 22:04:08.000
+2026-12-19 20:02:27.930   Installing the file.
+2026-12-19 20:02:27.962   Successfully installed the file.
+2026-12-19 20:02:27.962   -- File entry --
+2026-12-19 20:02:27.962   Dest filename: C:\Program Files\IGNITE\System.dll
+2026-12-19 20:02:27.962   Time stamp of our file: 2026-11-19 20:48:22.000
+2026-12-19 20:02:27.962   Installing the file.
+2026-12-19 20:02:27.977   Successfully installed the file.
+2026-12-19 20:02:27.977   -- File entry --
+2026-12-19 20:02:27.977   Dest filename: C:\Program Files\IGNITE\System.Drawing.Common.dll
+2026-12-19 20:02:27.977   Time stamp of our file: 2026-11-19 22:04:10.000
+2026-12-19 20:02:27.977   Installing the file.
+2026-12-19 20:02:28.009   Successfully installed the file.
+2026-12-19 20:02:28.009   -- File entry --
+2026-12-19 20:02:28.009   Dest filename: C:\Program Files\IGNITE\System.Drawing.dll
+2026-12-19 20:02:28.009   Time stamp of our file: 2026-11-19 20:48:04.000
+2026-12-19 20:02:28.009   Installing the file.
+2026-12-19 20:02:28.025   Successfully installed the file.
+2026-12-19 20:02:28.025   -- File entry --
+2026-12-19 20:02:28.025   Dest filename: C:\Program Files\IGNITE\System.Drawing.Primitives.dll
+2026-12-19 20:02:28.025   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.025   Installing the file.
+2026-12-19 20:02:28.025   Successfully installed the file.
+2026-12-19 20:02:28.025   -- File entry --
+2026-12-19 20:02:28.025   Dest filename: C:\Program Files\IGNITE\System.Dynamic.Runtime.dll
+2026-12-19 20:02:28.025   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:28.025   Installing the file.
+2026-12-19 20:02:28.041   Successfully installed the file.
+2026-12-19 20:02:28.041   -- File entry --
+2026-12-19 20:02:28.041   Dest filename: C:\Program Files\IGNITE\System.Formats.Asn1.dll
+2026-12-19 20:02:28.041   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.041   Installing the file.
+2026-12-19 20:02:28.041   Successfully installed the file.
+2026-12-19 20:02:28.057   -- File entry --
+2026-12-19 20:02:28.057   Dest filename: C:\Program Files\IGNITE\System.Formats.Nrbf.dll
+2026-12-19 20:02:28.057   Time stamp of our file: 2026-11-19 22:04:08.000
+2026-12-19 20:02:28.057   Installing the file.
+2026-12-19 20:02:28.057   Successfully installed the file.
+2026-12-19 20:02:28.057   -- File entry --
+2026-12-19 20:02:28.057   Dest filename: C:\Program Files\IGNITE\System.Formats.Tar.dll
+2026-12-19 20:02:28.057   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.057   Installing the file.
+2026-12-19 20:02:28.073   Successfully installed the file.
+2026-12-19 20:02:28.073   -- File entry --
+2026-12-19 20:02:28.073   Dest filename: C:\Program Files\IGNITE\System.Globalization.Calendars.dll
+2026-12-19 20:02:28.073   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:28.073   Installing the file.
+2026-12-19 20:02:28.088   Successfully installed the file.
+2026-12-19 20:02:28.088   -- File entry --
+2026-12-19 20:02:28.088   Dest filename: C:\Program Files\IGNITE\System.Globalization.dll
+2026-12-19 20:02:28.088   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:28.088   Installing the file.
+2026-12-19 20:02:28.088   Successfully installed the file.
+2026-12-19 20:02:28.088   -- File entry --
+2026-12-19 20:02:28.088   Dest filename: C:\Program Files\IGNITE\System.Globalization.Extensions.dll
+2026-12-19 20:02:28.088   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:28.088   Installing the file.
+2026-12-19 20:02:28.088   Successfully installed the file.
+2026-12-19 20:02:28.088   -- File entry --
+2026-12-19 20:02:28.088   Dest filename: C:\Program Files\IGNITE\System.IO.Compression.Brotli.dll
+2026-12-19 20:02:28.088   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.104   Installing the file.
+2026-12-19 20:02:28.104   Successfully installed the file.
+2026-12-19 20:02:28.104   -- File entry --
+2026-12-19 20:02:28.104   Dest filename: C:\Program Files\IGNITE\System.IO.Compression.dll
+2026-12-19 20:02:28.104   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.104   Installing the file.
+2026-12-19 20:02:28.120   Successfully installed the file.
+2026-12-19 20:02:28.120   -- File entry --
+2026-12-19 20:02:28.120   Dest filename: C:\Program Files\IGNITE\System.IO.Compression.FileSystem.dll
+2026-12-19 20:02:28.120   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:28.120   Installing the file.
+2026-12-19 20:02:28.136   Successfully installed the file.
+2026-12-19 20:02:28.136   -- File entry --
+2026-12-19 20:02:28.136   Dest filename: C:\Program Files\IGNITE\System.IO.Compression.Native.dll
+2026-12-19 20:02:28.136   Time stamp of our file: 2026-11-19 20:43:48.000
+2026-12-19 20:02:28.136   Installing the file.
+2026-12-19 20:02:28.167   Successfully installed the file.
+2026-12-19 20:02:28.167   -- File entry --
+2026-12-19 20:02:28.167   Dest filename: C:\Program Files\IGNITE\System.IO.Compression.ZipFile.dll
+2026-12-19 20:02:28.167   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.167   Installing the file.
+2026-12-19 20:02:28.183   Successfully installed the file.
+2026-12-19 20:02:28.183   -- File entry --
+2026-12-19 20:02:28.183   Dest filename: C:\Program Files\IGNITE\System.IO.dll
+2026-12-19 20:02:28.183   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:28.183   Installing the file.
+2026-12-19 20:02:28.183   Successfully installed the file.
+2026-12-19 20:02:28.183   -- File entry --
+2026-12-19 20:02:28.183   Dest filename: C:\Program Files\IGNITE\System.IO.FileSystem.AccessControl.dll
+2026-12-19 20:02:28.183   Time stamp of our file: 2026-11-19 20:59:20.000
+2026-12-19 20:02:28.183   Installing the file.
+2026-12-19 20:02:28.198   Successfully installed the file.
+2026-12-19 20:02:28.198   -- File entry --
+2026-12-19 20:02:28.198   Dest filename: C:\Program Files\IGNITE\System.IO.FileSystem.dll
+2026-12-19 20:02:28.198   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:28.198   Installing the file.
+2026-12-19 20:02:28.198   Successfully installed the file.
+2026-12-19 20:02:28.198   -- File entry --
+2026-12-19 20:02:28.198   Dest filename: C:\Program Files\IGNITE\System.IO.FileSystem.DriveInfo.dll
+2026-12-19 20:02:28.198   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.198   Installing the file.
+2026-12-19 20:02:28.214   Successfully installed the file.
+2026-12-19 20:02:28.214   -- File entry --
+2026-12-19 20:02:28.214   Dest filename: C:\Program Files\IGNITE\System.IO.FileSystem.Primitives.dll
+2026-12-19 20:02:28.214   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:28.214   Installing the file.
+2026-12-19 20:02:28.214   Successfully installed the file.
+2026-12-19 20:02:28.214   -- File entry --
+2026-12-19 20:02:28.214   Dest filename: C:\Program Files\IGNITE\System.IO.FileSystem.Watcher.dll
+2026-12-19 20:02:28.214   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.214   Installing the file.
+2026-12-19 20:02:28.230   Successfully installed the file.
+2026-12-19 20:02:28.230   -- File entry --
+2026-12-19 20:02:28.230   Dest filename: C:\Program Files\IGNITE\System.IO.IsolatedStorage.dll
+2026-12-19 20:02:28.246   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.246   Installing the file.
+2026-12-19 20:02:28.246   Successfully installed the file.
+2026-12-19 20:02:28.246   -- File entry --
+2026-12-19 20:02:28.246   Dest filename: C:\Program Files\IGNITE\System.IO.MemoryMappedFiles.dll
+2026-12-19 20:02:28.246   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.262   Installing the file.
+2026-12-19 20:02:28.262   Successfully installed the file.
+2026-12-19 20:02:28.262   -- File entry --
+2026-12-19 20:02:28.262   Dest filename: C:\Program Files\IGNITE\System.IO.Packaging.dll
+2026-12-19 20:02:28.262   Time stamp of our file: 2026-11-19 22:04:08.000
+2026-12-19 20:02:28.262   Installing the file.
+2026-12-19 20:02:28.293   Successfully installed the file.
+2026-12-19 20:02:28.293   -- File entry --
+2026-12-19 20:02:28.293   Dest filename: C:\Program Files\IGNITE\System.IO.Pipelines.dll
+2026-12-19 20:02:28.293   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.293   Installing the file.
+2026-12-19 20:02:28.309   Successfully installed the file.
+2026-12-19 20:02:28.309   -- File entry --
+2026-12-19 20:02:28.309   Dest filename: C:\Program Files\IGNITE\System.IO.Pipes.AccessControl.dll
+2026-12-19 20:02:28.309   Time stamp of our file: 2026-11-19 20:45:34.000
+2026-12-19 20:02:28.325   Installing the file.
+2026-12-19 20:02:28.325   Successfully installed the file.
+2026-12-19 20:02:28.325   -- File entry --
+2026-12-19 20:02:28.325   Dest filename: C:\Program Files\IGNITE\System.IO.Pipes.dll
+2026-12-19 20:02:28.325   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.325   Installing the file.
+2026-12-19 20:02:28.341   Successfully installed the file.
+2026-12-19 20:02:28.341   -- File entry --
+2026-12-19 20:02:28.341   Dest filename: C:\Program Files\IGNITE\System.IO.UnmanagedMemoryStream.dll
+2026-12-19 20:02:28.341   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:28.341   Installing the file.
+2026-12-19 20:02:28.341   Successfully installed the file.
+2026-12-19 20:02:28.341   -- File entry --
+2026-12-19 20:02:28.341   Dest filename: C:\Program Files\IGNITE\System.Linq.AsyncEnumerable.dll
+2026-12-19 20:02:28.356   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.356   Installing the file.
+2026-12-19 20:02:28.404   Successfully installed the file.
+2026-12-19 20:02:28.404   -- File entry --
+2026-12-19 20:02:28.404   Dest filename: C:\Program Files\IGNITE\System.Linq.dll
+2026-12-19 20:02:28.404   Time stamp of our file: 2026-11-19 20:59:22.000
+2026-12-19 20:02:28.404   Installing the file.
+2026-12-19 20:02:28.435   Successfully installed the file.
+2026-12-19 20:02:28.435   -- File entry --
+2026-12-19 20:02:28.435   Dest filename: C:\Program Files\IGNITE\System.Linq.Expressions.dll
+2026-12-19 20:02:28.435   Time stamp of our file: 2026-11-19 20:59:24.000
+2026-12-19 20:02:28.435   Installing the file.
+2026-12-19 20:02:28.561   Successfully installed the file.
+2026-12-19 20:02:28.561   -- File entry --
+2026-12-19 20:02:28.561   Dest filename: C:\Program Files\IGNITE\System.Linq.Parallel.dll
+2026-12-19 20:02:28.561   Time stamp of our file: 2026-11-19 20:59:24.000
+2026-12-19 20:02:28.561   Installing the file.
+2026-12-19 20:02:28.593   Successfully installed the file.
+2026-12-19 20:02:28.593   -- File entry --
+2026-12-19 20:02:28.593   Dest filename: C:\Program Files\IGNITE\System.Linq.Queryable.dll
+2026-12-19 20:02:28.593   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.593   Installing the file.
+2026-12-19 20:02:28.593   Successfully installed the file.
+2026-12-19 20:02:28.593   -- File entry --
+2026-12-19 20:02:28.609   Dest filename: C:\Program Files\IGNITE\System.Management.dll
+2026-12-19 20:02:28.609   Time stamp of our file: 2025-10-23 21:15:08.000
+2026-12-19 20:02:28.609   Installing the file.
+2026-12-19 20:02:28.609   Successfully installed the file.
+2026-12-19 20:02:28.609   -- File entry --
+2026-12-19 20:02:28.609   Dest filename: C:\Program Files\IGNITE\System.Memory.dll
+2026-12-19 20:02:28.624   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.624   Installing the file.
+2026-12-19 20:02:28.624   Successfully installed the file.
+2026-12-19 20:02:28.624   -- File entry --
+2026-12-19 20:02:28.624   Dest filename: C:\Program Files\IGNITE\System.Net.dll
+2026-12-19 20:02:28.624   Time stamp of our file: 2026-11-19 20:48:04.000
+2026-12-19 20:02:28.624   Installing the file.
+2026-12-19 20:02:28.624   Successfully installed the file.
+2026-12-19 20:02:28.640   -- File entry --
+2026-12-19 20:02:28.640   Dest filename: C:\Program Files\IGNITE\System.Net.Http.dll
+2026-12-19 20:02:28.640   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.640   Installing the file.
+2026-12-19 20:02:28.703   Successfully installed the file.
+2026-12-19 20:02:28.703   -- File entry --
+2026-12-19 20:02:28.703   Dest filename: C:\Program Files\IGNITE\System.Net.Http.Json.dll
+2026-12-19 20:02:28.703   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.703   Installing the file.
+2026-12-19 20:02:28.719   Successfully installed the file.
+2026-12-19 20:02:28.719   -- File entry --
+2026-12-19 20:02:28.719   Dest filename: C:\Program Files\IGNITE\System.Net.HttpListener.dll
+2026-12-19 20:02:28.719   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.719   Installing the file.
+2026-12-19 20:02:28.734   Successfully installed the file.
+2026-12-19 20:02:28.734   -- File entry --
+2026-12-19 20:02:28.750   Dest filename: C:\Program Files\IGNITE\System.Net.Mail.dll
+2026-12-19 20:02:28.750   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.750   Installing the file.
+2026-12-19 20:02:28.766   Successfully installed the file.
+2026-12-19 20:02:28.766   -- File entry --
+2026-12-19 20:02:28.766   Dest filename: C:\Program Files\IGNITE\System.Net.NameResolution.dll
+2026-12-19 20:02:28.766   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.766   Installing the file.
+2026-12-19 20:02:28.766   Successfully installed the file.
+2026-12-19 20:02:28.781   -- File entry --
+2026-12-19 20:02:28.781   Dest filename: C:\Program Files\IGNITE\System.Net.NetworkInformation.dll
+2026-12-19 20:02:28.781   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.781   Installing the file.
+2026-12-19 20:02:28.781   Successfully installed the file.
+2026-12-19 20:02:28.781   -- File entry --
+2026-12-19 20:02:28.781   Dest filename: C:\Program Files\IGNITE\System.Net.Ping.dll
+2026-12-19 20:02:28.781   Time stamp of our file: 2026-11-19 20:59:26.000
+2026-12-19 20:02:28.781   Installing the file.
+2026-12-19 20:02:28.797   Successfully installed the file.
+2026-12-19 20:02:28.797   -- File entry --
+2026-12-19 20:02:28.797   Dest filename: C:\Program Files\IGNITE\System.Net.Primitives.dll
+2026-12-19 20:02:28.797   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.797   Installing the file.
+2026-12-19 20:02:28.813   Successfully installed the file.
+2026-12-19 20:02:28.813   -- File entry --
+2026-12-19 20:02:28.813   Dest filename: C:\Program Files\IGNITE\System.Net.Quic.dll
+2026-12-19 20:02:28.813   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.813   Installing the file.
+2026-12-19 20:02:28.829   Successfully installed the file.
+2026-12-19 20:02:28.829   -- File entry --
+2026-12-19 20:02:28.829   Dest filename: C:\Program Files\IGNITE\System.Net.Requests.dll
+2026-12-19 20:02:28.829   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.829   Installing the file.
+2026-12-19 20:02:28.845   Successfully installed the file.
+2026-12-19 20:02:28.845   -- File entry --
+2026-12-19 20:02:28.845   Dest filename: C:\Program Files\IGNITE\System.Net.Security.dll
+2026-12-19 20:02:28.845   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.845   Installing the file.
+2026-12-19 20:02:28.877   Successfully installed the file.
+2026-12-19 20:02:28.877   -- File entry --
+2026-12-19 20:02:28.877   Dest filename: C:\Program Files\IGNITE\System.Net.ServerSentEvents.dll
+2026-12-19 20:02:28.877   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.877   Installing the file.
+2026-12-19 20:02:28.877   Successfully installed the file.
+2026-12-19 20:02:28.877   -- File entry --
+2026-12-19 20:02:28.893   Dest filename: C:\Program Files\IGNITE\System.Net.ServicePoint.dll
+2026-12-19 20:02:28.893   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:28.893   Installing the file.
+2026-12-19 20:02:28.893   Successfully installed the file.
+2026-12-19 20:02:28.893   -- File entry --
+2026-12-19 20:02:28.893   Dest filename: C:\Program Files\IGNITE\System.Net.Sockets.dll
+2026-12-19 20:02:28.893   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.893   Installing the file.
+2026-12-19 20:02:28.909   Successfully installed the file.
+2026-12-19 20:02:28.909   -- File entry --
+2026-12-19 20:02:28.909   Dest filename: C:\Program Files\IGNITE\System.Net.WebClient.dll
+2026-12-19 20:02:28.924   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.924   Installing the file.
+2026-12-19 20:02:28.924   Successfully installed the file.
+2026-12-19 20:02:28.924   -- File entry --
+2026-12-19 20:02:28.924   Dest filename: C:\Program Files\IGNITE\System.Net.WebHeaderCollection.dll
+2026-12-19 20:02:28.924   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.924   Installing the file.
+2026-12-19 20:02:28.940   Successfully installed the file.
+2026-12-19 20:02:28.940   -- File entry --
+2026-12-19 20:02:28.940   Dest filename: C:\Program Files\IGNITE\System.Net.WebProxy.dll
+2026-12-19 20:02:28.940   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.940   Installing the file.
+2026-12-19 20:02:28.940   Successfully installed the file.
+2026-12-19 20:02:28.940   -- File entry --
+2026-12-19 20:02:28.940   Dest filename: C:\Program Files\IGNITE\System.Net.WebSockets.Client.dll
+2026-12-19 20:02:28.940   Time stamp of our file: 2026-11-19 20:59:28.000
+2026-12-19 20:02:28.940   Installing the file.
+2026-12-19 20:02:28.940   Successfully installed the file.
+2026-12-19 20:02:28.956   -- File entry --
+2026-12-19 20:02:28.956   Dest filename: C:\Program Files\IGNITE\System.Net.WebSockets.dll
+2026-12-19 20:02:28.956   Time stamp of our file: 2026-11-19 20:59:30.000
+2026-12-19 20:02:28.956   Installing the file.
+2026-12-19 20:02:28.956   Successfully installed the file.
+2026-12-19 20:02:28.956   -- File entry --
+2026-12-19 20:02:28.972   Dest filename: C:\Program Files\IGNITE\System.Numerics.dll
+2026-12-19 20:02:28.972   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:28.972   Installing the file.
+2026-12-19 20:02:28.972   Successfully installed the file.
+2026-12-19 20:02:28.972   -- File entry --
+2026-12-19 20:02:28.972   Dest filename: C:\Program Files\IGNITE\System.Numerics.Vectors.dll
+2026-12-19 20:02:28.972   Time stamp of our file: 2026-11-19 20:44:14.000
+2026-12-19 20:02:28.972   Installing the file.
+2026-12-19 20:02:28.972   Successfully installed the file.
+2026-12-19 20:02:28.972   -- File entry --
+2026-12-19 20:02:28.972   Dest filename: C:\Program Files\IGNITE\System.ObjectModel.dll
+2026-12-19 20:02:28.972   Time stamp of our file: 2026-11-19 20:59:30.000
+2026-12-19 20:02:28.972   Installing the file.
+2026-12-19 20:02:28.988   Successfully installed the file.
+2026-12-19 20:02:28.988   -- File entry --
+2026-12-19 20:02:28.988   Dest filename: C:\Program Files\IGNITE\System.Printing.dll
+2026-12-19 20:02:28.988   Time stamp of our file: 2026-11-19 22:04:34.000
+2026-12-19 20:02:28.988   Installing the file.
+2026-12-19 20:02:29.019   Successfully installed the file.
+2026-12-19 20:02:29.019   -- File entry --
+2026-12-19 20:02:29.019   Dest filename: C:\Program Files\IGNITE\System.Private.CoreLib.dll
+2026-12-19 20:02:29.019   Time stamp of our file: 2026-11-19 20:30:22.000
+2026-12-19 20:02:29.035   Installing the file.
+2026-12-19 20:02:29.666   Successfully installed the file.
+2026-12-19 20:02:29.666   -- File entry --
+2026-12-19 20:02:29.666   Dest filename: C:\Program Files\IGNITE\System.Private.DataContractSerialization.dll
+2026-12-19 20:02:29.666   Time stamp of our file: 2026-11-19 20:59:30.000
+2026-12-19 20:02:29.666   Installing the file.
+2026-12-19 20:02:29.746   Successfully installed the file.
+2026-12-19 20:02:29.746   -- File entry --
+2026-12-19 20:02:29.746   Dest filename: C:\Program Files\IGNITE\System.Private.Uri.dll
+2026-12-19 20:02:29.762   Time stamp of our file: 2026-11-19 20:59:30.000
+2026-12-19 20:02:29.762   Installing the file.
+2026-12-19 20:02:29.762   Successfully installed the file.
+2026-12-19 20:02:29.777   -- File entry --
+2026-12-19 20:02:29.777   Dest filename: C:\Program Files\IGNITE\System.Private.Windows.Core.dll
+2026-12-19 20:02:29.777   Time stamp of our file: 2026-11-19 22:04:12.000
+2026-12-19 20:02:29.777   Installing the file.
+2026-12-19 20:02:29.840   Successfully installed the file.
+2026-12-19 20:02:29.840   -- File entry --
+2026-12-19 20:02:29.840   Dest filename: C:\Program Files\IGNITE\System.Private.Windows.GdiPlus.dll
+2026-12-19 20:02:29.840   Time stamp of our file: 2026-11-19 22:04:12.000
+2026-12-19 20:02:29.840   Installing the file.
+2026-12-19 20:02:29.856   Successfully installed the file.
+2026-12-19 20:02:29.872   -- File entry --
+2026-12-19 20:02:29.872   Dest filename: C:\Program Files\IGNITE\System.Private.Xml.dll
+2026-12-19 20:02:29.872   Time stamp of our file: 2026-11-19 20:59:32.000
+2026-12-19 20:02:29.872   Installing the file.
+2026-12-19 20:02:30.204   Successfully installed the file.
+2026-12-19 20:02:30.204   -- File entry --
+2026-12-19 20:02:30.204   Dest filename: C:\Program Files\IGNITE\System.Private.Xml.Linq.dll
+2026-12-19 20:02:30.204   Time stamp of our file: 2026-11-19 20:59:32.000
+2026-12-19 20:02:30.220   Installing the file.
+2026-12-19 20:02:30.236   Successfully installed the file.
+2026-12-19 20:02:30.236   -- File entry --
+2026-12-19 20:02:30.236   Dest filename: C:\Program Files\IGNITE\System.Reflection.DispatchProxy.dll
+2026-12-19 20:02:30.236   Time stamp of our file: 2026-11-19 20:59:32.000
+2026-12-19 20:02:30.236   Installing the file.
+2026-12-19 20:02:30.236   Successfully installed the file.
+2026-12-19 20:02:30.236   -- File entry --
+2026-12-19 20:02:30.236   Dest filename: C:\Program Files\IGNITE\System.Reflection.dll
+2026-12-19 20:02:30.236   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.236   Installing the file.
+2026-12-19 20:02:30.236   Successfully installed the file.
+2026-12-19 20:02:30.236   -- File entry --
+2026-12-19 20:02:30.252   Dest filename: C:\Program Files\IGNITE\System.Reflection.Emit.dll
+2026-12-19 20:02:30.252   Time stamp of our file: 2026-11-19 20:59:32.000
+2026-12-19 20:02:30.252   Installing the file.
+2026-12-19 20:02:30.268   Successfully installed the file.
+2026-12-19 20:02:30.268   -- File entry --
+2026-12-19 20:02:30.268   Dest filename: C:\Program Files\IGNITE\System.Reflection.Emit.ILGeneration.dll
+2026-12-19 20:02:30.268   Time stamp of our file: 2026-11-19 20:44:24.000
+2026-12-19 20:02:30.268   Installing the file.
+2026-12-19 20:02:30.268   Successfully installed the file.
+2026-12-19 20:02:30.268   -- File entry --
+2026-12-19 20:02:30.268   Dest filename: C:\Program Files\IGNITE\System.Reflection.Emit.Lightweight.dll
+2026-12-19 20:02:30.268   Time stamp of our file: 2026-11-19 20:44:24.000
+2026-12-19 20:02:30.268   Installing the file.
+2026-12-19 20:02:30.268   Successfully installed the file.
+2026-12-19 20:02:30.268   -- File entry --
+2026-12-19 20:02:30.268   Dest filename: C:\Program Files\IGNITE\System.Reflection.Extensions.dll
+2026-12-19 20:02:30.284   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:30.284   Installing the file.
+2026-12-19 20:02:30.284   Successfully installed the file.
+2026-12-19 20:02:30.284   -- File entry --
+2026-12-19 20:02:30.284   Dest filename: C:\Program Files\IGNITE\System.Reflection.Metadata.dll
+2026-12-19 20:02:30.284   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.284   Installing the file.
+2026-12-19 20:02:30.331   Successfully installed the file.
+2026-12-19 20:02:30.331   -- File entry --
+2026-12-19 20:02:30.331   Dest filename: C:\Program Files\IGNITE\System.Reflection.Primitives.dll
+2026-12-19 20:02:30.331   Time stamp of our file: 2026-11-19 20:44:12.000
+2026-12-19 20:02:30.331   Installing the file.
+2026-12-19 20:02:30.331   Successfully installed the file.
+2026-12-19 20:02:30.347   -- File entry --
+2026-12-19 20:02:30.347   Dest filename: C:\Program Files\IGNITE\System.Reflection.TypeExtensions.dll
+2026-12-19 20:02:30.347   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.347   Installing the file.
+2026-12-19 20:02:30.347   Successfully installed the file.
+2026-12-19 20:02:30.347   -- File entry --
+2026-12-19 20:02:30.347   Dest filename: C:\Program Files\IGNITE\System.Resources.Extensions.dll
+2026-12-19 20:02:30.347   Time stamp of our file: 2026-11-19 22:04:08.000
+2026-12-19 20:02:30.347   Installing the file.
+2026-12-19 20:02:30.362   Successfully installed the file.
+2026-12-19 20:02:30.362   -- File entry --
+2026-12-19 20:02:30.362   Dest filename: C:\Program Files\IGNITE\System.Resources.Reader.dll
+2026-12-19 20:02:30.362   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.362   Installing the file.
+2026-12-19 20:02:30.362   Successfully installed the file.
+2026-12-19 20:02:30.362   -- File entry --
+2026-12-19 20:02:30.362   Dest filename: C:\Program Files\IGNITE\System.Resources.ResourceManager.dll
+2026-12-19 20:02:30.362   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.362   Installing the file.
+2026-12-19 20:02:30.378   Successfully installed the file.
+2026-12-19 20:02:30.378   -- File entry --
+2026-12-19 20:02:30.378   Dest filename: C:\Program Files\IGNITE\System.Resources.Writer.dll
+2026-12-19 20:02:30.378   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.378   Installing the file.
+2026-12-19 20:02:30.378   Successfully installed the file.
+2026-12-19 20:02:30.378   -- File entry --
+2026-12-19 20:02:30.378   Dest filename: C:\Program Files\IGNITE\System.Runtime.CompilerServices.Unsafe.dll
+2026-12-19 20:02:30.378   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.378   Installing the file.
+2026-12-19 20:02:30.378   Successfully installed the file.
+2026-12-19 20:02:30.378   -- File entry --
+2026-12-19 20:02:30.378   Dest filename: C:\Program Files\IGNITE\System.Runtime.CompilerServices.VisualC.dll
+2026-12-19 20:02:30.394   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.394   Installing the file.
+2026-12-19 20:02:30.394   Successfully installed the file.
+2026-12-19 20:02:30.394   -- File entry --
+2026-12-19 20:02:30.394   Dest filename: C:\Program Files\IGNITE\System.Runtime.dll
+2026-12-19 20:02:30.394   Time stamp of our file: 2026-11-19 20:44:22.000
+2026-12-19 20:02:30.394   Installing the file.
+2026-12-19 20:02:30.394   Successfully installed the file.
+2026-12-19 20:02:30.394   -- File entry --
+2026-12-19 20:02:30.394   Dest filename: C:\Program Files\IGNITE\System.Runtime.Extensions.dll
+2026-12-19 20:02:30.394   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.394   Installing the file.
+2026-12-19 20:02:30.410   Successfully installed the file.
+2026-12-19 20:02:30.410   -- File entry --
+2026-12-19 20:02:30.410   Dest filename: C:\Program Files\IGNITE\System.Runtime.Handles.dll
+2026-12-19 20:02:30.410   Time stamp of our file: 2026-11-19 20:47:26.000
+2026-12-19 20:02:30.410   Installing the file.
+2026-12-19 20:02:30.410   Successfully installed the file.
+2026-12-19 20:02:30.410   -- File entry --
+2026-12-19 20:02:30.410   Dest filename: C:\Program Files\IGNITE\System.Runtime.InteropServices.dll
+2026-12-19 20:02:30.410   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.410   Installing the file.
+2026-12-19 20:02:30.426   Successfully installed the file.
+2026-12-19 20:02:30.426   -- File entry --
+2026-12-19 20:02:30.426   Dest filename: C:\Program Files\IGNITE\System.Runtime.InteropServices.JavaScript.dll
+2026-12-19 20:02:30.426   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.426   Installing the file.
+2026-12-19 20:02:30.426   Successfully installed the file.
+2026-12-19 20:02:30.426   -- File entry --
+2026-12-19 20:02:30.426   Dest filename: C:\Program Files\IGNITE\System.Runtime.InteropServices.RuntimeInformation.dll
+2026-12-19 20:02:30.426   Time stamp of our file: 2026-11-19 20:47:34.000
+2026-12-19 20:02:30.426   Installing the file.
+2026-12-19 20:02:30.426   Successfully installed the file.
+2026-12-19 20:02:30.442   -- File entry --
+2026-12-19 20:02:30.442   Dest filename: C:\Program Files\IGNITE\System.Runtime.Intrinsics.dll
+2026-12-19 20:02:30.442   Time stamp of our file: 2026-11-19 20:44:18.000
+2026-12-19 20:02:30.442   Installing the file.
+2026-12-19 20:02:30.442   Successfully installed the file.
+2026-12-19 20:02:30.442   -- File entry --
+2026-12-19 20:02:30.442   Dest filename: C:\Program Files\IGNITE\System.Runtime.Loader.dll
+2026-12-19 20:02:30.442   Time stamp of our file: 2026-11-19 20:44:22.000
+2026-12-19 20:02:30.442   Installing the file.
+2026-12-19 20:02:30.442   Successfully installed the file.
+2026-12-19 20:02:30.442   -- File entry --
+2026-12-19 20:02:30.442   Dest filename: C:\Program Files\IGNITE\System.Runtime.Numerics.dll
+2026-12-19 20:02:30.442   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.442   Installing the file.
+2026-12-19 20:02:30.457   Successfully installed the file.
+2026-12-19 20:02:30.473   -- File entry --
+2026-12-19 20:02:30.473   Dest filename: C:\Program Files\IGNITE\System.Runtime.Serialization.dll
+2026-12-19 20:02:30.473   Time stamp of our file: 2026-11-19 20:47:58.000
+2026-12-19 20:02:30.473   Installing the file.
+2026-12-19 20:02:30.473   Successfully installed the file.
+2026-12-19 20:02:30.473   -- File entry --
+2026-12-19 20:02:30.473   Dest filename: C:\Program Files\IGNITE\System.Runtime.Serialization.Formatters.dll
+2026-12-19 20:02:30.473   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.473   Installing the file.
+2026-12-19 20:02:30.473   Successfully installed the file.
+2026-12-19 20:02:30.489   -- File entry --
+2026-12-19 20:02:30.489   Dest filename: C:\Program Files\IGNITE\System.Runtime.Serialization.Json.dll
+2026-12-19 20:02:30.489   Time stamp of our file: 2026-11-19 20:47:58.000
+2026-12-19 20:02:30.489   Installing the file.
+2026-12-19 20:02:30.489   Successfully installed the file.
+2026-12-19 20:02:30.489   -- File entry --
+2026-12-19 20:02:30.489   Dest filename: C:\Program Files\IGNITE\System.Runtime.Serialization.Primitives.dll
+2026-12-19 20:02:30.489   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.489   Installing the file.
+2026-12-19 20:02:30.489   Successfully installed the file.
+2026-12-19 20:02:30.489   -- File entry --
+2026-12-19 20:02:30.489   Dest filename: C:\Program Files\IGNITE\System.Runtime.Serialization.Xml.dll
+2026-12-19 20:02:30.489   Time stamp of our file: 2026-11-19 20:47:54.000
+2026-12-19 20:02:30.489   Installing the file.
+2026-12-19 20:02:30.505   Successfully installed the file.
+2026-12-19 20:02:30.505   -- File entry --
+2026-12-19 20:02:30.505   Dest filename: C:\Program Files\IGNITE\System.Security.AccessControl.dll
+2026-12-19 20:02:30.505   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.505   Installing the file.
+2026-12-19 20:02:30.505   Successfully installed the file.
+2026-12-19 20:02:30.505   -- File entry --
+2026-12-19 20:02:30.521   Dest filename: C:\Program Files\IGNITE\System.Security.Claims.dll
+2026-12-19 20:02:30.521   Time stamp of our file: 2026-11-19 20:59:34.000
+2026-12-19 20:02:30.521   Installing the file.
+2026-12-19 20:02:30.521   Successfully installed the file.
+2026-12-19 20:02:30.521   -- File entry --
+2026-12-19 20:02:30.521   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Algorithms.dll
+2026-12-19 20:02:30.521   Time stamp of our file: 2026-11-19 20:47:34.000
+2026-12-19 20:02:30.521   Installing the file.
+2026-12-19 20:02:30.521   Successfully installed the file.
+2026-12-19 20:02:30.521   -- File entry --
+2026-12-19 20:02:30.521   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Cng.dll
+2026-12-19 20:02:30.537   Time stamp of our file: 2026-11-19 20:47:36.000
+2026-12-19 20:02:30.537   Installing the file.
+2026-12-19 20:02:30.537   Successfully installed the file.
+2026-12-19 20:02:30.537   -- File entry --
+2026-12-19 20:02:30.537   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Csp.dll
+2026-12-19 20:02:30.537   Time stamp of our file: 2026-11-19 20:47:40.000
+2026-12-19 20:02:30.537   Installing the file.
+2026-12-19 20:02:30.537   Successfully installed the file.
+2026-12-19 20:02:30.537   -- File entry --
+2026-12-19 20:02:30.537   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.dll
+2026-12-19 20:02:30.537   Time stamp of our file: 2026-11-19 20:59:36.000
+2026-12-19 20:02:30.537   Installing the file.
+2026-12-19 20:02:30.631   Successfully installed the file.
+2026-12-19 20:02:30.631   -- File entry --
+2026-12-19 20:02:30.631   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Encoding.dll
+2026-12-19 20:02:30.647   Time stamp of our file: 2026-11-19 20:47:36.000
+2026-12-19 20:02:30.647   Installing the file.
+2026-12-19 20:02:30.647   Successfully installed the file.
+2026-12-19 20:02:30.647   -- File entry --
+2026-12-19 20:02:30.647   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.OpenSsl.dll
+2026-12-19 20:02:30.647   Time stamp of our file: 2026-11-19 20:47:34.000
+2026-12-19 20:02:30.647   Installing the file.
+2026-12-19 20:02:30.647   Successfully installed the file.
+2026-12-19 20:02:30.647   -- File entry --
+2026-12-19 20:02:30.647   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Pkcs.dll
+2026-12-19 20:02:30.647   Time stamp of our file: 2026-11-19 22:04:08.000
+2026-12-19 20:02:30.647   Installing the file.
+2026-12-19 20:02:30.679   Successfully installed the file.
+2026-12-19 20:02:30.679   -- File entry --
+2026-12-19 20:02:30.679   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Primitives.dll
+2026-12-19 20:02:30.679   Time stamp of our file: 2026-11-19 20:47:36.000
+2026-12-19 20:02:30.679   Installing the file.
+2026-12-19 20:02:30.695   Successfully installed the file.
+2026-12-19 20:02:30.695   -- File entry --
+2026-12-19 20:02:30.695   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.ProtectedData.dll
+2026-12-19 20:02:30.695   Time stamp of our file: 2026-11-19 22:04:10.000
+2026-12-19 20:02:30.695   Installing the file.
+2026-12-19 20:02:30.695   Successfully installed the file.
+2026-12-19 20:02:30.695   -- File entry --
+2026-12-19 20:02:30.695   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.X509Certificates.dll
+2026-12-19 20:02:30.695   Time stamp of our file: 2026-11-19 20:47:34.000
+2026-12-19 20:02:30.695   Installing the file.
+2026-12-19 20:02:30.695   Successfully installed the file.
+2026-12-19 20:02:30.695   -- File entry --
+2026-12-19 20:02:30.711   Dest filename: C:\Program Files\IGNITE\System.Security.Cryptography.Xml.dll
+2026-12-19 20:02:30.711   Time stamp of our file: 2026-11-19 22:04:10.000
+2026-12-19 20:02:30.711   Installing the file.
+2026-12-19 20:02:30.726   Successfully installed the file.
+2026-12-19 20:02:30.726   -- File entry --
+2026-12-19 20:02:30.726   Dest filename: C:\Program Files\IGNITE\System.Security.dll
+2026-12-19 20:02:30.726   Time stamp of our file: 2026-11-19 20:47:44.000
+2026-12-19 20:02:30.726   Installing the file.
+2026-12-19 20:02:30.726   Successfully installed the file.
+2026-12-19 20:02:30.726   -- File entry --
+2026-12-19 20:02:30.726   Dest filename: C:\Program Files\IGNITE\System.Security.Permissions.dll
+2026-12-19 20:02:30.726   Time stamp of our file: 2026-11-19 22:04:10.000
+2026-12-19 20:02:30.726   Installing the file.
+2026-12-19 20:02:30.742   Successfully installed the file.
+2026-12-19 20:02:30.742   -- File entry --
+2026-12-19 20:02:30.742   Dest filename: C:\Program Files\IGNITE\System.Security.Principal.dll
+2026-12-19 20:02:30.742   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.742   Installing the file.
+2026-12-19 20:02:30.742   Successfully installed the file.
+2026-12-19 20:02:30.742   -- File entry --
+2026-12-19 20:02:30.742   Dest filename: C:\Program Files\IGNITE\System.Security.Principal.Windows.dll
+2026-12-19 20:02:30.742   Time stamp of our file: 2026-11-19 20:59:36.000
+2026-12-19 20:02:30.742   Installing the file.
+2026-12-19 20:02:30.758   Successfully installed the file.
+2026-12-19 20:02:30.758   -- File entry --
+2026-12-19 20:02:30.758   Dest filename: C:\Program Files\IGNITE\System.Security.SecureString.dll
+2026-12-19 20:02:30.758   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.758   Installing the file.
+2026-12-19 20:02:30.758   Successfully installed the file.
+2026-12-19 20:02:30.758   -- File entry --
+2026-12-19 20:02:30.758   Dest filename: C:\Program Files\IGNITE\System.ServiceModel.Web.dll
+2026-12-19 20:02:30.758   Time stamp of our file: 2026-11-19 20:47:58.000
+2026-12-19 20:02:30.774   Installing the file.
+2026-12-19 20:02:30.774   Successfully installed the file.
+2026-12-19 20:02:30.774   -- File entry --
+2026-12-19 20:02:30.774   Dest filename: C:\Program Files\IGNITE\System.ServiceProcess.dll
+2026-12-19 20:02:30.774   Time stamp of our file: 2026-11-19 20:47:42.000
+2026-12-19 20:02:30.774   Installing the file.
+2026-12-19 20:02:30.774   Successfully installed the file.
+2026-12-19 20:02:30.774   -- File entry --
+2026-12-19 20:02:30.774   Dest filename: C:\Program Files\IGNITE\System.ServiceProcess.ServiceController.dll
+2026-12-19 20:02:30.774   Time stamp of our file: 2025-10-23 21:16:46.000
+2026-12-19 20:02:30.774   Installing the file.
+2026-12-19 20:02:30.774   Successfully installed the file.
+2026-12-19 20:02:30.774   -- File entry --
+2026-12-19 20:02:30.790   Dest filename: C:\Program Files\IGNITE\System.Text.Encoding.CodePages.dll
+2026-12-19 20:02:30.790   Time stamp of our file: 2026-11-19 20:59:36.000
+2026-12-19 20:02:30.790   Installing the file.
+2026-12-19 20:02:30.806   Successfully installed the file.
+2026-12-19 20:02:30.822   -- File entry --
+2026-12-19 20:02:30.822   Dest filename: C:\Program Files\IGNITE\System.Text.Encoding.dll
+2026-12-19 20:02:30.822   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:30.822   Installing the file.
+2026-12-19 20:02:30.822   Successfully installed the file.
+2026-12-19 20:02:30.822   -- File entry --
+2026-12-19 20:02:30.822   Dest filename: C:\Program Files\IGNITE\System.Text.Encoding.Extensions.dll
+2026-12-19 20:02:30.822   Time stamp of our file: 2026-11-19 20:44:12.000
+2026-12-19 20:02:30.822   Installing the file.
+2026-12-19 20:02:30.822   Successfully installed the file.
+2026-12-19 20:02:30.822   -- File entry --
+2026-12-19 20:02:30.822   Dest filename: C:\Program Files\IGNITE\System.Text.Encodings.Web.dll
+2026-12-19 20:02:30.822   Time stamp of our file: 2026-11-19 20:59:36.000
+2026-12-19 20:02:30.822   Installing the file.
+2026-12-19 20:02:30.837   Successfully installed the file.
+2026-12-19 20:02:30.837   -- File entry --
+2026-12-19 20:02:30.837   Dest filename: C:\Program Files\IGNITE\System.Text.Json.dll
+2026-12-19 20:02:30.837   Time stamp of our file: 2026-11-19 20:59:36.000
+2026-12-19 20:02:30.837   Installing the file.
+2026-12-19 20:02:30.901   Successfully installed the file.
+2026-12-19 20:02:30.916   -- File entry --
+2026-12-19 20:02:30.916   Dest filename: C:\Program Files\IGNITE\System.Text.RegularExpressions.dll
+2026-12-19 20:02:30.916   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:30.916   Installing the file.
+2026-12-19 20:02:30.948   Successfully installed the file.
+2026-12-19 20:02:30.948   -- File entry --
+2026-12-19 20:02:30.948   Dest filename: C:\Program Files\IGNITE\System.Threading.AccessControl.dll
+2026-12-19 20:02:30.963   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:30.963   Installing the file.
+2026-12-19 20:02:30.963   Successfully installed the file.
+2026-12-19 20:02:30.963   -- File entry --
+2026-12-19 20:02:30.963   Dest filename: C:\Program Files\IGNITE\System.Threading.Channels.dll
+2026-12-19 20:02:30.963   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:30.963   Installing the file.
+2026-12-19 20:02:30.979   Successfully installed the file.
+2026-12-19 20:02:30.979   -- File entry --
+2026-12-19 20:02:30.979   Dest filename: C:\Program Files\IGNITE\System.Threading.dll
+2026-12-19 20:02:30.979   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:30.979   Installing the file.
+2026-12-19 20:02:30.979   Successfully installed the file.
+2026-12-19 20:02:30.979   -- File entry --
+2026-12-19 20:02:30.979   Dest filename: C:\Program Files\IGNITE\System.Threading.Overlapped.dll
+2026-12-19 20:02:30.979   Time stamp of our file: 2026-11-19 20:44:14.000
+2026-12-19 20:02:30.979   Installing the file.
+2026-12-19 20:02:30.979   Successfully installed the file.
+2026-12-19 20:02:30.979   -- File entry --
+2026-12-19 20:02:30.979   Dest filename: C:\Program Files\IGNITE\System.Threading.Tasks.Dataflow.dll
+2026-12-19 20:02:30.979   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:30.979   Installing the file.
+2026-12-19 20:02:31.011   Successfully installed the file.
+2026-12-19 20:02:31.011   -- File entry --
+2026-12-19 20:02:31.011   Dest filename: C:\Program Files\IGNITE\System.Threading.Tasks.dll
+2026-12-19 20:02:31.011   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:31.011   Installing the file.
+2026-12-19 20:02:31.011   Successfully installed the file.
+2026-12-19 20:02:31.011   -- File entry --
+2026-12-19 20:02:31.011   Dest filename: C:\Program Files\IGNITE\System.Threading.Tasks.Extensions.dll
+2026-12-19 20:02:31.011   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:31.011   Installing the file.
+2026-12-19 20:02:31.011   Successfully installed the file.
+2026-12-19 20:02:31.011   -- File entry --
+2026-12-19 20:02:31.011   Dest filename: C:\Program Files\IGNITE\System.Threading.Tasks.Parallel.dll
+2026-12-19 20:02:31.011   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:31.027   Installing the file.
+2026-12-19 20:02:31.027   Successfully installed the file.
+2026-12-19 20:02:31.027   -- File entry --
+2026-12-19 20:02:31.027   Dest filename: C:\Program Files\IGNITE\System.Threading.Thread.dll
+2026-12-19 20:02:31.027   Time stamp of our file: 2026-11-19 20:44:12.000
+2026-12-19 20:02:31.027   Installing the file.
+2026-12-19 20:02:31.027   Successfully installed the file.
+2026-12-19 20:02:31.027   -- File entry --
+2026-12-19 20:02:31.027   Dest filename: C:\Program Files\IGNITE\System.Threading.ThreadPool.dll
+2026-12-19 20:02:31.027   Time stamp of our file: 2026-11-19 20:44:14.000
+2026-12-19 20:02:31.027   Installing the file.
+2026-12-19 20:02:31.042   Successfully installed the file.
+2026-12-19 20:02:31.042   -- File entry --
+2026-12-19 20:02:31.042   Dest filename: C:\Program Files\IGNITE\System.Threading.Timer.dll
+2026-12-19 20:02:31.042   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:31.042   Installing the file.
+2026-12-19 20:02:31.042   Successfully installed the file.
+2026-12-19 20:02:31.042   -- File entry --
+2026-12-19 20:02:31.042   Dest filename: C:\Program Files\IGNITE\System.Transactions.dll
+2026-12-19 20:02:31.042   Time stamp of our file: 2026-11-19 20:47:30.000
+2026-12-19 20:02:31.042   Installing the file.
+2026-12-19 20:02:31.042   Successfully installed the file.
+2026-12-19 20:02:31.042   -- File entry --
+2026-12-19 20:02:31.042   Dest filename: C:\Program Files\IGNITE\System.Transactions.Local.dll
+2026-12-19 20:02:31.042   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:31.042   Installing the file.
+2026-12-19 20:02:31.074   Successfully installed the file.
+2026-12-19 20:02:31.074   -- File entry --
+2026-12-19 20:02:31.074   Dest filename: C:\Program Files\IGNITE\System.ValueTuple.dll
+2026-12-19 20:02:31.074   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:31.074   Installing the file.
+2026-12-19 20:02:31.074   Successfully installed the file.
+2026-12-19 20:02:31.074   -- File entry --
+2026-12-19 20:02:31.074   Dest filename: C:\Program Files\IGNITE\System.Web.dll
+2026-12-19 20:02:31.090   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:31.090   Installing the file.
+2026-12-19 20:02:31.090   Successfully installed the file.
+2026-12-19 20:02:31.090   -- File entry --
+2026-12-19 20:02:31.090   Dest filename: C:\Program Files\IGNITE\System.Web.HttpUtility.dll
+2026-12-19 20:02:31.090   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:31.090   Installing the file.
+2026-12-19 20:02:31.090   Successfully installed the file.
+2026-12-19 20:02:31.090   -- File entry --
+2026-12-19 20:02:31.090   Dest filename: C:\Program Files\IGNITE\System.Windows.Controls.Ribbon.dll
+2026-12-19 20:02:31.090   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.090   Installing the file.
+2026-12-19 20:02:31.153   Successfully installed the file.
+2026-12-19 20:02:31.153   -- File entry --
+2026-12-19 20:02:31.153   Dest filename: C:\Program Files\IGNITE\System.Windows.dll
+2026-12-19 20:02:31.153   Time stamp of our file: 2026-11-19 20:47:32.000
+2026-12-19 20:02:31.153   Installing the file.
+2026-12-19 20:02:31.153   Successfully installed the file.
+2026-12-19 20:02:31.153   -- File entry --
+2026-12-19 20:02:31.153   Dest filename: C:\Program Files\IGNITE\System.Windows.Extensions.dll
+2026-12-19 20:02:31.153   Time stamp of our file: 2026-11-19 22:04:10.000
+2026-12-19 20:02:31.153   Installing the file.
+2026-12-19 20:02:31.153   Successfully installed the file.
+2026-12-19 20:02:31.169   -- File entry --
+2026-12-19 20:02:31.169   Dest filename: C:\Program Files\IGNITE\System.Windows.Input.Manipulations.dll
+2026-12-19 20:02:31.169   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.169   Installing the file.
+2026-12-19 20:02:31.169   Successfully installed the file.
+2026-12-19 20:02:31.169   -- File entry --
+2026-12-19 20:02:31.169   Dest filename: C:\Program Files\IGNITE\System.Windows.Presentation.dll
+2026-12-19 20:02:31.169   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.169   Installing the file.
+2026-12-19 20:02:31.169   Successfully installed the file.
+2026-12-19 20:02:31.185   -- File entry --
+2026-12-19 20:02:31.185   Dest filename: C:\Program Files\IGNITE\System.Windows.Primitives.dll
+2026-12-19 20:02:31.185   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.185   Installing the file.
+2026-12-19 20:02:31.185   Successfully installed the file.
+2026-12-19 20:02:31.201   -- File entry --
+2026-12-19 20:02:31.201   Dest filename: C:\Program Files\IGNITE\System.Xaml.dll
+2026-12-19 20:02:31.201   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.201   Installing the file.
+2026-12-19 20:02:31.248   Successfully installed the file.
+2026-12-19 20:02:31.248   -- File entry --
+2026-12-19 20:02:31.248   Dest filename: C:\Program Files\IGNITE\System.Xml.dll
+2026-12-19 20:02:31.248   Time stamp of our file: 2026-11-19 20:47:44.000
+2026-12-19 20:02:31.248   Installing the file.
+2026-12-19 20:02:31.248   Successfully installed the file.
+2026-12-19 20:02:31.248   -- File entry --
+2026-12-19 20:02:31.264   Dest filename: C:\Program Files\IGNITE\System.Xml.Linq.dll
+2026-12-19 20:02:31.264   Time stamp of our file: 2026-11-19 20:47:46.000
+2026-12-19 20:02:31.264   Installing the file.
+2026-12-19 20:02:31.264   Successfully installed the file.
+2026-12-19 20:02:31.264   -- File entry --
+2026-12-19 20:02:31.264   Dest filename: C:\Program Files\IGNITE\System.Xml.ReaderWriter.dll
+2026-12-19 20:02:31.264   Time stamp of our file: 2026-11-19 20:46:48.000
+2026-12-19 20:02:31.264   Installing the file.
+2026-12-19 20:02:31.264   Successfully installed the file.
+2026-12-19 20:02:31.264   -- File entry --
+2026-12-19 20:02:31.264   Dest filename: C:\Program Files\IGNITE\System.Xml.Serialization.dll
+2026-12-19 20:02:31.264   Time stamp of our file: 2026-11-19 20:47:36.000
+2026-12-19 20:02:31.264   Installing the file.
+2026-12-19 20:02:31.264   Successfully installed the file.
+2026-12-19 20:02:31.264   -- File entry --
+2026-12-19 20:02:31.279   Dest filename: C:\Program Files\IGNITE\System.Xml.XDocument.dll
+2026-12-19 20:02:31.279   Time stamp of our file: 2026-11-19 20:47:46.000
+2026-12-19 20:02:31.279   Installing the file.
+2026-12-19 20:02:31.279   Successfully installed the file.
+2026-12-19 20:02:31.279   -- File entry --
+2026-12-19 20:02:31.279   Dest filename: C:\Program Files\IGNITE\System.Xml.XmlDocument.dll
+2026-12-19 20:02:31.279   Time stamp of our file: 2026-11-19 20:47:28.000
+2026-12-19 20:02:31.279   Installing the file.
+2026-12-19 20:02:31.279   Successfully installed the file.
+2026-12-19 20:02:31.279   -- File entry --
+2026-12-19 20:02:31.279   Dest filename: C:\Program Files\IGNITE\System.Xml.XmlSerializer.dll
+2026-12-19 20:02:31.279   Time stamp of our file: 2026-11-19 20:47:36.000
+2026-12-19 20:02:31.279   Installing the file.
+2026-12-19 20:02:31.279   Successfully installed the file.
+2026-12-19 20:02:31.279   -- File entry --
+2026-12-19 20:02:31.279   Dest filename: C:\Program Files\IGNITE\System.Xml.XPath.dll
+2026-12-19 20:02:31.295   Time stamp of our file: 2026-11-19 20:47:44.000
+2026-12-19 20:02:31.295   Installing the file.
+2026-12-19 20:02:31.295   Successfully installed the file.
+2026-12-19 20:02:31.295   -- File entry --
+2026-12-19 20:02:31.295   Dest filename: C:\Program Files\IGNITE\System.Xml.XPath.XDocument.dll
+2026-12-19 20:02:31.295   Time stamp of our file: 2026-11-19 20:59:38.000
+2026-12-19 20:02:31.295   Installing the file.
+2026-12-19 20:02:31.295   Successfully installed the file.
+2026-12-19 20:02:31.295   -- File entry --
+2026-12-19 20:02:31.295   Dest filename: C:\Program Files\IGNITE\UIAutomationClient.dll
+2026-12-19 20:02:31.295   Time stamp of our file: 2026-11-19 22:04:36.000
+2026-12-19 20:02:31.295   Installing the file.
+2026-12-19 20:02:31.311   Successfully installed the file.
+2026-12-19 20:02:31.311   -- File entry --
+2026-12-19 20:02:31.311   Dest filename: C:\Program Files\IGNITE\UIAutomationClientSideProviders.dll
+2026-12-19 20:02:31.326   Time stamp of our file: 2026-11-19 22:04:38.000
+2026-12-19 20:02:31.326   Installing the file.
+2026-12-19 20:02:31.358   Successfully installed the file.
+2026-12-19 20:02:31.358   -- File entry --
+2026-12-19 20:02:31.358   Dest filename: C:\Program Files\IGNITE\UIAutomationProvider.dll
+2026-12-19 20:02:31.358   Time stamp of our file: 2026-11-19 22:04:38.000
+2026-12-19 20:02:31.358   Installing the file.
+2026-12-19 20:02:31.358   Successfully installed the file.
+2026-12-19 20:02:31.358   -- File entry --
+2026-12-19 20:02:31.358   Dest filename: C:\Program Files\IGNITE\UIAutomationTypes.dll
+2026-12-19 20:02:31.374   Time stamp of our file: 2026-11-19 22:04:38.000
+2026-12-19 20:02:31.374   Installing the file.
+2026-12-19 20:02:31.374   Successfully installed the file.
+2026-12-19 20:02:31.374   -- File entry --
+2026-12-19 20:02:31.374   Dest filename: C:\Program Files\IGNITE\vcruntime140_cor3.dll
+2026-12-19 20:02:31.374   Time stamp of our file: 2026-11-03 19:37:42.000
+2026-12-19 20:02:31.389   Installing the file.
+2026-12-19 20:02:31.389   Successfully installed the file.
+2026-12-19 20:02:31.389   -- File entry --
+2026-12-19 20:02:31.389   Dest filename: C:\Program Files\IGNITE\WindowsBase.dll
+2026-12-19 20:02:31.389   Time stamp of our file: 2026-11-19 22:04:38.000
+2026-12-19 20:02:31.389   Installing the file.
+2026-12-19 20:02:31.484   Successfully installed the file.
+2026-12-19 20:02:31.484   -- File entry --
+2026-12-19 20:02:31.484   Dest filename: C:\Program Files\IGNITE\wpfgfx_cor3.dll
+2026-12-19 20:02:31.484   Time stamp of our file: 2026-11-19 21:48:42.000
+2026-12-19 20:02:31.484   Installing the file.
+2026-12-19 20:02:31.547   Successfully installed the file.
+2026-12-19 20:02:31.547   -- File entry --
+2026-12-19 20:02:31.547   Dest filename: C:\Program Files\IGNITE\catalog\actions.json
+2026-12-19 20:02:31.563   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.563   Installing the file.
+2026-12-19 20:02:31.563   Creating directory: C:\Program Files\IGNITE\catalog
+2026-12-19 20:02:31.563   Successfully installed the file.
+2026-12-19 20:02:31.563   -- File entry --
+2026-12-19 20:02:31.563   Dest filename: C:\Program Files\IGNITE\catalog\app_removal_policy.json
+2026-12-19 20:02:31.563   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.563   Installing the file.
+2026-12-19 20:02:31.563   Successfully installed the file.
+2026-12-19 20:02:31.563   -- File entry --
+2026-12-19 20:02:31.563   Dest filename: C:\Program Files\IGNITE\catalog\background_policy.json
+2026-12-19 20:02:31.579   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.579   Installing the file.
+2026-12-19 20:02:31.579   Successfully installed the file.
+2026-12-19 20:02:31.579   -- File entry --
+2026-12-19 20:02:31.579   Dest filename: C:\Program Files\IGNITE\catalog\debloat_categories.json
+2026-12-19 20:02:31.579   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.579   Installing the file.
+2026-12-19 20:02:31.579   Successfully installed the file.
+2026-12-19 20:02:31.579   -- File entry --
+2026-12-19 20:02:31.579   Dest filename: C:\Program Files\IGNITE\catalog\design_tokens.json
+2026-12-19 20:02:31.579   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.579   Installing the file.
+2026-12-19 20:02:31.579   Successfully installed the file.
+2026-12-19 20:02:31.579   -- File entry --
+2026-12-19 20:02:31.595   Dest filename: C:\Program Files\IGNITE\catalog\dns_presets.json
+2026-12-19 20:02:31.595   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.595   Installing the file.
+2026-12-19 20:02:31.611   Successfully installed the file.
+2026-12-19 20:02:31.612   -- File entry --
+2026-12-19 20:02:31.612   Dest filename: C:\Program Files\IGNITE\catalog\driver_feed_policy.json
+2026-12-19 20:02:31.612   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.612   Installing the file.
+2026-12-19 20:02:31.612   Successfully installed the file.
+2026-12-19 20:02:31.612   -- File entry --
+2026-12-19 20:02:31.612   Dest filename: C:\Program Files\IGNITE\catalog\driver_manifest_example.json
+2026-12-19 20:02:31.612   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.612   Installing the file.
+2026-12-19 20:02:31.612   Successfully installed the file.
+2026-12-19 20:02:31.612   -- File entry --
+2026-12-19 20:02:31.612   Dest filename: C:\Program Files\IGNITE\catalog\driver_manifest_schema.json
+2026-12-19 20:02:31.612   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.612   Installing the file.
+2026-12-19 20:02:31.626   Successfully installed the file.
+2026-12-19 20:02:31.626   -- File entry --
+2026-12-19 20:02:31.626   Dest filename: C:\Program Files\IGNITE\catalog\driver_policy.json
+2026-12-19 20:02:31.626   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.626   Installing the file.
+2026-12-19 20:02:31.626   Successfully installed the file.
+2026-12-19 20:02:31.626   -- File entry --
+2026-12-19 20:02:31.626   Dest filename: C:\Program Files\IGNITE\catalog\engine_manifest_example.json
+2026-12-19 20:02:31.626   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.626   Installing the file.
+2026-12-19 20:02:31.626   Successfully installed the file.
+2026-12-19 20:02:31.626   -- File entry --
+2026-12-19 20:02:31.626   Dest filename: C:\Program Files\IGNITE\catalog\flow_contract.json
+2026-12-19 20:02:31.626   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.642   Installing the file.
+2026-12-19 20:02:31.643   Successfully installed the file.
+2026-12-19 20:02:31.643   -- File entry --
+2026-12-19 20:02:31.643   Dest filename: C:\Program Files\IGNITE\catalog\function_help.json
+2026-12-19 20:02:31.643   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.643   Installing the file.
+2026-12-19 20:02:31.643   Successfully installed the file.
+2026-12-19 20:02:31.643   -- File entry --
+2026-12-19 20:02:31.643   Dest filename: C:\Program Files\IGNITE\catalog\games_policy.json
+2026-12-19 20:02:31.643   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.643   Installing the file.
+2026-12-19 20:02:31.643   Successfully installed the file.
+2026-12-19 20:02:31.643   -- File entry --
+2026-12-19 20:02:31.658   Dest filename: C:\Program Files\IGNITE\catalog\maintenance_policy.json
+2026-12-19 20:02:31.658   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.658   Installing the file.
+2026-12-19 20:02:31.658   Successfully installed the file.
+2026-12-19 20:02:31.658   -- File entry --
+2026-12-19 20:02:31.658   Dest filename: C:\Program Files\IGNITE\catalog\metrics_policy.json
+2026-12-19 20:02:31.658   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.658   Installing the file.
+2026-12-19 20:02:31.658   Successfully installed the file.
+2026-12-19 20:02:31.658   -- File entry --
+2026-12-19 20:02:31.658   Dest filename: C:\Program Files\IGNITE\catalog\navigation.json
+2026-12-19 20:02:31.658   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.658   Installing the file.
+2026-12-19 20:02:31.658   Successfully installed the file.
+2026-12-19 20:02:31.674   -- File entry --
+2026-12-19 20:02:31.675   Dest filename: C:\Program Files\IGNITE\catalog\network_policy.json
+2026-12-19 20:02:31.675   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.675   Installing the file.
+2026-12-19 20:02:31.675   Successfully installed the file.
+2026-12-19 20:02:31.675   -- File entry --
+2026-12-19 20:02:31.675   Dest filename: C:\Program Files\IGNITE\catalog\plain_language_60.json
+2026-12-19 20:02:31.675   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.675   Installing the file.
+2026-12-19 20:02:31.675   Successfully installed the file.
+2026-12-19 20:02:31.675   -- File entry --
+2026-12-19 20:02:31.675   Dest filename: C:\Program Files\IGNITE\catalog\power_profiles.json
+2026-12-19 20:02:31.675   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.675   Installing the file.
+2026-12-19 20:02:31.689   Successfully installed the file.
+2026-12-19 20:02:31.689   -- File entry --
+2026-12-19 20:02:31.689   Dest filename: C:\Program Files\IGNITE\catalog\quarantine_policy.json
+2026-12-19 20:02:31.689   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.689   Installing the file.
+2026-12-19 20:02:31.689   Successfully installed the file.
+2026-12-19 20:02:31.689   -- File entry --
+2026-12-19 20:02:31.689   Dest filename: C:\Program Files\IGNITE\catalog\registry_policy.json
+2026-12-19 20:02:31.689   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.689   Installing the file.
+2026-12-19 20:02:31.689   Successfully installed the file.
+2026-12-19 20:02:31.689   -- File entry --
+2026-12-19 20:02:31.689   Dest filename: C:\Program Files\IGNITE\catalog\security_provider_policy.json
+2026-12-19 20:02:31.705   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.706   Installing the file.
+2026-12-19 20:02:31.706   Successfully installed the file.
+2026-12-19 20:02:31.706   -- File entry --
+2026-12-19 20:02:31.706   Dest filename: C:\Program Files\IGNITE\catalog\service_candidates_60.json
+2026-12-19 20:02:31.706   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.706   Installing the file.
+2026-12-19 20:02:31.706   Successfully installed the file.
+2026-12-19 20:02:31.706   -- File entry --
+2026-12-19 20:02:31.706   Dest filename: C:\Program Files\IGNITE\catalog\service_selection_policy.json
+2026-12-19 20:02:31.706   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.706   Installing the file.
+2026-12-19 20:02:31.706   Successfully installed the file.
+2026-12-19 20:02:31.721   -- File entry --
+2026-12-19 20:02:31.721   Dest filename: C:\Program Files\IGNITE\catalog\source_intake_policy.json
+2026-12-19 20:02:31.721   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.721   Installing the file.
+2026-12-19 20:02:31.721   Successfully installed the file.
+2026-12-19 20:02:31.721   -- File entry --
+2026-12-19 20:02:31.721   Dest filename: C:\Program Files\IGNITE\catalog\system_energy_policy.json
+2026-12-19 20:02:31.721   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.721   Installing the file.
+2026-12-19 20:02:31.721   Successfully installed the file.
+2026-12-19 20:02:31.721   -- File entry --
+2026-12-19 20:02:31.721   Dest filename: C:\Program Files\IGNITE\catalog\tuning_policy.json
+2026-12-19 20:02:31.737   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.737   Installing the file.
+2026-12-19 20:02:31.737   Successfully installed the file.
+2026-12-19 20:02:31.737   -- File entry --
+2026-12-19 20:02:31.737   Dest filename: C:\Program Files\IGNITE\catalog\ui_icons.json
+2026-12-19 20:02:31.737   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.737   Installing the file.
+2026-12-19 20:02:31.737   Successfully installed the file.
+2026-12-19 20:02:31.737   -- File entry --
+2026-12-19 20:02:31.737   Dest filename: C:\Program Files\IGNITE\catalog\update_manifest_example.json
+2026-12-19 20:02:31.737   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.737   Installing the file.
+2026-12-19 20:02:31.737   Successfully installed the file.
+2026-12-19 20:02:31.737   -- File entry --
+2026-12-19 20:02:31.752   Dest filename: C:\Program Files\IGNITE\catalog\update_policy.json
+2026-12-19 20:02:31.752   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.752   Installing the file.
+2026-12-19 20:02:31.752   Successfully installed the file.
+2026-12-19 20:02:31.752   -- File entry --
+2026-12-19 20:02:31.752   Dest filename: C:\Program Files\IGNITE\catalog\visual_manifest_55.json
+2026-12-19 20:02:31.752   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.752   Installing the file.
+2026-12-19 20:02:31.752   Successfully installed the file.
+2026-12-19 20:02:31.752   -- File entry --
+2026-12-19 20:02:31.752   Dest filename: C:\Program Files\IGNITE\catalog\visual_manifest_60.json
+2026-12-19 20:02:31.752   Time stamp of our file: 2026-12-19 02:46:20.000
+2026-12-19 20:02:31.752   Installing the file.
+2026-12-19 20:02:31.768   Successfully installed the file.
+2026-12-19 20:02:31.769   -- File entry --
+2026-12-19 20:02:31.769   Dest filename: C:\Program Files\IGNITE\config\driver_catalog.json
+2026-12-19 20:02:31.769   Time stamp of our file: 2026-12-19 03:06:30.000
+2026-12-19 20:02:31.769   Installing the file.
+2026-12-19 20:02:31.769   Creating directory: C:\Program Files\IGNITE\config
+2026-12-19 20:02:31.769   Successfully installed the file.
+2026-12-19 20:02:31.769   -- File entry --
+2026-12-19 20:02:31.769   Dest filename: C:\Program Files\IGNITE\config\update_channel.json
+2026-12-19 20:02:31.769   Time stamp of our file: 2026-12-18 14:14:34.000
+2026-12-19 20:02:31.769   Installing the file.
+2026-12-19 20:02:31.769   Successfully installed the file.
+2026-12-19 20:02:31.769   -- File entry --
+2026-12-19 20:02:31.769   Dest filename: C:\Program Files\IGNITE\cs\PresentationCore.resources.dll
+2026-12-19 20:02:31.769   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:31.769   Installing the file.
+2026-12-19 20:02:31.784   Creating directory: C:\Program Files\IGNITE\cs
+2026-12-19 20:02:31.784   Successfully installed the file.
+2026-12-19 20:02:31.784   -- File entry --
+2026-12-19 20:02:31.784   Dest filename: C:\Program Files\IGNITE\cs\PresentationFramework.resources.dll
+2026-12-19 20:02:31.784   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:31.784   Installing the file.
+2026-12-19 20:02:31.800   Successfully installed the file.
+2026-12-19 20:02:31.804   -- File entry --
+2026-12-19 20:02:31.804   Dest filename: C:\Program Files\IGNITE\cs\PresentationUI.resources.dll
+2026-12-19 20:02:31.804   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:31.804   Installing the file.
+2026-12-19 20:02:31.804   Successfully installed the file.
+2026-12-19 20:02:31.804   -- File entry --
+2026-12-19 20:02:31.804   Dest filename: C:\Program Files\IGNITE\cs\ReachFramework.resources.dll
+2026-12-19 20:02:31.804   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:31.804   Installing the file.
+2026-12-19 20:02:31.816   Successfully installed the file.
+2026-12-19 20:02:31.816   -- File entry --
+2026-12-19 20:02:31.816   Dest filename: C:\Program Files\IGNITE\cs\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:31.816   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:31.816   Installing the file.
+2026-12-19 20:02:31.816   Successfully installed the file.
+2026-12-19 20:02:31.816   -- File entry --
+2026-12-19 20:02:31.816   Dest filename: C:\Program Files\IGNITE\cs\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:31.816   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:31.816   Installing the file.
+2026-12-19 20:02:31.832   Successfully installed the file.
+2026-12-19 20:02:31.832   -- File entry --
+2026-12-19 20:02:31.832   Dest filename: C:\Program Files\IGNITE\cs\System.Xaml.resources.dll
+2026-12-19 20:02:31.832   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:31.832   Installing the file.
+2026-12-19 20:02:31.832   Successfully installed the file.
+2026-12-19 20:02:31.832   -- File entry --
+2026-12-19 20:02:31.832   Dest filename: C:\Program Files\IGNITE\cs\UIAutomationClient.resources.dll
+2026-12-19 20:02:31.832   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:31.832   Installing the file.
+2026-12-19 20:02:31.848   Successfully installed the file.
+2026-12-19 20:02:31.848   -- File entry --
+2026-12-19 20:02:31.848   Dest filename: C:\Program Files\IGNITE\cs\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:31.848   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:31.848   Installing the file.
+2026-12-19 20:02:31.848   Successfully installed the file.
+2026-12-19 20:02:31.848   -- File entry --
+2026-12-19 20:02:31.848   Dest filename: C:\Program Files\IGNITE\cs\UIAutomationProvider.resources.dll
+2026-12-19 20:02:31.848   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:31.848   Installing the file.
+2026-12-19 20:02:31.864   Successfully installed the file.
+2026-12-19 20:02:31.864   -- File entry --
+2026-12-19 20:02:31.864   Dest filename: C:\Program Files\IGNITE\cs\UIAutomationTypes.resources.dll
+2026-12-19 20:02:31.864   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:31.864   Installing the file.
+2026-12-19 20:02:31.864   Successfully installed the file.
+2026-12-19 20:02:31.864   -- File entry --
+2026-12-19 20:02:31.864   Dest filename: C:\Program Files\IGNITE\cs\WindowsBase.resources.dll
+2026-12-19 20:02:31.864   Time stamp of our file: 2026-11-19 21:48:12.000
+2026-12-19 20:02:31.864   Installing the file.
+2026-12-19 20:02:31.879   Successfully installed the file.
+2026-12-19 20:02:31.879   -- File entry --
+2026-12-19 20:02:31.879   Dest filename: C:\Program Files\IGNITE\de\PresentationCore.resources.dll
+2026-12-19 20:02:31.879   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:31.879   Installing the file.
+2026-12-19 20:02:31.879   Creating directory: C:\Program Files\IGNITE\de
+2026-12-19 20:02:31.879   Successfully installed the file.
+2026-12-19 20:02:31.879   -- File entry --
+2026-12-19 20:02:31.879   Dest filename: C:\Program Files\IGNITE\de\PresentationFramework.resources.dll
+2026-12-19 20:02:31.879   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:31.879   Installing the file.
+2026-12-19 20:02:31.895   Successfully installed the file.
+2026-12-19 20:02:31.895   -- File entry --
+2026-12-19 20:02:31.895   Dest filename: C:\Program Files\IGNITE\de\PresentationUI.resources.dll
+2026-12-19 20:02:31.895   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:31.895   Installing the file.
+2026-12-19 20:02:31.895   Successfully installed the file.
+2026-12-19 20:02:31.895   -- File entry --
+2026-12-19 20:02:31.895   Dest filename: C:\Program Files\IGNITE\de\ReachFramework.resources.dll
+2026-12-19 20:02:31.911   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:31.911   Installing the file.
+2026-12-19 20:02:31.911   Successfully installed the file.
+2026-12-19 20:02:31.911   -- File entry --
+2026-12-19 20:02:31.911   Dest filename: C:\Program Files\IGNITE\de\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:31.911   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:31.911   Installing the file.
+2026-12-19 20:02:31.911   Successfully installed the file.
+2026-12-19 20:02:31.911   -- File entry --
+2026-12-19 20:02:31.911   Dest filename: C:\Program Files\IGNITE\de\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:31.911   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:31.911   Installing the file.
+2026-12-19 20:02:31.927   Successfully installed the file.
+2026-12-19 20:02:31.927   -- File entry --
+2026-12-19 20:02:31.927   Dest filename: C:\Program Files\IGNITE\de\System.Xaml.resources.dll
+2026-12-19 20:02:31.927   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:31.927   Installing the file.
+2026-12-19 20:02:31.927   Successfully installed the file.
+2026-12-19 20:02:31.927   -- File entry --
+2026-12-19 20:02:31.927   Dest filename: C:\Program Files\IGNITE\de\UIAutomationClient.resources.dll
+2026-12-19 20:02:31.927   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:31.927   Installing the file.
+2026-12-19 20:02:31.943   Successfully installed the file.
+2026-12-19 20:02:31.943   -- File entry --
+2026-12-19 20:02:31.945   Dest filename: C:\Program Files\IGNITE\de\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:31.945   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:31.945   Installing the file.
+2026-12-19 20:02:31.945   Successfully installed the file.
+2026-12-19 20:02:31.945   -- File entry --
+2026-12-19 20:02:31.945   Dest filename: C:\Program Files\IGNITE\de\UIAutomationProvider.resources.dll
+2026-12-19 20:02:31.945   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:31.945   Installing the file.
+2026-12-19 20:02:31.945   Successfully installed the file.
+2026-12-19 20:02:31.945   -- File entry --
+2026-12-19 20:02:31.945   Dest filename: C:\Program Files\IGNITE\de\UIAutomationTypes.resources.dll
+2026-12-19 20:02:31.958   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:31.958   Installing the file.
+2026-12-19 20:02:31.958   Successfully installed the file.
+2026-12-19 20:02:31.958   -- File entry --
+2026-12-19 20:02:31.958   Dest filename: C:\Program Files\IGNITE\de\WindowsBase.resources.dll
+2026-12-19 20:02:31.958   Time stamp of our file: 2026-11-19 21:48:14.000
+2026-12-19 20:02:31.966   Installing the file.
+2026-12-19 20:02:31.966   Successfully installed the file.
+2026-12-19 20:02:31.966   -- File entry --
+2026-12-19 20:02:31.966   Dest filename: C:\Program Files\IGNITE\es\PresentationCore.resources.dll
+2026-12-19 20:02:31.966   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:31.966   Installing the file.
+2026-12-19 20:02:31.966   Creating directory: C:\Program Files\IGNITE\es
+2026-12-19 20:02:31.974   Successfully installed the file.
+2026-12-19 20:02:31.974   -- File entry --
+2026-12-19 20:02:31.974   Dest filename: C:\Program Files\IGNITE\es\PresentationFramework.resources.dll
+2026-12-19 20:02:31.974   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:31.974   Installing the file.
+2026-12-19 20:02:31.990   Successfully installed the file.
+2026-12-19 20:02:31.991   -- File entry --
+2026-12-19 20:02:31.992   Dest filename: C:\Program Files\IGNITE\es\PresentationUI.resources.dll
+2026-12-19 20:02:31.992   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:31.992   Installing the file.
+2026-12-19 20:02:31.992   Successfully installed the file.
+2026-12-19 20:02:31.992   -- File entry --
+2026-12-19 20:02:31.992   Dest filename: C:\Program Files\IGNITE\es\ReachFramework.resources.dll
+2026-12-19 20:02:31.992   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:31.992   Installing the file.
+2026-12-19 20:02:32.006   Successfully installed the file.
+2026-12-19 20:02:32.006   -- File entry --
+2026-12-19 20:02:32.006   Dest filename: C:\Program Files\IGNITE\es\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.006   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.006   Installing the file.
+2026-12-19 20:02:32.006   Successfully installed the file.
+2026-12-19 20:02:32.006   -- File entry --
+2026-12-19 20:02:32.006   Dest filename: C:\Program Files\IGNITE\es\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.006   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.006   Installing the file.
+2026-12-19 20:02:32.006   Successfully installed the file.
+2026-12-19 20:02:32.006   -- File entry --
+2026-12-19 20:02:32.006   Dest filename: C:\Program Files\IGNITE\es\System.Xaml.resources.dll
+2026-12-19 20:02:32.006   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:32.021   Installing the file.
+2026-12-19 20:02:32.021   Successfully installed the file.
+2026-12-19 20:02:32.021   -- File entry --
+2026-12-19 20:02:32.021   Dest filename: C:\Program Files\IGNITE\es\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.021   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.021   Installing the file.
+2026-12-19 20:02:32.021   Successfully installed the file.
+2026-12-19 20:02:32.021   -- File entry --
+2026-12-19 20:02:32.021   Dest filename: C:\Program Files\IGNITE\es\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.021   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.021   Installing the file.
+2026-12-19 20:02:32.021   Successfully installed the file.
+2026-12-19 20:02:32.021   -- File entry --
+2026-12-19 20:02:32.037   Dest filename: C:\Program Files\IGNITE\es\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.037   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.037   Installing the file.
+2026-12-19 20:02:32.037   Successfully installed the file.
+2026-12-19 20:02:32.037   -- File entry --
+2026-12-19 20:02:32.037   Dest filename: C:\Program Files\IGNITE\es\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.037   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.037   Installing the file.
+2026-12-19 20:02:32.037   Successfully installed the file.
+2026-12-19 20:02:32.037   -- File entry --
+2026-12-19 20:02:32.037   Dest filename: C:\Program Files\IGNITE\es\WindowsBase.resources.dll
+2026-12-19 20:02:32.037   Time stamp of our file: 2026-11-19 21:48:16.000
+2026-12-19 20:02:32.037   Installing the file.
+2026-12-19 20:02:32.037   Successfully installed the file.
+2026-12-19 20:02:32.053   -- File entry --
+2026-12-19 20:02:32.053   Dest filename: C:\Program Files\IGNITE\fr\PresentationCore.resources.dll
+2026-12-19 20:02:32.053   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.053   Installing the file.
+2026-12-19 20:02:32.053   Creating directory: C:\Program Files\IGNITE\fr
+2026-12-19 20:02:32.053   Successfully installed the file.
+2026-12-19 20:02:32.053   -- File entry --
+2026-12-19 20:02:32.053   Dest filename: C:\Program Files\IGNITE\fr\PresentationFramework.resources.dll
+2026-12-19 20:02:32.053   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.053   Installing the file.
+2026-12-19 20:02:32.069   Successfully installed the file.
+2026-12-19 20:02:32.069   -- File entry --
+2026-12-19 20:02:32.069   Dest filename: C:\Program Files\IGNITE\fr\PresentationUI.resources.dll
+2026-12-19 20:02:32.069   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.069   Installing the file.
+2026-12-19 20:02:32.069   Successfully installed the file.
+2026-12-19 20:02:32.069   -- File entry --
+2026-12-19 20:02:32.069   Dest filename: C:\Program Files\IGNITE\fr\ReachFramework.resources.dll
+2026-12-19 20:02:32.069   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.069   Installing the file.
+2026-12-19 20:02:32.069   Successfully installed the file.
+2026-12-19 20:02:32.069   -- File entry --
+2026-12-19 20:02:32.069   Dest filename: C:\Program Files\IGNITE\fr\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.084   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.084   Installing the file.
+2026-12-19 20:02:32.084   Successfully installed the file.
+2026-12-19 20:02:32.084   -- File entry --
+2026-12-19 20:02:32.084   Dest filename: C:\Program Files\IGNITE\fr\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.084   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.084   Installing the file.
+2026-12-19 20:02:32.084   Successfully installed the file.
+2026-12-19 20:02:32.084   -- File entry --
+2026-12-19 20:02:32.084   Dest filename: C:\Program Files\IGNITE\fr\System.Xaml.resources.dll
+2026-12-19 20:02:32.084   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:32.084   Installing the file.
+2026-12-19 20:02:32.084   Successfully installed the file.
+2026-12-19 20:02:32.100   -- File entry --
+2026-12-19 20:02:32.100   Dest filename: C:\Program Files\IGNITE\fr\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.100   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.100   Installing the file.
+2026-12-19 20:02:32.100   Successfully installed the file.
+2026-12-19 20:02:32.100   -- File entry --
+2026-12-19 20:02:32.106   Dest filename: C:\Program Files\IGNITE\fr\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.107   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.107   Installing the file.
+2026-12-19 20:02:32.107   Successfully installed the file.
+2026-12-19 20:02:32.107   -- File entry --
+2026-12-19 20:02:32.107   Dest filename: C:\Program Files\IGNITE\fr\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.107   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.107   Installing the file.
+2026-12-19 20:02:32.107   Successfully installed the file.
+2026-12-19 20:02:32.116   -- File entry --
+2026-12-19 20:02:32.116   Dest filename: C:\Program Files\IGNITE\fr\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.116   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.116   Installing the file.
+2026-12-19 20:02:32.116   Successfully installed the file.
+2026-12-19 20:02:32.116   -- File entry --
+2026-12-19 20:02:32.116   Dest filename: C:\Program Files\IGNITE\fr\WindowsBase.resources.dll
+2026-12-19 20:02:32.116   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.116   Installing the file.
+2026-12-19 20:02:32.116   Successfully installed the file.
+2026-12-19 20:02:32.116   -- File entry --
+2026-12-19 20:02:32.116   Dest filename: C:\Program Files\IGNITE\it\PresentationCore.resources.dll
+2026-12-19 20:02:32.116   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.116   Installing the file.
+2026-12-19 20:02:32.132   Creating directory: C:\Program Files\IGNITE\it
+2026-12-19 20:02:32.132   Successfully installed the file.
+2026-12-19 20:02:32.137   -- File entry --
+2026-12-19 20:02:32.137   Dest filename: C:\Program Files\IGNITE\it\PresentationFramework.resources.dll
+2026-12-19 20:02:32.137   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.137   Installing the file.
+2026-12-19 20:02:32.137   Successfully installed the file.
+2026-12-19 20:02:32.137   -- File entry --
+2026-12-19 20:02:32.147   Dest filename: C:\Program Files\IGNITE\it\PresentationUI.resources.dll
+2026-12-19 20:02:32.147   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.147   Installing the file.
+2026-12-19 20:02:32.147   Successfully installed the file.
+2026-12-19 20:02:32.147   -- File entry --
+2026-12-19 20:02:32.147   Dest filename: C:\Program Files\IGNITE\it\ReachFramework.resources.dll
+2026-12-19 20:02:32.147   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.147   Installing the file.
+2026-12-19 20:02:32.147   Successfully installed the file.
+2026-12-19 20:02:32.147   -- File entry --
+2026-12-19 20:02:32.147   Dest filename: C:\Program Files\IGNITE\it\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.147   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.147   Installing the file.
+2026-12-19 20:02:32.147   Successfully installed the file.
+2026-12-19 20:02:32.164   -- File entry --
+2026-12-19 20:02:32.164   Dest filename: C:\Program Files\IGNITE\it\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.164   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.164   Installing the file.
+2026-12-19 20:02:32.164   Successfully installed the file.
+2026-12-19 20:02:32.164   -- File entry --
+2026-12-19 20:02:32.164   Dest filename: C:\Program Files\IGNITE\it\System.Xaml.resources.dll
+2026-12-19 20:02:32.164   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:32.164   Installing the file.
+2026-12-19 20:02:32.164   Successfully installed the file.
+2026-12-19 20:02:32.164   -- File entry --
+2026-12-19 20:02:32.164   Dest filename: C:\Program Files\IGNITE\it\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.164   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.164   Installing the file.
+2026-12-19 20:02:32.179   Successfully installed the file.
+2026-12-19 20:02:32.179   -- File entry --
+2026-12-19 20:02:32.179   Dest filename: C:\Program Files\IGNITE\it\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.179   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.179   Installing the file.
+2026-12-19 20:02:32.179   Successfully installed the file.
+2026-12-19 20:02:32.179   -- File entry --
+2026-12-19 20:02:32.179   Dest filename: C:\Program Files\IGNITE\it\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.179   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.179   Installing the file.
+2026-12-19 20:02:32.179   Successfully installed the file.
+2026-12-19 20:02:32.179   -- File entry --
+2026-12-19 20:02:32.179   Dest filename: C:\Program Files\IGNITE\it\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.179   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.179   Installing the file.
+2026-12-19 20:02:32.195   Successfully installed the file.
+2026-12-19 20:02:32.195   -- File entry --
+2026-12-19 20:02:32.195   Dest filename: C:\Program Files\IGNITE\it\WindowsBase.resources.dll
+2026-12-19 20:02:32.195   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.195   Installing the file.
+2026-12-19 20:02:32.195   Successfully installed the file.
+2026-12-19 20:02:32.195   -- File entry --
+2026-12-19 20:02:32.195   Dest filename: C:\Program Files\IGNITE\ja\PresentationCore.resources.dll
+2026-12-19 20:02:32.195   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.195   Installing the file.
+2026-12-19 20:02:32.195   Creating directory: C:\Program Files\IGNITE\ja
+2026-12-19 20:02:32.211   Successfully installed the file.
+2026-12-19 20:02:32.211   -- File entry --
+2026-12-19 20:02:32.211   Dest filename: C:\Program Files\IGNITE\ja\PresentationFramework.resources.dll
+2026-12-19 20:02:32.211   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.211   Installing the file.
+2026-12-19 20:02:32.211   Successfully installed the file.
+2026-12-19 20:02:32.211   -- File entry --
+2026-12-19 20:02:32.211   Dest filename: C:\Program Files\IGNITE\ja\PresentationUI.resources.dll
+2026-12-19 20:02:32.211   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.226   Installing the file.
+2026-12-19 20:02:32.226   Successfully installed the file.
+2026-12-19 20:02:32.226   -- File entry --
+2026-12-19 20:02:32.226   Dest filename: C:\Program Files\IGNITE\ja\ReachFramework.resources.dll
+2026-12-19 20:02:32.226   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.226   Installing the file.
+2026-12-19 20:02:32.226   Successfully installed the file.
+2026-12-19 20:02:32.226   -- File entry --
+2026-12-19 20:02:32.226   Dest filename: C:\Program Files\IGNITE\ja\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.226   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.226   Installing the file.
+2026-12-19 20:02:32.226   Successfully installed the file.
+2026-12-19 20:02:32.242   -- File entry --
+2026-12-19 20:02:32.242   Dest filename: C:\Program Files\IGNITE\ja\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.242   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.242   Installing the file.
+2026-12-19 20:02:32.242   Successfully installed the file.
+2026-12-19 20:02:32.242   -- File entry --
+2026-12-19 20:02:32.242   Dest filename: C:\Program Files\IGNITE\ja\System.Xaml.resources.dll
+2026-12-19 20:02:32.242   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:32.242   Installing the file.
+2026-12-19 20:02:32.242   Successfully installed the file.
+2026-12-19 20:02:32.242   -- File entry --
+2026-12-19 20:02:32.242   Dest filename: C:\Program Files\IGNITE\ja\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.242   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.242   Installing the file.
+2026-12-19 20:02:32.258   Successfully installed the file.
+2026-12-19 20:02:32.258   -- File entry --
+2026-12-19 20:02:32.258   Dest filename: C:\Program Files\IGNITE\ja\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.258   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.258   Installing the file.
+2026-12-19 20:02:32.258   Successfully installed the file.
+2026-12-19 20:02:32.258   -- File entry --
+2026-12-19 20:02:32.258   Dest filename: C:\Program Files\IGNITE\ja\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.258   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.258   Installing the file.
+2026-12-19 20:02:32.258   Successfully installed the file.
+2026-12-19 20:02:32.258   -- File entry --
+2026-12-19 20:02:32.258   Dest filename: C:\Program Files\IGNITE\ja\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.258   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.258   Installing the file.
+2026-12-19 20:02:32.274   Successfully installed the file.
+2026-12-19 20:02:32.274   -- File entry --
+2026-12-19 20:02:32.274   Dest filename: C:\Program Files\IGNITE\ja\WindowsBase.resources.dll
+2026-12-19 20:02:32.274   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.274   Installing the file.
+2026-12-19 20:02:32.274   Successfully installed the file.
+2026-12-19 20:02:32.274   -- File entry --
+2026-12-19 20:02:32.274   Dest filename: C:\Program Files\IGNITE\ko\PresentationCore.resources.dll
+2026-12-19 20:02:32.274   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.274   Installing the file.
+2026-12-19 20:02:32.274   Creating directory: C:\Program Files\IGNITE\ko
+2026-12-19 20:02:32.290   Successfully installed the file.
+2026-12-19 20:02:32.290   -- File entry --
+2026-12-19 20:02:32.290   Dest filename: C:\Program Files\IGNITE\ko\PresentationFramework.resources.dll
+2026-12-19 20:02:32.290   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.290   Installing the file.
+2026-12-19 20:02:32.290   Successfully installed the file.
+2026-12-19 20:02:32.290   -- File entry --
+2026-12-19 20:02:32.290   Dest filename: C:\Program Files\IGNITE\ko\PresentationUI.resources.dll
+2026-12-19 20:02:32.290   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.290   Installing the file.
+2026-12-19 20:02:32.305   Successfully installed the file.
+2026-12-19 20:02:32.305   -- File entry --
+2026-12-19 20:02:32.305   Dest filename: C:\Program Files\IGNITE\ko\ReachFramework.resources.dll
+2026-12-19 20:02:32.305   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.305   Installing the file.
+2026-12-19 20:02:32.305   Successfully installed the file.
+2026-12-19 20:02:32.305   -- File entry --
+2026-12-19 20:02:32.305   Dest filename: C:\Program Files\IGNITE\ko\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.305   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.305   Installing the file.
+2026-12-19 20:02:32.305   Successfully installed the file.
+2026-12-19 20:02:32.305   -- File entry --
+2026-12-19 20:02:32.305   Dest filename: C:\Program Files\IGNITE\ko\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.321   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.321   Installing the file.
+2026-12-19 20:02:32.321   Successfully installed the file.
+2026-12-19 20:02:32.321   -- File entry --
+2026-12-19 20:02:32.321   Dest filename: C:\Program Files\IGNITE\ko\System.Xaml.resources.dll
+2026-12-19 20:02:32.321   Time stamp of our file: 2026-11-19 21:47:38.000
+2026-12-19 20:02:32.321   Installing the file.
+2026-12-19 20:02:32.321   Successfully installed the file.
+2026-12-19 20:02:32.321   -- File entry --
+2026-12-19 20:02:32.321   Dest filename: C:\Program Files\IGNITE\ko\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.321   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.321   Installing the file.
+2026-12-19 20:02:32.337   Successfully installed the file.
+2026-12-19 20:02:32.337   -- File entry --
+2026-12-19 20:02:32.337   Dest filename: C:\Program Files\IGNITE\ko\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.337   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.337   Installing the file.
+2026-12-19 20:02:32.337   Successfully installed the file.
+2026-12-19 20:02:32.337   -- File entry --
+2026-12-19 20:02:32.337   Dest filename: C:\Program Files\IGNITE\ko\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.337   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.337   Installing the file.
+2026-12-19 20:02:32.337   Successfully installed the file.
+2026-12-19 20:02:32.337   -- File entry --
+2026-12-19 20:02:32.337   Dest filename: C:\Program Files\IGNITE\ko\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.353   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.353   Installing the file.
+2026-12-19 20:02:32.353   Successfully installed the file.
+2026-12-19 20:02:32.353   -- File entry --
+2026-12-19 20:02:32.353   Dest filename: C:\Program Files\IGNITE\ko\WindowsBase.resources.dll
+2026-12-19 20:02:32.353   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.353   Installing the file.
+2026-12-19 20:02:32.353   Successfully installed the file.
+2026-12-19 20:02:32.353   -- File entry --
+2026-12-19 20:02:32.353   Dest filename: C:\Program Files\IGNITE\pl\PresentationCore.resources.dll
+2026-12-19 20:02:32.353   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.353   Installing the file.
+2026-12-19 20:02:32.353   Creating directory: C:\Program Files\IGNITE\pl
+2026-12-19 20:02:32.369   Successfully installed the file.
+2026-12-19 20:02:32.369   -- File entry --
+2026-12-19 20:02:32.369   Dest filename: C:\Program Files\IGNITE\pl\PresentationFramework.resources.dll
+2026-12-19 20:02:32.369   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.369   Installing the file.
+2026-12-19 20:02:32.369   Successfully installed the file.
+2026-12-19 20:02:32.369   -- File entry --
+2026-12-19 20:02:32.369   Dest filename: C:\Program Files\IGNITE\pl\PresentationUI.resources.dll
+2026-12-19 20:02:32.369   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.369   Installing the file.
+2026-12-19 20:02:32.385   Successfully installed the file.
+2026-12-19 20:02:32.386   -- File entry --
+2026-12-19 20:02:32.387   Dest filename: C:\Program Files\IGNITE\pl\ReachFramework.resources.dll
+2026-12-19 20:02:32.387   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.387   Installing the file.
+2026-12-19 20:02:32.387   Successfully installed the file.
+2026-12-19 20:02:32.387   -- File entry --
+2026-12-19 20:02:32.387   Dest filename: C:\Program Files\IGNITE\pl\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.387   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.387   Installing the file.
+2026-12-19 20:02:32.387   Successfully installed the file.
+2026-12-19 20:02:32.387   -- File entry --
+2026-12-19 20:02:32.387   Dest filename: C:\Program Files\IGNITE\pl\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.401   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.401   Installing the file.
+2026-12-19 20:02:32.401   Successfully installed the file.
+2026-12-19 20:02:32.401   -- File entry --
+2026-12-19 20:02:32.401   Dest filename: C:\Program Files\IGNITE\pl\System.Xaml.resources.dll
+2026-12-19 20:02:32.401   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.401   Installing the file.
+2026-12-19 20:02:32.401   Successfully installed the file.
+2026-12-19 20:02:32.401   -- File entry --
+2026-12-19 20:02:32.401   Dest filename: C:\Program Files\IGNITE\pl\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.401   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.401   Installing the file.
+2026-12-19 20:02:32.401   Successfully installed the file.
+2026-12-19 20:02:32.416   -- File entry --
+2026-12-19 20:02:32.416   Dest filename: C:\Program Files\IGNITE\pl\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.416   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.416   Installing the file.
+2026-12-19 20:02:32.416   Successfully installed the file.
+2026-12-19 20:02:32.416   -- File entry --
+2026-12-19 20:02:32.416   Dest filename: C:\Program Files\IGNITE\pl\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.416   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.416   Installing the file.
+2026-12-19 20:02:32.416   Successfully installed the file.
+2026-12-19 20:02:32.416   -- File entry --
+2026-12-19 20:02:32.416   Dest filename: C:\Program Files\IGNITE\pl\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.416   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.416   Installing the file.
+2026-12-19 20:02:32.432   Successfully installed the file.
+2026-12-19 20:02:32.432   -- File entry --
+2026-12-19 20:02:32.432   Dest filename: C:\Program Files\IGNITE\pl\WindowsBase.resources.dll
+2026-12-19 20:02:32.432   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.432   Installing the file.
+2026-12-19 20:02:32.432   Successfully installed the file.
+2026-12-19 20:02:32.432   -- File entry --
+2026-12-19 20:02:32.432   Dest filename: C:\Program Files\IGNITE\pt-BR\PresentationCore.resources.dll
+2026-12-19 20:02:32.432   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.432   Installing the file.
+2026-12-19 20:02:32.432   Creating directory: C:\Program Files\IGNITE\pt-BR
+2026-12-19 20:02:32.448   Successfully installed the file.
+2026-12-19 20:02:32.448   -- File entry --
+2026-12-19 20:02:32.448   Dest filename: C:\Program Files\IGNITE\pt-BR\PresentationFramework.resources.dll
+2026-12-19 20:02:32.448   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.448   Installing the file.
+2026-12-19 20:02:32.448   Successfully installed the file.
+2026-12-19 20:02:32.448   -- File entry --
+2026-12-19 20:02:32.448   Dest filename: C:\Program Files\IGNITE\pt-BR\PresentationUI.resources.dll
+2026-12-19 20:02:32.448   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.448   Installing the file.
+2026-12-19 20:02:32.464   Successfully installed the file.
+2026-12-19 20:02:32.464   -- File entry --
+2026-12-19 20:02:32.464   Dest filename: C:\Program Files\IGNITE\pt-BR\ReachFramework.resources.dll
+2026-12-19 20:02:32.464   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.464   Installing the file.
+2026-12-19 20:02:32.464   Successfully installed the file.
+2026-12-19 20:02:32.464   -- File entry --
+2026-12-19 20:02:32.464   Dest filename: C:\Program Files\IGNITE\pt-BR\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.464   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.464   Installing the file.
+2026-12-19 20:02:32.464   Successfully installed the file.
+2026-12-19 20:02:32.464   -- File entry --
+2026-12-19 20:02:32.479   Dest filename: C:\Program Files\IGNITE\pt-BR\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.479   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.479   Installing the file.
+2026-12-19 20:02:32.479   Successfully installed the file.
+2026-12-19 20:02:32.479   -- File entry --
+2026-12-19 20:02:32.479   Dest filename: C:\Program Files\IGNITE\pt-BR\System.Xaml.resources.dll
+2026-12-19 20:02:32.479   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.479   Installing the file.
+2026-12-19 20:02:32.479   Successfully installed the file.
+2026-12-19 20:02:32.479   -- File entry --
+2026-12-19 20:02:32.479   Dest filename: C:\Program Files\IGNITE\pt-BR\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.479   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.479   Installing the file.
+2026-12-19 20:02:32.495   Successfully installed the file.
+2026-12-19 20:02:32.495   -- File entry --
+2026-12-19 20:02:32.495   Dest filename: C:\Program Files\IGNITE\pt-BR\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.495   Time stamp of our file: 2026-11-19 21:49:14.000
+2026-12-19 20:02:32.495   Installing the file.
+2026-12-19 20:02:32.495   Successfully installed the file.
+2026-12-19 20:02:32.495   -- File entry --
+2026-12-19 20:02:32.495   Dest filename: C:\Program Files\IGNITE\pt-BR\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.495   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.495   Installing the file.
+2026-12-19 20:02:32.495   Successfully installed the file.
+2026-12-19 20:02:32.495   -- File entry --
+2026-12-19 20:02:32.495   Dest filename: C:\Program Files\IGNITE\pt-BR\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.495   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.495   Installing the file.
+2026-12-19 20:02:32.511   Successfully installed the file.
+2026-12-19 20:02:32.511   -- File entry --
+2026-12-19 20:02:32.511   Dest filename: C:\Program Files\IGNITE\pt-BR\WindowsBase.resources.dll
+2026-12-19 20:02:32.511   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.511   Installing the file.
+2026-12-19 20:02:32.511   Successfully installed the file.
+2026-12-19 20:02:32.511   -- File entry --
+2026-12-19 20:02:32.511   Dest filename: C:\Program Files\IGNITE\ru\PresentationCore.resources.dll
+2026-12-19 20:02:32.511   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.511   Installing the file.
+2026-12-19 20:02:32.511   Creating directory: C:\Program Files\IGNITE\ru
+2026-12-19 20:02:32.527   Successfully installed the file.
+2026-12-19 20:02:32.527   -- File entry --
+2026-12-19 20:02:32.527   Dest filename: C:\Program Files\IGNITE\ru\PresentationFramework.resources.dll
+2026-12-19 20:02:32.527   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.527   Installing the file.
+2026-12-19 20:02:32.527   Successfully installed the file.
+2026-12-19 20:02:32.527   -- File entry --
+2026-12-19 20:02:32.527   Dest filename: C:\Program Files\IGNITE\ru\PresentationUI.resources.dll
+2026-12-19 20:02:32.527   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.542   Installing the file.
+2026-12-19 20:02:32.542   Successfully installed the file.
+2026-12-19 20:02:32.542   -- File entry --
+2026-12-19 20:02:32.542   Dest filename: C:\Program Files\IGNITE\ru\ReachFramework.resources.dll
+2026-12-19 20:02:32.542   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.542   Installing the file.
+2026-12-19 20:02:32.542   Successfully installed the file.
+2026-12-19 20:02:32.542   -- File entry --
+2026-12-19 20:02:32.542   Dest filename: C:\Program Files\IGNITE\ru\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.542   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.542   Installing the file.
+2026-12-19 20:02:32.542   Successfully installed the file.
+2026-12-19 20:02:32.542   -- File entry --
+2026-12-19 20:02:32.542   Dest filename: C:\Program Files\IGNITE\ru\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.558   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.558   Installing the file.
+2026-12-19 20:02:32.558   Successfully installed the file.
+2026-12-19 20:02:32.562   -- File entry --
+2026-12-19 20:02:32.562   Dest filename: C:\Program Files\IGNITE\ru\System.Xaml.resources.dll
+2026-12-19 20:02:32.562   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.562   Installing the file.
+2026-12-19 20:02:32.562   Successfully installed the file.
+2026-12-19 20:02:32.562   -- File entry --
+2026-12-19 20:02:32.562   Dest filename: C:\Program Files\IGNITE\ru\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.562   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.562   Installing the file.
+2026-12-19 20:02:32.574   Successfully installed the file.
+2026-12-19 20:02:32.574   -- File entry --
+2026-12-19 20:02:32.574   Dest filename: C:\Program Files\IGNITE\ru\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.574   Time stamp of our file: 2026-11-19 21:49:16.000
+2026-12-19 20:02:32.574   Installing the file.
+2026-12-19 20:02:32.574   Successfully installed the file.
+2026-12-19 20:02:32.574   -- File entry --
+2026-12-19 20:02:32.574   Dest filename: C:\Program Files\IGNITE\ru\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.574   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.574   Installing the file.
+2026-12-19 20:02:32.574   Successfully installed the file.
+2026-12-19 20:02:32.574   -- File entry --
+2026-12-19 20:02:32.574   Dest filename: C:\Program Files\IGNITE\ru\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.574   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.574   Installing the file.
+2026-12-19 20:02:32.590   Successfully installed the file.
+2026-12-19 20:02:32.590   -- File entry --
+2026-12-19 20:02:32.590   Dest filename: C:\Program Files\IGNITE\ru\WindowsBase.resources.dll
+2026-12-19 20:02:32.590   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.590   Installing the file.
+2026-12-19 20:02:32.590   Successfully installed the file.
+2026-12-19 20:02:32.590   -- File entry --
+2026-12-19 20:02:32.590   Dest filename: C:\Program Files\IGNITE\tr\PresentationCore.resources.dll
+2026-12-19 20:02:32.590   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.590   Installing the file.
+2026-12-19 20:02:32.590   Creating directory: C:\Program Files\IGNITE\tr
+2026-12-19 20:02:32.605   Successfully installed the file.
+2026-12-19 20:02:32.605   -- File entry --
+2026-12-19 20:02:32.605   Dest filename: C:\Program Files\IGNITE\tr\PresentationFramework.resources.dll
+2026-12-19 20:02:32.605   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.605   Installing the file.
+2026-12-19 20:02:32.605   Successfully installed the file.
+2026-12-19 20:02:32.605   -- File entry --
+2026-12-19 20:02:32.605   Dest filename: C:\Program Files\IGNITE\tr\PresentationUI.resources.dll
+2026-12-19 20:02:32.605   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.605   Installing the file.
+2026-12-19 20:02:32.621   Successfully installed the file.
+2026-12-19 20:02:32.621   -- File entry --
+2026-12-19 20:02:32.621   Dest filename: C:\Program Files\IGNITE\tr\ReachFramework.resources.dll
+2026-12-19 20:02:32.621   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.621   Installing the file.
+2026-12-19 20:02:32.621   Successfully installed the file.
+2026-12-19 20:02:32.621   -- File entry --
+2026-12-19 20:02:32.621   Dest filename: C:\Program Files\IGNITE\tr\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.621   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.621   Installing the file.
+2026-12-19 20:02:32.621   Successfully installed the file.
+2026-12-19 20:02:32.621   -- File entry --
+2026-12-19 20:02:32.637   Dest filename: C:\Program Files\IGNITE\tr\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.637   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.637   Installing the file.
+2026-12-19 20:02:32.637   Successfully installed the file.
+2026-12-19 20:02:32.637   -- File entry --
+2026-12-19 20:02:32.637   Dest filename: C:\Program Files\IGNITE\tr\System.Xaml.resources.dll
+2026-12-19 20:02:32.637   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.637   Installing the file.
+2026-12-19 20:02:32.637   Successfully installed the file.
+2026-12-19 20:02:32.637   -- File entry --
+2026-12-19 20:02:32.637   Dest filename: C:\Program Files\IGNITE\tr\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.637   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.637   Installing the file.
+2026-12-19 20:02:32.637   Successfully installed the file.
+2026-12-19 20:02:32.653   -- File entry --
+2026-12-19 20:02:32.653   Dest filename: C:\Program Files\IGNITE\tr\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.653   Time stamp of our file: 2026-11-19 21:49:16.000
+2026-12-19 20:02:32.653   Installing the file.
+2026-12-19 20:02:32.653   Successfully installed the file.
+2026-12-19 20:02:32.653   -- File entry --
+2026-12-19 20:02:32.653   Dest filename: C:\Program Files\IGNITE\tr\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.653   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.653   Installing the file.
+2026-12-19 20:02:32.653   Successfully installed the file.
+2026-12-19 20:02:32.653   -- File entry --
+2026-12-19 20:02:32.653   Dest filename: C:\Program Files\IGNITE\tr\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.653   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.653   Installing the file.
+2026-12-19 20:02:32.668   Successfully installed the file.
+2026-12-19 20:02:32.668   -- File entry --
+2026-12-19 20:02:32.668   Dest filename: C:\Program Files\IGNITE\tr\WindowsBase.resources.dll
+2026-12-19 20:02:32.668   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.668   Installing the file.
+2026-12-19 20:02:32.668   Successfully installed the file.
+2026-12-19 20:02:32.668   -- File entry --
+2026-12-19 20:02:32.668   Dest filename: C:\Program Files\IGNITE\zh-Hans\PresentationCore.resources.dll
+2026-12-19 20:02:32.668   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.668   Installing the file.
+2026-12-19 20:02:32.668   Creating directory: C:\Program Files\IGNITE\zh-Hans
+2026-12-19 20:02:32.684   Successfully installed the file.
+2026-12-19 20:02:32.684   -- File entry --
+2026-12-19 20:02:32.684   Dest filename: C:\Program Files\IGNITE\zh-Hans\PresentationFramework.resources.dll
+2026-12-19 20:02:32.684   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.684   Installing the file.
+2026-12-19 20:02:32.684   Successfully installed the file.
+2026-12-19 20:02:32.684   -- File entry --
+2026-12-19 20:02:32.684   Dest filename: C:\Program Files\IGNITE\zh-Hans\PresentationUI.resources.dll
+2026-12-19 20:02:32.684   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.684   Installing the file.
+2026-12-19 20:02:32.700   Successfully installed the file.
+2026-12-19 20:02:32.700   -- File entry --
+2026-12-19 20:02:32.700   Dest filename: C:\Program Files\IGNITE\zh-Hans\ReachFramework.resources.dll
+2026-12-19 20:02:32.700   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.700   Installing the file.
+2026-12-19 20:02:32.700   Successfully installed the file.
+2026-12-19 20:02:32.700   -- File entry --
+2026-12-19 20:02:32.700   Dest filename: C:\Program Files\IGNITE\zh-Hans\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.700   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.700   Installing the file.
+2026-12-19 20:02:32.700   Successfully installed the file.
+2026-12-19 20:02:32.715   -- File entry --
+2026-12-19 20:02:32.715   Dest filename: C:\Program Files\IGNITE\zh-Hans\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.715   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.715   Installing the file.
+2026-12-19 20:02:32.731   Successfully installed the file.
+2026-12-19 20:02:32.731   -- File entry --
+2026-12-19 20:02:32.731   Dest filename: C:\Program Files\IGNITE\zh-Hans\System.Xaml.resources.dll
+2026-12-19 20:02:32.731   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.731   Installing the file.
+2026-12-19 20:02:32.731   Successfully installed the file.
+2026-12-19 20:02:32.747   -- File entry --
+2026-12-19 20:02:32.747   Dest filename: C:\Program Files\IGNITE\zh-Hans\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.747   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.747   Installing the file.
+2026-12-19 20:02:32.747   Successfully installed the file.
+2026-12-19 20:02:32.747   -- File entry --
+2026-12-19 20:02:32.747   Dest filename: C:\Program Files\IGNITE\zh-Hans\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.747   Time stamp of our file: 2026-11-19 21:49:16.000
+2026-12-19 20:02:32.763   Installing the file.
+2026-12-19 20:02:32.763   Successfully installed the file.
+2026-12-19 20:02:32.763   -- File entry --
+2026-12-19 20:02:32.763   Dest filename: C:\Program Files\IGNITE\zh-Hans\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.763   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.763   Installing the file.
+2026-12-19 20:02:32.763   Successfully installed the file.
+2026-12-19 20:02:32.763   -- File entry --
+2026-12-19 20:02:32.779   Dest filename: C:\Program Files\IGNITE\zh-Hans\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.779   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.779   Installing the file.
+2026-12-19 20:02:32.779   Successfully installed the file.
+2026-12-19 20:02:32.779   -- File entry --
+2026-12-19 20:02:32.779   Dest filename: C:\Program Files\IGNITE\zh-Hans\WindowsBase.resources.dll
+2026-12-19 20:02:32.779   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.779   Installing the file.
+2026-12-19 20:02:32.794   Successfully installed the file.
+2026-12-19 20:02:32.794   -- File entry --
+2026-12-19 20:02:32.794   Dest filename: C:\Program Files\IGNITE\zh-Hant\PresentationCore.resources.dll
+2026-12-19 20:02:32.794   Time stamp of our file: 2026-11-19 21:49:06.000
+2026-12-19 20:02:32.794   Installing the file.
+2026-12-19 20:02:32.794   Creating directory: C:\Program Files\IGNITE\zh-Hant
+2026-12-19 20:02:32.810   Successfully installed the file.
+2026-12-19 20:02:32.810   -- File entry --
+2026-12-19 20:02:32.810   Dest filename: C:\Program Files\IGNITE\zh-Hant\PresentationFramework.resources.dll
+2026-12-19 20:02:32.810   Time stamp of our file: 2026-11-19 21:49:54.000
+2026-12-19 20:02:32.810   Installing the file.
+2026-12-19 20:02:32.826   Successfully installed the file.
+2026-12-19 20:02:32.826   -- File entry --
+2026-12-19 20:02:32.826   Dest filename: C:\Program Files\IGNITE\zh-Hant\PresentationUI.resources.dll
+2026-12-19 20:02:32.826   Time stamp of our file: 2026-11-19 21:50:28.000
+2026-12-19 20:02:32.826   Installing the file.
+2026-12-19 20:02:32.842   Successfully installed the file.
+2026-12-19 20:02:32.842   -- File entry --
+2026-12-19 20:02:32.842   Dest filename: C:\Program Files\IGNITE\zh-Hant\ReachFramework.resources.dll
+2026-12-19 20:02:32.842   Time stamp of our file: 2026-11-19 21:49:12.000
+2026-12-19 20:02:32.842   Installing the file.
+2026-12-19 20:02:32.842   Successfully installed the file.
+2026-12-19 20:02:32.842   -- File entry --
+2026-12-19 20:02:32.842   Dest filename: C:\Program Files\IGNITE\zh-Hant\System.Windows.Controls.Ribbon.resources.dll
+2026-12-19 20:02:32.842   Time stamp of our file: 2026-11-19 21:51:00.000
+2026-12-19 20:02:32.842   Installing the file.
+2026-12-19 20:02:32.858   Successfully installed the file.
+2026-12-19 20:02:32.858   -- File entry --
+2026-12-19 20:02:32.858   Dest filename: C:\Program Files\IGNITE\zh-Hant\System.Windows.Input.Manipulations.resources.dll
+2026-12-19 20:02:32.858   Time stamp of our file: 2026-11-19 21:47:32.000
+2026-12-19 20:02:32.858   Installing the file.
+2026-12-19 20:02:32.858   Successfully installed the file.
+2026-12-19 20:02:32.858   -- File entry --
+2026-12-19 20:02:32.858   Dest filename: C:\Program Files\IGNITE\zh-Hant\System.Xaml.resources.dll
+2026-12-19 20:02:32.858   Time stamp of our file: 2026-11-19 21:47:40.000
+2026-12-19 20:02:32.858   Installing the file.
+2026-12-19 20:02:32.874   Successfully installed the file.
+2026-12-19 20:02:32.874   -- File entry --
+2026-12-19 20:02:32.874   Dest filename: C:\Program Files\IGNITE\zh-Hant\UIAutomationClient.resources.dll
+2026-12-19 20:02:32.874   Time stamp of our file: 2026-11-19 21:49:10.000
+2026-12-19 20:02:32.874   Installing the file.
+2026-12-19 20:02:32.874   Successfully installed the file.
+2026-12-19 20:02:32.874   -- File entry --
+2026-12-19 20:02:32.890   Dest filename: C:\Program Files\IGNITE\zh-Hant\UIAutomationClientSideProviders.resources.dll
+2026-12-19 20:02:32.890   Time stamp of our file: 2026-11-19 21:49:16.000
+2026-12-19 20:02:32.890   Installing the file.
+2026-12-19 20:02:32.890   Successfully installed the file.
+2026-12-19 20:02:32.890   -- File entry --
+2026-12-19 20:02:32.890   Dest filename: C:\Program Files\IGNITE\zh-Hant\UIAutomationProvider.resources.dll
+2026-12-19 20:02:32.890   Time stamp of our file: 2026-11-19 21:48:26.000
+2026-12-19 20:02:32.890   Installing the file.
+2026-12-19 20:02:32.890   Successfully installed the file.
+2026-12-19 20:02:32.890   -- File entry --
+2026-12-19 20:02:32.890   Dest filename: C:\Program Files\IGNITE\zh-Hant\UIAutomationTypes.resources.dll
+2026-12-19 20:02:32.890   Time stamp of our file: 2026-11-19 21:48:20.000
+2026-12-19 20:02:32.890   Installing the file.
+2026-12-19 20:02:32.906   Successfully installed the file.
+2026-12-19 20:02:32.906   -- File entry --
+2026-12-19 20:02:32.906   Dest filename: C:\Program Files\IGNITE\zh-Hant\WindowsBase.resources.dll
+2026-12-19 20:02:32.906   Time stamp of our file: 2026-11-19 21:48:18.000
+2026-12-19 20:02:32.906   Installing the file.
+2026-12-19 20:02:32.906   Successfully installed the file.
+2026-12-19 20:02:32.906   -- File entry --
+2026-12-19 20:02:32.906   Dest filename: C:\Program Files\IGNITE\LICENSE.txt
+2026-12-19 20:02:32.906   Time stamp of our file: 2026-12-19 18:59:14.000
+2026-12-19 20:02:32.906   Installing the file.
+2026-12-19 20:02:32.906   Successfully installed the file.
+2026-12-19 20:02:32.921   -- Icon entry --
+2026-12-19 20:02:32.921   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\IGNITE.lnk
+2026-12-19 20:02:32.921   Creating the icon.
+2026-12-19 20:02:33.160   Successfully created the icon.
+2026-12-19 20:02:33.176   -- Registry entry --
+2026-12-19 20:02:33.176   Key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
+2026-12-19 20:02:33.176   Value name: IGNITE
+2026-12-19 20:02:33.176   Creating or opening the key.
+2026-12-19 20:02:33.176   Successfully created the key.
+2026-12-19 20:02:33.176   Saving uninstall information.
+2026-12-19 20:02:33.176   Creating new uninstall key: HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\{9E7F5B32-4D2C-4A9C-B2AF-310031000031}_is1
+2026-12-19 20:02:33.176   Writing uninstall key values.
+2026-12-19 20:02:33.176   Detected previous non administrative install? No
+2026-12-19 20:02:33.176   Detected previous administrative 32-bit install? No
+2026-12-19 20:02:33.192   Installation process succeeded.
+2026-12-19 20:02:33.192   Need to restart Windows? No
+2026-12-19 20:02:33.192   Deinitializing Setup.
+2026-12-19 20:02:33.208   Log closed.

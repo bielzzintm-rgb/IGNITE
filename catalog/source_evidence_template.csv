@@ -1,0 +1,1 @@
+evidence_id,source_id,sample_sha256_or_url,title_or_entry,author_or_publisher,retrieved_at,line_range_or_timestamp_range,method_version,observed_operation,scope,claimed_effect,official_reference,compatibility,license,risk,rollback_plan,action_id_or_proposal,ac_ids,source_status,decision,test_evidence,reviewer,notes

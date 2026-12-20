@@ -1,0 +1,17 @@
+{
+  "configured": false,
+  "manifest_url": null,
+  "public_key": null,
+  "allowed_hosts": [],
+  "app_feed_separate": true,
+  "signed_payload": "exact canonical bytes; detached signature; approved algorithm and provisioned dedicated public key",
+  "sequence_monotonic": true,
+  "expiry_required": true,
+  "revocation_required": true,
+  "offline_cache": "read-only after expiry; import official packages independently gated",
+  "download": "direct vendor HTTPS approved endpoints; exact hash and OS package/catalog trust",
+  "hardware_upload_default": false,
+  "no_automatic_install": true,
+  "no_unreviewed_mirrors": true,
+  "production_gate": "owner hosting + signed data + legal provenance + hardware matrix"
+}

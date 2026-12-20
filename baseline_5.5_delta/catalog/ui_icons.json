@@ -1,0 +1,41 @@
+{
+  "library": "Lucide",
+  "license": "ISC + upstream MIT notices as applicable",
+  "source": "S210",
+  "version_pin": null,
+  "distribution": "local generated XAML Geometry from reviewed SVG paths; no CDN; pin at integration",
+  "stroke": 2,
+  "sizes": [
+    16,
+    20,
+    24
+  ],
+  "nav": {
+    "Início": "house",
+    "CPU": "cpu",
+    "Desempenho": "chart-no-axes-combined",
+    "Gaming": "gamepad-2",
+    "Rede": "network",
+    "Debloat": "list-filter",
+    "Aplicativos": "layout-grid",
+    "Drivers": "hard-drive-download",
+    "Sistema": "sliders-horizontal",
+    "Saúde do PC": "shield-check",
+    "Recuperação": "history",
+    "Configurações": "settings"
+  },
+  "actions": {
+    "apply": "check",
+    "preview": "clipboard-list",
+    "scan": "scan-search",
+    "download": "download",
+    "restore": "undo-2",
+    "warning": "triangle-alert",
+    "info": "info",
+    "driver": "hard-drive-download",
+    "cpu": "cpu",
+    "monitor": "activity",
+    "game": "gamepad-2"
+  },
+  "accessibility": "label + AutomationProperties.Name/HelpText; no icon-only destructive action"
+}

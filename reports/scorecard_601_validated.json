@@ -1,0 +1,152 @@
+{
+  "dimensions": {
+    "Arquitetura C# e modularização": {
+      "score": 9.0,
+      "total": 10.0,
+      "required_missing": [],
+      "missing": [
+        "Q01-06"
+      ],
+      "invalid": [],
+      "status": "META_9_ATINGIDA"
+    },
+    "Organização e cobertura de funcionalidades": {
+      "score": 6.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q02-02"
+      ],
+      "missing": [
+        "Q02-02",
+        "Q02-05"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Mecanismos de recuperação": {
+      "score": 8.5,
+      "total": 10.0,
+      "required_missing": [],
+      "missing": [
+        "Q03-05"
+      ],
+      "invalid": [],
+      "status": "EXIGE_ACEITE_CONDICIONADO"
+    },
+    "Monitoramento de hardware": {
+      "score": 8.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q04-04"
+      ],
+      "missing": [
+        "Q04-04"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "CPU e gerenciamento de energia": {
+      "score": 7.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q05-04"
+      ],
+      "missing": [
+        "Q05-04",
+        "Q05-06"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Debloat": {
+      "score": 7.0,
+      "total": 10.0,
+      "required_missing": [
+        "Q06-04"
+      ],
+      "missing": [
+        "Q06-04",
+        "Q06-05"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Efetividade das ações": {
+      "score": 7.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q07-04"
+      ],
+      "missing": [
+        "Q07-04",
+        "Q07-06"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Estabilidade": {
+      "score": 8.5,
+      "total": 10.0,
+      "required_missing": [],
+      "missing": [
+        "Q08-05"
+      ],
+      "invalid": [],
+      "status": "EXIGE_ACEITE_CONDICIONADO"
+    },
+    "Drivers independentes": {
+      "score": 3.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q09-01",
+        "Q09-03"
+      ],
+      "missing": [
+        "Q09-01",
+        "Q09-03",
+        "Q09-05",
+        "Q09-06"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Atualização automática": {
+      "score": 3.5,
+      "total": 10.0,
+      "required_missing": [
+        "Q10-01",
+        "Q10-02"
+      ],
+      "missing": [
+        "Q10-01",
+        "Q10-02",
+        "Q10-05",
+        "Q10-06"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    },
+    "Preparação para distribuição": {
+      "score": 3.0,
+      "total": 10.0,
+      "required_missing": [
+        "Q11-02",
+        "Q11-03",
+        "Q11-04"
+      ],
+      "missing": [
+        "Q11-02",
+        "Q11-03",
+        "Q11-04",
+        "Q11-05"
+      ],
+      "invalid": [],
+      "status": "ABAIXO_DO_MINIMO"
+    }
+  },
+  "mean": 6.636,
+  "all_target_9": false,
+  "all_minimum_8_5": false,
+  "release_approved": false,
+  "note": "Cálculo estrutural apenas. Prova deve ser analisada por revisor; verificar P0/P1, 262 AC/SRC, ambiente e gates de release, aprovação do proprietário."
+}

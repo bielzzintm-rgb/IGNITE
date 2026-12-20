@@ -1,0 +1,29 @@
+# B01 Forensic Evidence — Original IGNITE 6.0.0.0 Crash Captured from Windows Application Event Log
+Captured via read-only Get-WinEvent (LogName=Application, Id=1000/1026) on 2026-12-19.
+Personal username/paths redacted to <USER>.
+
+--- Event 1 (2026-12-19 03:53:05, Id=1026, .NET Runtime) ---
+Application: IGNITE.exe (6.0.0.0)
+CoreCLR Version: 10.0.1626.57010 (.NET 10.0.16)
+Description: The process was terminated due to an unhandled exception.
+Exception Info: System.NotSupportedException: Este tipo de CollectionView não oferece suporte às alterações feitas a SourceCollection a partir de um thread diferente do thread Dispatcher.
+   at System.Windows.Data.CollectionView.OnCollectionChanged(Object sender, NotifyCollectionChangedEventArgs args)
+   at System.Collections.ObjectModel.ObservableCollection`1.OnCollectionChanged(NotifyCollectionChangedEventArgs e)
+   at Nexcore.Desktop.ViewModels.MainViewModel.<>c__DisplayClass251_0.<CreateFlowProgressReporter>b__0(GuidedStepProgress p)
+      in <REPO>\src\Nexcore.Desktop\ViewModels\MainViewModel.cs:line 852
+   at System.Progress`1.InvokeHandlers(Object state)
+   at System.Threading.ExecutionContext.RunForThreadPoolUnsafe[TState](...)
+   at System.Threading.ThreadPoolWorkQueue.Dispatch()
+
+--- Event 2 (2026-12-19 03:55:22, Id=1026/.NET Runtime + Id=1000/Application Error, Exception 0xe0434352) ---
+Identical stack trace at MainViewModel.cs:line 852 (CreateFlowProgressReporter -> LoaderCompletedItems.Clear()).
+
+--- Event 3 (2026-12-19 03:59:35, Id=1026/.NET Runtime + Id=1000/Application Error, Exception 0xe0434352) ---
+Identical stack trace at MainViewModel.cs:line 852 (CreateFlowProgressReporter -> LoaderCompletedItems.Clear()).
+
+--- Root Cause Confirmed ---
+OpenOptimizePreviewAsync() invoked CreateFlowProgressReporter() inside _orchestrator.RunAsync(...) callback
+which runs on a ThreadPool worker (Task.Run). Because System.Progress<T> captures SynchronizationContext.Current
+at construction time, SynchronizationContext.Current was null on the worker thread, causing Progress<T>.Report()
+to invoke the UI callback on the ThreadPool and mutate the WPF-bound ObservableCollection LoaderCompletedItems
+from a non-STA thread -> unhandled System.NotSupportedException -> process termination (0xe0434352).

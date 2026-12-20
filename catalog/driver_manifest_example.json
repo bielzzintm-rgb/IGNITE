@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "configured": false,
+  "sequence": null,
+  "issued_utc": null,
+  "expires_utc": null,
+  "key_id": null,
+  "signature": null,
+  "revoked_package_ids": [],
+  "packages": [],
+  "note": "EXEMPLO INATIVO; nunca aceitar como feed de produção"
+}

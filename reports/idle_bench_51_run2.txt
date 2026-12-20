@@ -1,0 +1,2 @@
+IGNITE_5.1_UI_IDLE_15s | CPU=3,43% | WorkingSet=114,7 MB | Private=172,9 MB | Threads=24 | Handles=1948
+IGNITE_5.1_TRAY_BG_10s | CPU=0,10% | WorkingSet=70,0 MB | Private=167,7 MB | Threads=24 | Handles=1948

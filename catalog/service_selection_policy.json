@@ -1,0 +1,27 @@
+{
+  "eligible_states": [
+    "candidate_homologated"
+  ],
+  "blocked_states": [
+    "protected",
+    "unknown",
+    "already_desired",
+    "absent",
+    "in_use",
+    "policy_managed",
+    "dependency_unknown",
+    "not_homologated"
+  ],
+  "select_mode": "explicit_two_way_by_id",
+  "manual_exclusions_preserved": true,
+  "check_all_visible_eligible": true,
+  "clear_selection": true,
+  "no_enable_on_noop": true,
+  "never_stop_active_automatically": true,
+  "preview_frozen": true,
+  "native_manual_risk": "R1",
+  "native_disable_risk": "R2",
+  "default_services_write_allowlist": [],
+  "restore": "CAS exact prior fields; no automatic start; separate runtime status",
+  "criteria": "AC213–224"
+}

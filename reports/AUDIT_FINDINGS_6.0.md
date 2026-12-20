@@ -1,0 +1,41 @@
+# IGNITE 6.0 (Revisão Fontes) — Relatório de Auditoria Independente e Remediação
+
+- **Data UTC:** 2026-12-19
+- **Versão auditada:** IGNITE `6.0.0-dev` (`win-x64`, `.NET 10.0.405 LTS`, WPF/MVVM)
+- **Auditor independente:** Subagente read-only `Independent Security & Code Auditor 6.0` (`conversationId: 5bc71dce-7135-498c-a04a-03b5c222baf7`)
+- **Escopo:** Todos os arquivos novos e modificados da versão 6.0 (`Ignite60Contracts.cs`, `PlainLanguageMapper.cs`, `SystemEnergyAndHostService.cs`, `OptionalServicesDebloatService.cs`, `NativeCpuBoostService.cs`, `IndependentDriverCatalogService.cs`, `BrokerProtocol.cs`, `BrokerRequestValidator.cs`, `BrokerActionDispatcher.cs`, `MainViewModel.Ignite60.cs`, `MainViewModel.cs`, `MainWindow.xaml`, `config/driver_catalog.json`) + verificação de ausência de binários/scripts externos no repositório.
+
+## 1. Verificações Limpas (Aprovadas sem achados)
+
+| Superfície auditada | Resultado | Evidência |
+|---|---|---|
+| Escrita em `SvcHostSplitThresholdInKB` (`AC235–AC236`) | **CLEAN** | Zero caminhos de escrita em `src/`; `SystemEnergyAndHostService.cs` abre chave somente leitura (`writable: false`); `Ignite60Contracts.IsSvcHostWriteAllowed` retorna `false`; UI sem botão de escrita |
+| Injeção de comando / shell | **CLEAN** | `powercfg.exe` e `pnputil.exe` resolvidos via `Environment.SystemDirectory`, `UseShellExecute = false`, argumentos tipados via `ArgumentList` |
+| Bloqueio `Disabled -> Manual` (`AC218`) | **CLEAN** | Bloqueado em `Ignite60Contracts.cs`, `OptionalServicesDebloatService.cs` e comprovado na captura real `ignite60_11_f07.png` |
+| Isolamento das fontes externas (`SRC6-02`, `SRC6-16`) | **CLEAN** | Zero ocorrências de `Pack Lite*`, `Windows10Debloater*` ou `.rar` em `d:\Antigravity Projetos\NEXCORE` |
+| Portabilidade 1:1 de `contracts60.py` | **CLEAN** | `Ignite60Contracts.cs` preserva todas as regras fail-closed do kit 6.0 |
+
+## 2. Achados Reportados e Remediação Comprovada (14/14 Corrigidos)
+
+| ID | Sev. | Descrição do achado | Remediação aplicada | Teste de regressão |
+|---|---|---|---|---|
+| **P0-1** | P0 | `AdminBroker` roteava `service.optional.native.manual` e `.disable` ao mesmo handler sem casar `ProposedStartType` nem exigir `explicitR2Consent`; `EvaluateSingleServiceEligibility` não rejeitava serviços em execução | `BrokerActionDispatcher.cs` valida `OperationId` vs `ProposedStartType`, exige `explicitR2Consent=true` para `Disabled` e chama `Ignite60Contracts.CanApplyServiceMutation`; `BrokerRequestValidator.cs` valida `explicitR2Consent`; `OptionalServicesDebloatService.EvaluateSingleServiceEligibility` rejeita `Running`/`StartPending` | `Ignite60AdversarialSecurityTests` (`BLOCKED_OPERATION_MISMATCH`, `ERR_R2_CONSENT_REQUIRED`) — **PASS** |
+| **P0-2** | P0 | CTA principal em `F19`/`DR02` chamava `ScanWindowsUpdateDriversAsync()` (WUA) em vez da rota independente | `MainViewModel.cs` roteia `F19`/`DR02` para `RunDefaultIndependentDriverScanAsync()` (`WuaInvocationsDuringScan == 0`); WUA restrito ao botão opt-in explícito | `Ignite60AdversarialSecurityTests.IndependentDriverCatalog_DefaultScan_ZeroWuaInvocations_AndReadsConfig` + captura `ignite60_06_dr06.png` — **PASS** |
+| **P0-3** | P0 | `ExecuteHibernation60` aceitava `explicitConsent` genérico no lugar de `explicitR2Consent`; `power.profile.boost.factory` não validava `EvaluateFactoryBoostCandidate` nem rejeitava `frequencyRequest` | `ExecuteHibernation60` exige exclusivamente `explicitR2Consent=true`; `BrokerRequestValidator` + `ExecuteFactoryCpuBoost60` bloqueiam `frequencyRequest`/`fixedFrequencyGhz`/`voltageOffset` e validam `EvaluateFactoryBoostCandidate` | `Ignite60AdversarialSecurityTests` (`ERR_R2_CONSENT_REQUIRED`, `BLOCKED_FIXED_FREQ_OVERRIDE`) — **PASS** |
+| **P0-4** | P0 | `ExportDriverBackupAsync` chamava `Directory.CreateDirectory` antes de `HasReparsePointInPathOrAncestors`; `InspectLocalInfPackage` não rejeitava `catFileRel` enraizado/`..` | Verificação de reparse-point movida para ANTES e revalidada DEPOIS de `Directory.CreateDirectory`; `catFileRel` validado contra raiz/`..`/`:` | Build Release `-warnaserror` + `Ignite55AdversarialSecurityTests` — **PASS** |
+| **P1-1** | P1 | 3 colunas do DataGrid comparador de planos de energia (`MainWindow.xaml`) apontavam para propriedades inexistentes (`ActivePlanValue`, `ReferencePlanValue`, `DifferenceNote`) | Corrigido para `{Binding ActivePlanAcDc}`, `{Binding ReferencePlanAcDc}`, `{Binding DiagnosticNote}` | Compilação Release + verificação XAML — **PASS** |
+| **P1-2** | P1 | `RefreshCpuBoost60SpecsAndPlans` (chamado 2× em `F20`) e `ReviewHibernateToggleR2` bloqueavam a UI thread | Convertidos para `RefreshCpuBoost60SpecsAndPlansAsync` e `ReviewHibernateToggleR2Async` com `Task.Run`, removida chamada duplicada | Build + captura live `ignite60_05_f20.png` & `ignite60_12_f16.png` — **PASS** |
+| **P1-3** | P1 | Mutação concorrente de `_selectedFullServiceIds` / `_manualExcludedFullServiceIds` fora da UI thread e chamadas aninhadas de `_orchestrator.RunAsync` | `_fullServicesSnapshot` marcado `volatile`, `HashSet`s manipulados exclusivamente no `Dispatcher`, `CanApplyServiceMutation` + `frozenGen` revalidados no worker, refreshes movidos para APÓS `RunAsync` | Build + `Ignite60ContractsTests` — **PASS** |
+| **P1-4** | P1 | Divergências de elegibilidade (`RemoteRegistry`, erro de leitura fail-open, `HasAnyConflict`, `DisplayName` no hash de snapshot, UI 6.0 não atualizada após CAS restore) | Unificada elegibilidade fail-closed; `UpsertServiceDebloatSnapshot` atualiza todas as colunas hasheadas; `ReviewSelectedFullServices` usa `curated.DisplayName` e checa `HasAnyConflict`; `RestoreOptionalServicesCasAsync` atualiza tabela 6.0 | Build + `Ignite55WindowsServicesTests` + `Ignite60ContractsTests` — **PASS** |
+| **P1-5** | P1 | Deadlock potencial em stdout/stderr de `powercfg.exe`, crash de `ExitCode` em timeout, detecção de bateria fail-open, restauração de `HiberFileType`/`SizePercent` sem leitura do snapshot | Criado `RunPowerCfgBounded` (drenagem assíncrona dupla + kill em timeout); detecção de bateria fail-closed (`BatteryFlag == 255` -> laptop); adicionado `RecoveryJournalStore.GetLatestSnapshotByScope` para CAS e restauração de tipo/tamanho | `Ignite60AdversarialSecurityTests.SystemEnergyAndHostService_SvcHostInspect_IsReadOnly_AndObservesRealLiveHost` — **PASS** |
+| **P2-1** | P2 | Vazamento potencial do 21º `EventRecord` no loop WHEA e de `ServiceController[]` em exceção no meio do loop | Corrigida ordem `while (count < 20 && reader.ReadEvent() is { } ev)` e disposição completa em `finally` externo | Build `-warnaserror` — **PASS** |
+| **P2-2** | P2 | Correspondência por substring de SKU de CPU casava `5500U`/`5600X3D`/`12400T` com clocks de desktop | Substituído por Regex com fronteiras alfanuméricas `(?<![A-Za-z0-9])...(?![A-Za-z0-9])` | `Ignite60ContractsTests` (5500U / 5600X3D / 12400T -> `IsCatalogMatched == false`) — **PASS** |
+| **P2-3** | P2 | Recortes em `800×600`/`900×700` na Top Bar, header do Debloat, comparador e modais com `Width` fixo | Breakpoints alinhados a `1200`/`960` DIP; `WrapPanel` movido abaixo dos títulos; modais convertidos para `MaxWidth`/`Margin` | Captura live `ignite60_23_f07_compact_900x700.png` verificada visualmente — **PASS** |
+| **P2-4** | P2 | Jargões técnicos (`EPP 0`, `PERFBOOSTMODE`, `PROCFREQMAX`, `SvcHostSplitThresholdInKB`, `WUA`) em rótulos primários | Substituídos por português simples via `PlainLanguageAndHintsCatalog`, mantendo tokens técnicos apenas em `Ver detalhes` | Capturas live `ignite60_05`, `06`, `11`, `12` verificadas — **PASS** |
+| **P2-5** | P2 | `LoadDriverFeedConfigFromAppDirectory` não validava `IsAllowedHttpsDriverUrl`; `SharedAccess`/`WbioSrvc`/`wisvc` ausentes de `ProtectedCriticalServices` | Adicionada validação `IsAllowedHttpsDriverUrl` (fail-closed) e incluídos os 3 serviços em `ProtectedCriticalServices` | `Ignite60AdversarialSecurityTests` (`SharedAccess`, `WbioSrvc`, `wisvc`) — **PASS** |
+
+## 3. Veredito Pós-Remediação
+- **Achados P0/P1/P2 em aberto:** `0`
+- **Compilação Release `-warnaserror`:** `0` avisos, `0` erros
+- **Suíte xUnit completa:** `135/135 PASS` (`56` Unit + `59` Security + `20` Integration)
+- **NuGet CVE audit (`--vulnerable --include-transitive`):** `0` vulnerabilidades nos 12 projetos

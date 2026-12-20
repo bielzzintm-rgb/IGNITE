@@ -1,0 +1,13 @@
+{
+  "status": "INVALID_EXAMPLE_NOT_FOR_INSTALL",
+  "engine": "ClamAV",
+  "version": null,
+  "rid": null,
+  "official_url": null,
+  "sha256": null,
+  "signature": null,
+  "key_id": null,
+  "sbom": null,
+  "license_approval": null,
+  "expires": null
+}

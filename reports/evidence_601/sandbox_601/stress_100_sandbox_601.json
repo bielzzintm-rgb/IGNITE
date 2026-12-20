@@ -1,0 +1,31 @@
+{
+  "schema": "ignite.stress.optimize.100.v1",
+  "app_version": "6.0.1-dev",
+  "started_utc": "2026-12-19T23:02:58.8918133+00:00",
+  "finished_utc": "2026-12-19T23:03:46.1528582+00:00",
+  "machine_os": "Microsoft Windows NT 10.0.26100.0",
+  "total_cycles": 100,
+  "passed_cycles": 100,
+  "failed_cycles": 0,
+  "executed_cycles": 70,
+  "cancelled_preview_cycles": 10,
+  "cancelled_exec_cycles": 10,
+  "closed_preview_cycles": 10,
+  "reentrancy_double_clicks_tested": 25,
+  "reentrancy_blocked_count": 25,
+  "preview_feedback_latency_ms": {
+    "samples": 100,
+    "p50": 0.887,
+    "p95": 2.495,
+    "max": 8.42
+  },
+  "execute_feedback_latency_ms": {
+    "samples": 70,
+    "p50": 0.638,
+    "p95": 1.57,
+    "max": 13.008
+  },
+  "start_working_set_mb": 151.94,
+  "end_working_set_mb": 201.95,
+  "failures": []
+}

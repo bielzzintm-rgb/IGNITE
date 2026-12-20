@@ -1,0 +1,46 @@
+{
+  "required": [
+    "identity_guid_luid",
+    "family",
+    "mode_snapshot",
+    "both_families_readback",
+    "policy_clear",
+    "approved_scope",
+    "uac_if_needed",
+    "journal",
+    "connectivity_readback",
+    "cas_rollback"
+  ],
+  "auto_select": false,
+  "auto_apply": false,
+  "auto_boot": false,
+  "auto_game": false,
+  "all_adapters": false,
+  "mix_providers": false,
+  "change_doh": false,
+  "benchmark": {
+    "min_samples_per_address": 12,
+    "min_response_rate": 0.95,
+    "cache_client": false,
+    "rank": [
+      "response_rate_eligible",
+      "p95",
+      "median"
+    ],
+    "max_concurrency": 2
+  },
+  "deny": [
+    "vpn",
+    "managed",
+    "unknown_policy",
+    "captive",
+    "remote_risk",
+    "game",
+    "live",
+    "virtual_unsupported",
+    "unknown_mode",
+    "route_ambiguous"
+  ],
+  "no_tcp_global": true,
+  "no_release_renew": true
+}

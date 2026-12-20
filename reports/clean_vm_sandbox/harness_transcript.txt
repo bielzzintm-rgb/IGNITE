@@ -1,0 +1,12 @@
+﻿2026-12-19 04:09:58 | === IGNITE 6.0 Clean Windows Sandbox VM Validation Started ===
+2026-12-19 04:10:03 | ENV: Microsoft Windows 11 Enterprise Build=26100 User=WDAGUtilityAccount DotNetSdk=False GPU=AMD Radeon RX 6650 XT; Microsoft Remote Display Adapter
+2026-12-19 04:10:03 | Running silent install: C:\SandboxInput\IGNITE_Setup_x64.exe
+2026-12-19 04:10:18 | INSTALL_EXIT=0 | EXE=True | SYS=0 | REG=True
+2026-12-19 04:10:19 | BROKER_EXIT=0 | OUT=IGNITE AdminBroker v6.0.0 | Protocol=1 | AllowlistedOps=36 | Mode=TypedVerifiedDispatch
+2026-12-19 04:10:19 | Launching IGNITE.exe --compat-audit...
+2026-12-19 04:10:37 | COMPAT_EXIT=0 | ALL_OK=True | VM=True
+2026-12-19 04:10:37 | Running in-place upgrade...
+2026-12-19 04:10:49 | UPGRADE_EXIT=0 | JOURNAL_BEFORE=True | JOURNAL_AFTER=True
+2026-12-19 04:10:49 | Running clean uninstall: C:\Program Files\IGNITE\unins000.exe
+2026-12-19 04:10:54 | UNINSTALL_EXIT=0 | EXE_GONE=True | REG_GONE=True | DATA_PRESERVED=True
+2026-12-19 04:10:54 | === OVERALL_PASS=True ===

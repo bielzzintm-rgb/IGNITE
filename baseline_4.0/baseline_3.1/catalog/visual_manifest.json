@@ -1,0 +1,288 @@
+{
+  "version": "3.1",
+  "kind": "protótipos estáticos; dados ilustrativos; não são execução",
+  "overview": "assets/00_atlas_visual.png",
+  "brand_refs": [
+    "brand/01_brand_reference.png",
+    "brand/02_concept_dashboard.png"
+  ],
+  "screens": [
+    {
+      "id": "F01",
+      "area": "Início",
+      "title": "Visão geral",
+      "path": "assets/01_dashboard.png"
+    },
+    {
+      "id": "F02",
+      "area": "CPU",
+      "title": "Visão geral CPU",
+      "path": "assets/f02_cpu.png"
+    },
+    {
+      "id": "F03",
+      "area": "Desempenho",
+      "title": "GPU e hardware",
+      "path": "assets/f03_gpu.png"
+    },
+    {
+      "id": "F04",
+      "area": "Desempenho",
+      "title": "Memória",
+      "path": "assets/f04_memoria.png"
+    },
+    {
+      "id": "F05",
+      "area": "Desempenho",
+      "title": "Processos",
+      "path": "assets/f05_processos.png"
+    },
+    {
+      "id": "F13",
+      "area": "Gaming",
+      "title": "Perfis",
+      "path": "assets/f13_perfis.png"
+    },
+    {
+      "id": "F14",
+      "area": "Gaming",
+      "title": "Latência e rede",
+      "path": "assets/f14_latencia.png"
+    },
+    {
+      "id": "F15",
+      "area": "Gaming",
+      "title": "Benchmark",
+      "path": "assets/f15_benchmark.png"
+    },
+    {
+      "id": "WB01",
+      "area": "Gaming",
+      "title": "Carga simultânea",
+      "path": "assets/02_workload.png",
+      "modules": [
+        "F13",
+        "F15"
+      ]
+    },
+    {
+      "id": "F06",
+      "area": "Debloat",
+      "title": "Inicialização",
+      "path": "assets/f06_inicializacao.png"
+    },
+    {
+      "id": "F07",
+      "area": "Debloat",
+      "title": "Debloat",
+      "path": "assets/f07_debloat.png"
+    },
+    {
+      "id": "F08",
+      "area": "Debloat",
+      "title": "Serviços",
+      "path": "assets/f08_servicos.png"
+    },
+    {
+      "id": "F11",
+      "area": "Debloat",
+      "title": "Armazenamento",
+      "path": "assets/f11_armazenamento.png"
+    },
+    {
+      "id": "F12",
+      "area": "Aplicativos",
+      "title": "Aplicativos",
+      "path": "assets/f12_aplicativos.png"
+    },
+    {
+      "id": "F09",
+      "area": "Sistema",
+      "title": "Privacidade",
+      "path": "assets/f09_privacidade.png"
+    },
+    {
+      "id": "F10",
+      "area": "Sistema",
+      "title": "Registro",
+      "path": "assets/f10_registro.png"
+    },
+    {
+      "id": "F16",
+      "area": "Sistema",
+      "title": "Diagnóstico",
+      "path": "assets/f16_diagnostico.png"
+    },
+    {
+      "id": "F17",
+      "area": "Recuperação",
+      "title": "Recuperação",
+      "path": "assets/f17_recuperacao.png"
+    },
+    {
+      "id": "F18",
+      "area": "Configurações",
+      "title": "Configurações",
+      "path": "assets/f18_configuracoes.png"
+    },
+    {
+      "id": "F19",
+      "area": "Drivers",
+      "title": "Central de drivers",
+      "path": "assets/f19_drivers.png"
+    },
+    {
+      "id": "F20",
+      "area": "CPU",
+      "title": "Overclock e tuning",
+      "path": "assets/f20_tuning.png"
+    },
+    {
+      "id": "DB01",
+      "area": "Debloat",
+      "title": "Recursos e tarefas",
+      "path": "assets/db01_recursos_tarefas.png",
+      "modules": [
+        "F07"
+      ]
+    },
+    {
+      "id": "DR01",
+      "area": "Drivers",
+      "title": "Revisão de atualização",
+      "path": "assets/dr01_revisao.png",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "id": "OP01",
+      "area": "Início",
+      "title": "Otimização • prévia",
+      "path": "assets/op01_previa.png",
+      "modules": [
+        "F01"
+      ]
+    },
+    {
+      "id": "OP02",
+      "area": "Início",
+      "title": "Otimização • execução",
+      "path": "assets/op02_execucao.png",
+      "modules": [
+        "F01"
+      ]
+    },
+    {
+      "id": "OP03",
+      "area": "Início",
+      "title": "Otimização • resultado",
+      "path": "assets/op03_resultado.png",
+      "modules": [
+        "F01"
+      ]
+    },
+    {
+      "id": "CP01",
+      "area": "CPU",
+      "title": "Estacionamento",
+      "path": "assets/cp01_estacionamento.png",
+      "modules": [
+        "F02"
+      ]
+    },
+    {
+      "id": "CP02",
+      "area": "CPU",
+      "title": "Energia",
+      "path": "assets/cp02_energia.png",
+      "modules": [
+        "F02"
+      ]
+    },
+    {
+      "id": "DR02",
+      "area": "Drivers",
+      "title": "Ausentes",
+      "path": "assets/dr02_ausentes.png",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "id": "DR03",
+      "area": "Drivers",
+      "title": "Atualizações",
+      "path": "assets/dr03_atualizacoes.png",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "id": "DR04",
+      "area": "Drivers",
+      "title": "Problemas",
+      "path": "assets/dr04_problemas.png",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "id": "DR05",
+      "area": "Drivers",
+      "title": "Histórico",
+      "path": "assets/dr05_historico.png",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "id": "DB02",
+      "area": "Debloat",
+      "title": "Revisão do checklist",
+      "path": "assets/db02_checklist.png",
+      "modules": [
+        "F07"
+      ]
+    },
+    {
+      "id": "AP01",
+      "area": "Aplicativos",
+      "title": "Revisar desinstalação",
+      "path": "assets/ap01_desinstalar.png",
+      "modules": [
+        "F12"
+      ]
+    },
+    {
+      "id": "TH01",
+      "area": "Início",
+      "title": "Visão geral — Escuro",
+      "path": "assets/th01_escuro.png",
+      "modules": [
+        "F01"
+      ],
+      "theme": "dark"
+    },
+    {
+      "id": "TH02",
+      "area": "Início",
+      "title": "Visão geral — Claro",
+      "path": "assets/th02_claro.png",
+      "modules": [
+        "F01"
+      ],
+      "theme": "light"
+    },
+    {
+      "id": "TH03",
+      "area": "Início",
+      "title": "Visão geral — Alto contraste",
+      "path": "assets/th03_contraste.png",
+      "modules": [
+        "F01"
+      ],
+      "theme": "contrast"
+    }
+  ]
+}

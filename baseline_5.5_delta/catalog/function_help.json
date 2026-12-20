@@ -1,0 +1,2856 @@
+{
+  "language": "pt-BR",
+  "areas": {
+    "Início": "Saúde e indicadores em tempo real; ciclo seguro com prévia.",
+    "CPU": "Topologia, estacionamento, energia e boost nativo.",
+    "Desempenho": "Monitoração, GPU, memória, processos e diagnóstico.",
+    "Gaming": "Perfis por jogo, FPS, benchmark e jogo + live.",
+    "Rede": "DNS por adaptador e testes de conectividade.",
+    "Debloat": "Selecionar componentes opcionais e rever dependências.",
+    "Aplicativos": "Inventário e desinstalação oficial suportada.",
+    "Drivers": "Dispositivos, drivers ausentes, ofertas e fontes verificadas.",
+    "Sistema": "Preferências, armazenamento e recursos Windows.",
+    "Saúde do PC": "Scans, integridade, disco, reparos e cofre.",
+    "Recuperação": "Histórico de alterações, recuperação e reversão.",
+    "Configurações": "Temas, agente, métricas e atualização do Ignite."
+  },
+  "actions": {
+    "inventory.system": {
+      "description": "Detectar SO/arquitetura/usuário",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S01",
+        "S25"
+      ],
+      "acceptance": [
+        "AC01",
+        "AC21"
+      ]
+    },
+    "cpu.topology": {
+      "description": "Topologia e métricas",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S25"
+      ],
+      "acceptance": [
+        "AC02",
+        "AC41",
+        "AC42"
+      ]
+    },
+    "power.plan.switch": {
+      "description": "Troca de plano existente suportado",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S06",
+        "S28"
+      ],
+      "acceptance": [
+        "AC03",
+        "AC18",
+        "AC21",
+        "AC43",
+        "AC63",
+        "AC65"
+      ]
+    },
+    "cpu.parking.inspect": {
+      "description": "Consultar estacionamento quando exposto",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S06"
+      ],
+      "acceptance": [
+        "AC02",
+        "AC21"
+      ]
+    },
+    "gpu.sensors": {
+      "description": "Sensores somente leitura",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S15",
+        "S23",
+        "S24"
+      ],
+      "acceptance": [
+        "AC04"
+      ]
+    },
+    "memory.pressure": {
+      "description": "Diagnóstico de pressão e commit",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S07"
+      ],
+      "acceptance": [
+        "AC05"
+      ]
+    },
+    "process.graceful.close": {
+      "description": "Solicitar fechamento de app selecionado",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S26"
+      ],
+      "acceptance": [
+        "AC06",
+        "AC21"
+      ]
+    },
+    "startup.inspect": {
+      "description": "Inventário da inicialização",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S02",
+        "S26"
+      ],
+      "acceptance": [
+        "AC07"
+      ]
+    },
+    "startup.thirdparty.preference": {
+      "description": "Gerenciar preferência de app opcional documentada",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S02"
+      ],
+      "acceptance": [
+        "AC07",
+        "AC18"
+      ]
+    },
+    "debloat.inventory": {
+      "description": "Inventariar apps e componentes opcionais",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S09",
+        "S16",
+        "S17"
+      ],
+      "acceptance": [
+        "AC08",
+        "AC44",
+        "AC45"
+      ]
+    },
+    "service.inspect": {
+      "description": "Estado e dependências",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S29"
+      ],
+      "acceptance": [
+        "AC09"
+      ]
+    },
+    "service.optional.thirdparty": {
+      "description": "Somente serviço de terceiros independente e homologado",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S29"
+      ],
+      "acceptance": [
+        "AC09",
+        "AC18",
+        "AC21"
+      ]
+    },
+    "privacy.inspect": {
+      "description": "Preferências e política efetiva",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S11"
+      ],
+      "acceptance": [
+        "AC10"
+      ]
+    },
+    "registry.inspect": {
+      "description": "Inventário de valores restritos",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S27",
+        "S31"
+      ],
+      "acceptance": [
+        "AC11"
+      ]
+    },
+    "storage.preview": {
+      "description": "Inventário temporário e espaço",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S34",
+        "S35"
+      ],
+      "acceptance": [
+        "AC12"
+      ]
+    },
+    "storage.temp.confirmed": {
+      "description": "Limpeza seletiva explicitamente confirmada",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S34",
+        "S35"
+      ],
+      "acceptance": [
+        "AC12",
+        "AC19"
+      ]
+    },
+    "apps.inventory": {
+      "description": "Inventário Win32/MSIX/WinGet",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S09",
+        "S10"
+      ],
+      "acceptance": [
+        "AC13"
+      ]
+    },
+    "apps.uninstall.official": {
+      "description": "Desinstalação suportada interativa",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S09",
+        "S10",
+        "S36"
+      ],
+      "acceptance": [
+        "AC08",
+        "AC13",
+        "AC19",
+        "AC46",
+        "AC47",
+        "AC69"
+      ]
+    },
+    "gaming.profile": {
+      "description": "Perfil temporário limitado a ações R1 homologadas",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S06",
+        "S28"
+      ],
+      "acceptance": [
+        "AC03",
+        "AC14",
+        "AC18"
+      ]
+    },
+    "latency.capture": {
+      "description": "Captura autorizada e limitada",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S08",
+        "S20"
+      ],
+      "acceptance": [
+        "AC15",
+        "AC25"
+      ]
+    },
+    "benchmark.frames": {
+      "description": "Captura de frames autorizada",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S19",
+        "S08"
+      ],
+      "acceptance": [
+        "AC16",
+        "AC22",
+        "AC28"
+      ]
+    },
+    "diagnostics.events": {
+      "description": "Eventos operacionais sanitizados",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S08"
+      ],
+      "acceptance": [
+        "AC17",
+        "AC25"
+      ]
+    },
+    "recovery.inspect": {
+      "description": "Journal e snapshots",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S02"
+      ],
+      "acceptance": [
+        "AC18"
+      ]
+    },
+    "settings.local": {
+      "description": "Preferências locais do IGNITE",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S12"
+      ],
+      "acceptance": [
+        "AC20",
+        "AC25",
+        "AC70",
+        "AC71"
+      ]
+    },
+    "gaming.workload.observe": {
+      "description": "Diagnóstico explícito de cargas simultâneas; sem mutação",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S44",
+        "S45",
+        "S46"
+      ],
+      "acceptance": [
+        "AC30",
+        "AC31",
+        "AC32",
+        "AC33",
+        "AC34"
+      ]
+    },
+    "cpu.logical.parked": {
+      "description": "Consultar mapa lógico real e classes; sem escrita",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S51",
+        "S52",
+        "S53"
+      ],
+      "acceptance": [
+        "AC41",
+        "AC42",
+        "AC61",
+        "AC64"
+      ]
+    },
+    "power.parking.profile": {
+      "description": "Estacionamento explícito e separado; reconciliar clone sem remover demais escolhas.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S54",
+        "S28",
+        "S184",
+        "S185"
+      ],
+      "acceptance": [
+        "AC43",
+        "AC18",
+        "AC21",
+        "AC64",
+        "AC65",
+        "AC181",
+        "AC182",
+        "AC184"
+      ]
+    },
+    "debloat.features.inspect": {
+      "description": "Inventário de features e capacidades",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S55",
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "acceptance": [
+        "AC44",
+        "AC45"
+      ]
+    },
+    "debloat.tasks.inspect": {
+      "description": "Inventário de tarefas e dependências",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "acceptance": [
+        "AC44",
+        "AC45"
+      ]
+    },
+    "debloat.preflight": {
+      "description": "Plano granular, cálculo do escopo e proteção",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S55",
+        "S56",
+        "S58"
+      ],
+      "acceptance": [
+        "AC45",
+        "AC46",
+        "AC47",
+        "AC68"
+      ]
+    },
+    "debloat.optional.feature": {
+      "description": "Candidato: recurso opcional específico com reversão comprovada e fonte disponível, nunca segurança",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S55",
+        "S58"
+      ],
+      "acceptance": [
+        "AC45",
+        "AC46",
+        "AC47"
+      ]
+    },
+    "debloat.thirdparty.task": {
+      "description": "Candidato: tarefa de terceiro independente, sem função protetiva",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "acceptance": [
+        "AC45",
+        "AC46",
+        "AC47"
+      ]
+    },
+    "drivers.inventory": {
+      "description": "Mapeamento de dispositivos e drivers ativos",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S59",
+        "S60",
+        "S73"
+      ],
+      "acceptance": [
+        "AC48",
+        "AC58",
+        "AC66"
+      ]
+    },
+    "drivers.scan.offers": {
+      "description": "Consultar catálogo validado independente e WUA opcional; declarar cobertura por origem.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S191",
+        "S192",
+        "S193",
+        "S194",
+        "S195",
+        "S196",
+        "S197",
+        "S198",
+        "S199",
+        "S200",
+        "S201",
+        "S202",
+        "S203"
+      ],
+      "acceptance": [
+        "AC49",
+        "AC50",
+        "AC67",
+        "AC186",
+        "AC187",
+        "AC188",
+        "AC189",
+        "AC196"
+      ]
+    },
+    "drivers.export.backup": {
+      "description": "Exportação de pacote quando suportada, via caminho aprovado; sem prometer restauração",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S59",
+        "S71"
+      ],
+      "acceptance": [
+        "AC52",
+        "AC19"
+      ]
+    },
+    "drivers.open.official": {
+      "description": "Retirada: não redirecionar como ação; fonte documentada nos detalhes.",
+      "risk": "R0",
+      "does_not": "Não executa a rota legada.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "retired",
+      "rollback": "none",
+      "sources": [
+        "S64",
+        "S66"
+      ],
+      "acceptance": [
+        "AC50",
+        "AC51",
+        "AC187",
+        "AC196",
+        "AC210"
+      ]
+    },
+    "drivers.update.selected": {
+      "description": "Instalação nativa pacote oficial validado, ou WUA opcional; prévia de afetados, backup, rank e readback.",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "dependencies",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S107",
+        "S108",
+        "S191",
+        "S192",
+        "S193",
+        "S194",
+        "S195",
+        "S196",
+        "S197",
+        "S198",
+        "S199",
+        "S200",
+        "S201",
+        "S202",
+        "S203"
+      ],
+      "acceptance": [
+        "AC49",
+        "AC50",
+        "AC51",
+        "AC52",
+        "AC19",
+        "AC97",
+        "AC98",
+        "AC187",
+        "AC188",
+        "AC189",
+        "AC190",
+        "AC191",
+        "AC192",
+        "AC193",
+        "AC194",
+        "AC195",
+        "AC196",
+        "AC197"
+      ]
+    },
+    "tuning.capability": {
+      "description": "Compatibilidade de boost/ajustes Windows e sensores; SDK opcional leitura, física bloqueada.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S67",
+        "S68",
+        "S69",
+        "S70",
+        "S72",
+        "S190"
+      ],
+      "acceptance": [
+        "AC53",
+        "AC54",
+        "AC177",
+        "AC178",
+        "AC185"
+      ]
+    },
+    "tuning.official.handoff": {
+      "description": "Retirada: rota legada não executável, usar Boost nativo.",
+      "risk": "R0",
+      "does_not": "Não executa a rota legada.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "retired",
+      "rollback": "none",
+      "sources": [
+        "S68",
+        "S69",
+        "S70",
+        "S72",
+        "S190"
+      ],
+      "acceptance": [
+        "AC53",
+        "AC54",
+        "AC177",
+        "AC210"
+      ]
+    },
+    "optimization.preview": {
+      "description": "Gerar plano real e relatório; não aplica mudanças sozinho",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S56",
+        "S57",
+        "S58"
+      ],
+      "acceptance": [
+        "AC55",
+        "AC57"
+      ]
+    },
+    "cpu.process.snapshot": {
+      "description": "Total de processos distintos e atividade observada na janela; snapshot compartilhado.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S86",
+        "S87",
+        "S88",
+        "S204",
+        "S208"
+      ],
+      "acceptance": [
+        "AC62",
+        "AC198",
+        "AC201",
+        "AC203"
+      ]
+    },
+    "power.profile.preview": {
+      "description": "Prévia nativa CA, índices disponíveis, clone único e estado atual; sem prometer GHz.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S184",
+        "S185",
+        "S186",
+        "S187",
+        "S188",
+        "S189",
+        "S190"
+      ],
+      "acceptance": [
+        "AC63",
+        "AC65",
+        "AC177",
+        "AC178",
+        "AC179",
+        "AC180",
+        "AC181",
+        "AC182",
+        "AC183"
+      ]
+    },
+    "power.profile.maximum": {
+      "description": "Preset nativo máximo CA, clone composto, min/max 100 se homologado, sem alterar tensão/clock físico.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S184",
+        "S185",
+        "S186",
+        "S187",
+        "S188",
+        "S189"
+      ],
+      "acceptance": [
+        "AC63",
+        "AC65",
+        "AC177",
+        "AC178",
+        "AC179",
+        "AC180",
+        "AC181",
+        "AC182",
+        "AC183",
+        "AC184",
+        "AC185"
+      ]
+    },
+    "drivers.missing.inspect": {
+      "description": "Presentes com 28/1, distinguir falha e unknown",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S81",
+        "S82",
+        "S83",
+        "S84"
+      ],
+      "acceptance": [
+        "AC66"
+      ]
+    },
+    "drivers.missing.offer": {
+      "description": "Relacionar oferta independente/ WUA opcional ou import revisado; não inventar oferta.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S85",
+        "S81",
+        "S191",
+        "S193"
+      ],
+      "acceptance": [
+        "AC67",
+        "AC186",
+        "AC187",
+        "AC189",
+        "AC196"
+      ]
+    },
+    "debloat.selection.preview": {
+      "description": "Checklist e todos elegíveis; plano imutável",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S96",
+        "S97"
+      ],
+      "acceptance": [
+        "AC68"
+      ]
+    },
+    "apps.removability.inspect": {
+      "description": "Classificar capacidade oficial de remoção",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S89",
+        "S90",
+        "S91",
+        "S92",
+        "S93",
+        "S95"
+      ],
+      "acceptance": [
+        "AC69"
+      ]
+    },
+    "appearance.theme": {
+      "description": "Persistir preferência local e respeitar HC do SO",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S94"
+      ],
+      "acceptance": [
+        "AC70",
+        "AC71"
+      ]
+    },
+    "monitor.realtime": {
+      "description": "Publicador único de snapshots, idade/fonte/qualidade e atividade de disco separada de ocupação.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S99",
+        "S100",
+        "S104",
+        "S105",
+        "S106",
+        "S204",
+        "S205",
+        "S206",
+        "S207",
+        "S208",
+        "S209"
+      ],
+      "acceptance": [
+        "AC81",
+        "AC82",
+        "AC83",
+        "AC84",
+        "AC198",
+        "AC199",
+        "AC200",
+        "AC201",
+        "AC202",
+        "AC203",
+        "AC204",
+        "AC205",
+        "AC206"
+      ]
+    },
+    "fps.capture": {
+      "description": "Capturar FPS e frametimes com ETW/PresentMon quando suportado, sem injeção.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S99",
+        "S100"
+      ],
+      "acceptance": [
+        "AC83",
+        "AC84",
+        "AC85"
+      ]
+    },
+    "gaming.rules.apply": {
+      "description": "Aplicar regras de carga temporárias homologadas e escolhidas; restaurar no fim da sessão.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S118",
+        "S119"
+      ],
+      "acceptance": [
+        "AC87",
+        "AC88",
+        "AC80"
+      ]
+    },
+    "background.startup": {
+      "description": "Configurar início no logon e agente de bandeja opcional.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S109",
+        "S110"
+      ],
+      "acceptance": [
+        "AC77",
+        "AC78",
+        "AC79",
+        "AC80"
+      ]
+    },
+    "profile.restore.compare": {
+      "description": "Restaurar valores registrados se ainda correspondem ao estado aplicado pelo Ignite.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S109",
+        "S110"
+      ],
+      "acceptance": [
+        "AC79",
+        "AC80",
+        "AC81"
+      ]
+    },
+    "diagnostics.etw": {
+      "description": "Capturar diagnóstico ETW por intervalo limitado e consentido.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S116",
+        "S117"
+      ],
+      "acceptance": [
+        "AC90",
+        "AC91"
+      ]
+    },
+    "gpu.vendor.tuning.auto": {
+      "description": "Solicitar ajuste automático via SDK oficial de GPU, somente hardware aprovado.",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S101",
+        "S102",
+        "S104"
+      ],
+      "acceptance": [
+        "AC92",
+        "AC93",
+        "AC94",
+        "AC95"
+      ]
+    },
+    "app.update.check": {
+      "description": "Consultar versão e manifesto assinado do aplicativo, separado dos drivers.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S111",
+        "S112"
+      ],
+      "acceptance": [
+        "AC100",
+        "AC101"
+      ]
+    },
+    "app.update.download": {
+      "description": "Baixar versão do Ignite validada por manifesto e assinatura.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S111",
+        "S112",
+        "S114",
+        "S115"
+      ],
+      "acceptance": [
+        "AC100",
+        "AC101",
+        "AC102"
+      ]
+    },
+    "app.update.install": {
+      "description": "Instalar versão assinada do Ignite; preservar dados e caminho de recuperação.",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S114",
+        "S115"
+      ],
+      "acceptance": [
+        "AC101",
+        "AC102",
+        "AC103",
+        "AC104"
+      ]
+    },
+    "hud.local.preferences": {
+      "description": "Salvar posição, métricas e acessibilidade do visor de FPS.",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S99",
+        "S100"
+      ],
+      "acceptance": [
+        "AC85",
+        "AC86",
+        "AC106"
+      ]
+    },
+    "health.snapshot": {
+      "description": "Inventário leve de saúde",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S131",
+        "S132"
+      ],
+      "acceptance": [
+        "AC111",
+        "AC112",
+        "AC128",
+        "AC129"
+      ]
+    },
+    "security.provider.inspect": {
+      "description": "AV residente e status providers",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S130",
+        "S131",
+        "S132"
+      ],
+      "acceptance": [
+        "AC112",
+        "AC131",
+        "AC132"
+      ]
+    },
+    "security.engine.inspect": {
+      "description": "Inventário engine/DB",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S148",
+        "S149",
+        "S152"
+      ],
+      "acceptance": [
+        "AC132",
+        "AC134",
+        "AC136"
+      ]
+    },
+    "security.clamav.install": {
+      "description": "Instalar engine oficial",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "known_safe_version_if_available",
+      "sources": [
+        "S148",
+        "S152",
+        "S154"
+      ],
+      "acceptance": [
+        "AC134",
+        "AC135",
+        "AC150"
+      ]
+    },
+    "security.clamav.update": {
+      "description": "Atualizar engine oficial",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "known_safe_version_if_available",
+      "sources": [
+        "S148",
+        "S152",
+        "S154"
+      ],
+      "acceptance": [
+        "AC134",
+        "AC135",
+        "AC150"
+      ]
+    },
+    "security.clamav.definitions.update": {
+      "description": "Atualizar DB oficial FreshClam",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S151"
+      ],
+      "acceptance": [
+        "AC115",
+        "AC136",
+        "AC150"
+      ]
+    },
+    "security.clamav.scan.scoped": {
+      "description": "Áreas prioritárias IGNITE; scan somente leitura, autorizado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S149",
+        "S150",
+        "S151",
+        "S153"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC131",
+        "AC133",
+        "AC136",
+        "AC137",
+        "AC138",
+        "AC139",
+        "AC151",
+        "AC152"
+      ]
+    },
+    "security.clamav.scan.full": {
+      "description": "Volumes locais elegíveis; scan somente leitura, autorizado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S149",
+        "S150",
+        "S151",
+        "S153"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC131",
+        "AC133",
+        "AC136",
+        "AC137",
+        "AC138",
+        "AC139",
+        "AC151",
+        "AC152"
+      ]
+    },
+    "security.clamav.scan.custom": {
+      "description": "Escopo selecionado; scan somente leitura, autorizado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S149",
+        "S150",
+        "S151",
+        "S153"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC131",
+        "AC133",
+        "AC136",
+        "AC137",
+        "AC138",
+        "AC139",
+        "AC151",
+        "AC152"
+      ]
+    },
+    "security.yarax.scan": {
+      "description": "Buscar indicadores por regras YARA-X; não é veredito de infecção nem remove arquivo.",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S155",
+        "S156"
+      ],
+      "acceptance": [
+        "AC147",
+        "AC138"
+      ]
+    },
+    "security.msert.emergency": {
+      "description": "Emergência opcional, bloqueado sem licença/API autorizadas",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S157"
+      ],
+      "acceptance": [
+        "AC147",
+        "AC150"
+      ]
+    },
+    "security.defender.status": {
+      "description": "Status Defender opcional",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S130"
+      ],
+      "acceptance": [
+        "AC112",
+        "AC132"
+      ]
+    },
+    "security.defender.definitions.update": {
+      "description": "Atualizar definições via provider",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127"
+      ],
+      "acceptance": [
+        "AC115",
+        "AC150"
+      ]
+    },
+    "security.defender.scan.quick": {
+      "description": "Scan Defender, política pode remediar",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S128",
+        "S133"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC117",
+        "AC151"
+      ]
+    },
+    "security.defender.scan.full": {
+      "description": "Scan Defender, política pode remediar",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S128",
+        "S133"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC117",
+        "AC151"
+      ]
+    },
+    "security.defender.scan.custom": {
+      "description": "Scan Defender, política pode remediar",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S128",
+        "S133"
+      ],
+      "acceptance": [
+        "AC113",
+        "AC114",
+        "AC116",
+        "AC117",
+        "AC151"
+      ]
+    },
+    "security.defender.scan.offline": {
+      "description": "Offline, confirmação e reboot",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S129"
+      ],
+      "acceptance": [
+        "AC118"
+      ]
+    },
+    "security.defender.history": {
+      "description": "Histórico provider",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S133"
+      ],
+      "acceptance": [
+        "AC116",
+        "AC117"
+      ]
+    },
+    "security.defender.remediate.active": {
+      "description": "Remediação ativa por mecanismo suportado",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S127",
+        "S133"
+      ],
+      "acceptance": [
+        "AC117"
+      ]
+    },
+    "security.vault.inspect": {
+      "description": "Metadados do cofre",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S158",
+        "S159"
+      ],
+      "acceptance": [
+        "AC139",
+        "AC141",
+        "AC144"
+      ]
+    },
+    "security.vault.isolate": {
+      "description": "Isolar arquivo elegível confirmado; sem ação automática",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S150",
+        "S158",
+        "S159"
+      ],
+      "acceptance": [
+        "AC136",
+        "AC139",
+        "AC140",
+        "AC141",
+        "AC142",
+        "AC143"
+      ]
+    },
+    "security.vault.purge": {
+      "description": "Descartar item do cofre, irreversível",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S158"
+      ],
+      "acceptance": [
+        "AC144"
+      ]
+    },
+    "repair.persistence.inspect": {
+      "description": "Inventário pós-infecção; sem mutações",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S146",
+        "S147"
+      ],
+      "acceptance": [
+        "AC145",
+        "AC146"
+      ]
+    },
+    "repair.sfc.verify": {
+      "description": "SFC verifyonly",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S136",
+        "S140"
+      ],
+      "acceptance": [
+        "AC119",
+        "AC121"
+      ]
+    },
+    "repair.dism.check": {
+      "description": "DISM CheckHealth",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S138",
+        "S139"
+      ],
+      "acceptance": [
+        "AC119",
+        "AC121"
+      ]
+    },
+    "repair.dism.scan": {
+      "description": "DISM ScanHealth",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S138",
+        "S139"
+      ],
+      "acceptance": [
+        "AC119",
+        "AC121"
+      ]
+    },
+    "repair.dism.restore": {
+      "description": "DISM RestoreHealth, consentimento",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S137",
+        "S138",
+        "S139"
+      ],
+      "acceptance": [
+        "AC120",
+        "AC121",
+        "AC148"
+      ]
+    },
+    "repair.sfc.repair": {
+      "description": "SFC scannow após DISM verificado",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S136",
+        "S137",
+        "S140"
+      ],
+      "acceptance": [
+        "AC120",
+        "AC121",
+        "AC148"
+      ]
+    },
+    "storage.health": {
+      "description": "Saúde física; N/D quando ausente",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S145",
+        "S146"
+      ],
+      "acceptance": [
+        "AC122"
+      ]
+    },
+    "storage.disk.scan": {
+      "description": "CHKDSK /scan NTFS elegível",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S142"
+      ],
+      "acceptance": [
+        "AC123"
+      ]
+    },
+    "storage.disk.repair": {
+      "description": "Correção específica suportada, confirmação",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S142"
+      ],
+      "acceptance": [
+        "AC123"
+      ]
+    },
+    "storage.component.analyze": {
+      "description": "DISM AnalyzeComponentStore",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S141"
+      ],
+      "acceptance": [
+        "AC125"
+      ]
+    },
+    "storage.component.cleanup": {
+      "description": "DISM StartComponentCleanup sem ResetBase",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S141"
+      ],
+      "acceptance": [
+        "AC125"
+      ]
+    },
+    "health.jobs.inspect": {
+      "description": "Journal e fila",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S160"
+      ],
+      "acceptance": [
+        "AC126",
+        "AC127",
+        "AC149"
+      ]
+    },
+    "health.postinfection.preview": {
+      "description": "Plano de recuperação baseado em evidência",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "resource_preflight",
+        "identity",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S136",
+        "S138"
+      ],
+      "acceptance": [
+        "AC145",
+        "AC146",
+        "AC148"
+      ]
+    },
+    "network.adapters.inspect": {
+      "description": "Inventário interface/rota/família/policy",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S164",
+        "S167"
+      ],
+      "acceptance": [
+        "AC153",
+        "AC158"
+      ]
+    },
+    "network.dns.benchmark": {
+      "description": "Teste DNS manual, sem mudança",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S163",
+        "S169",
+        "S172",
+        "S173",
+        "S174"
+      ],
+      "acceptance": [
+        "AC154",
+        "AC155",
+        "AC156",
+        "AC157",
+        "AC164"
+      ]
+    },
+    "network.dns.preview": {
+      "description": "Plano DNS e snapshot/restaurabilidade",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S164",
+        "S165",
+        "S166",
+        "S167",
+        "S168"
+      ],
+      "acceptance": [
+        "AC153",
+        "AC158",
+        "AC159"
+      ]
+    },
+    "network.dns.apply": {
+      "description": "Aplicação por interface/família após confirmação",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S164",
+        "S165",
+        "S166",
+        "S168"
+      ],
+      "acceptance": [
+        "AC158",
+        "AC159",
+        "AC160",
+        "AC161",
+        "AC162"
+      ]
+    },
+    "network.dns.restore": {
+      "description": "Restaurar modo original exatamente",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S164",
+        "S165",
+        "S168"
+      ],
+      "acceptance": [
+        "AC161",
+        "AC162"
+      ]
+    },
+    "network.dns.automatic": {
+      "description": "Restaurar DNS automático separado",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S164",
+        "S165",
+        "S166",
+        "S168"
+      ],
+      "acceptance": [
+        "AC158",
+        "AC159",
+        "AC160",
+        "AC161",
+        "AC162"
+      ]
+    },
+    "network.dns.flush": {
+      "description": "Flush exclusivamente, sem DHCP reset",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S170"
+      ],
+      "acceptance": [
+        "AC163"
+      ]
+    },
+    "network.diagnostics": {
+      "description": "Diagnóstico autorizado e limitado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S167",
+        "S169",
+        "S183"
+      ],
+      "acceptance": [
+        "AC153",
+        "AC164"
+      ]
+    },
+    "gaming.library.inspect": {
+      "description": "Descobrir e validar executável instalado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S175",
+        "S176"
+      ],
+      "acceptance": [
+        "AC165",
+        "AC166"
+      ]
+    },
+    "gaming.game.profile.preview": {
+      "description": "Prévia e associação a regras existentes",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S175",
+        "S176"
+      ],
+      "acceptance": [
+        "AC166",
+        "AC167",
+        "AC168",
+        "AC169",
+        "AC170",
+        "AC171"
+      ]
+    },
+    "gaming.game.profile.save": {
+      "description": "Salvar seleção de regras locais, não aplicar mutação de jogo",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S175"
+      ],
+      "acceptance": [
+        "AC167",
+        "AC168",
+        "AC170"
+      ]
+    },
+    "gaming.game.session.inspect": {
+      "description": "Observar sessão e evidência, acionar engine anterior apenas se permitido",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope",
+        "policy",
+        "identity",
+        "resource_preflight",
+        "consent_if_required",
+        "evidence"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S175",
+        "S176"
+      ],
+      "acceptance": [
+        "AC166",
+        "AC168",
+        "AC171",
+        "AC173"
+      ]
+    },
+    "cpu.frequency.inspect": {
+      "description": "Frequência observada, limites, fonte e qualidade; não promete fixar GHz",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S186",
+        "S187",
+        "S190",
+        "S204"
+      ],
+      "acceptance": [
+        "AC177",
+        "AC178",
+        "AC185"
+      ]
+    },
+    "power.profile.adaptive": {
+      "description": "Preset adaptativo CA clonado, mínimos OEM e EPP validado; estacionamento independente",
+      "risk": "R1",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "compare_and_swap",
+      "sources": [
+        "S184",
+        "S185",
+        "S188",
+        "S189"
+      ],
+      "acceptance": [
+        "AC178",
+        "AC180",
+        "AC181",
+        "AC182",
+        "AC183",
+        "AC185"
+      ]
+    },
+    "drivers.sources.inspect": {
+      "description": "Estado de catálogos, WUA, import local, cobertura e última verificação",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S191",
+        "S197",
+        "S198",
+        "S199"
+      ],
+      "acceptance": [
+        "AC187",
+        "AC188",
+        "AC196"
+      ]
+    },
+    "drivers.catalog.refresh": {
+      "description": "Consulta explícita e cache de manifesto assinado; nenhum driver instalado",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S194",
+        "S195",
+        "S197"
+      ],
+      "acceptance": [
+        "AC187",
+        "AC188",
+        "AC189",
+        "AC190"
+      ]
+    },
+    "drivers.package.preview": {
+      "description": "Verificar escopo, hardware, rank e todos afetados, licença e plano de recuperação",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S191",
+        "S192",
+        "S193",
+        "S194",
+        "S195"
+      ],
+      "acceptance": [
+        "AC189",
+        "AC190",
+        "AC191",
+        "AC192",
+        "AC193"
+      ]
+    },
+    "drivers.package.download": {
+      "description": "Baixar pacote oficial identificado para staging isolado, sem executar; validar assinatura/hash",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S191",
+        "S194",
+        "S195"
+      ],
+      "acceptance": [
+        "AC188",
+        "AC189",
+        "AC190",
+        "AC191"
+      ]
+    },
+    "drivers.package.import": {
+      "description": "Importar pacote local oficial em staging isolado, sem instalar; verificar mesmos gates",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S191",
+        "S194",
+        "S195"
+      ],
+      "acceptance": [
+        "AC189",
+        "AC190",
+        "AC191",
+        "AC196",
+        "AC197"
+      ]
+    },
+    "drivers.rollback.preview": {
+      "description": "Diagnosticar backup nativo anterior e conflito sem modificar driver",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S203"
+      ],
+      "acceptance": [
+        "AC195"
+      ]
+    },
+    "drivers.rollback.selected": {
+      "description": "Reverter driver por instância se suporte/backup exato e consentimento; confirmar pós-estado",
+      "risk": "R2",
+      "does_not": "Não garante ganho de FPS ou compatibilidade universal; não executa sem confirmação e capacidade.",
+      "requirements": [
+        "capability",
+        "scope",
+        "explicit_consent",
+        "homologated",
+        "journal_before_write"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S203"
+      ],
+      "acceptance": [
+        "AC192",
+        "AC194",
+        "AC195"
+      ]
+    },
+    "monitor.snapshot.inspect": {
+      "description": "Consultar idade/seq/fonte por campo, acompanhar atraso e perda",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S204",
+        "S205",
+        "S209"
+      ],
+      "acceptance": [
+        "AC198",
+        "AC203",
+        "AC204",
+        "AC205",
+        "AC206"
+      ]
+    },
+    "monitor.diagnostics": {
+      "description": "Comparar logs alinhados e medir overhead, sem corrigir artificialmente valores",
+      "risk": "R0",
+      "does_not": "Não altera configurações do Windows.",
+      "requirements": [
+        "capability",
+        "scope"
+      ],
+      "state": "not_verified",
+      "rollback": "none",
+      "sources": [
+        "S204",
+        "S205",
+        "S206",
+        "S207",
+        "S208",
+        "S209",
+        "S212",
+        "S213",
+        "S214",
+        "S215"
+      ],
+      "acceptance": [
+        "AC199",
+        "AC200",
+        "AC201",
+        "AC202",
+        "AC204",
+        "AC205",
+        "AC206"
+      ]
+    }
+  },
+  "mandatory_runtime": "show effect, limitations, scope, prerequisites, risk, rollback, source and current state; localize dynamic errors; no placeholder"
+}

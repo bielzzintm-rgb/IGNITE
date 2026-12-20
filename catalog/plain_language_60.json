@@ -1,0 +1,24 @@
+{
+  "default": "simple_pt_BR",
+  "advanced_opt_in": true,
+  "examples": {
+    "snapshot": "Cópia das configurações anteriores",
+    "SHA-256": "Verificação da integridade",
+    "CAS": "Restaurar sem sobrescrever outras alterações",
+    "R0": "Só consulta",
+    "R1": "Alteração reversível",
+    "R2": "Atenção: mudança importante",
+    "CA": "Na tomada",
+    "DC": "Na bateria",
+    "GUID": "Identificação do plano",
+    "CPMinCores": "Núcleos disponíveis",
+    "EPP": "Preferência de energia",
+    "PERFBOOSTMODE": "Modo turbo",
+    "readback": "Confirmando alterações",
+    "WUA": "Windows Update",
+    "INF/CAT": "Pacote e assinatura do driver",
+    "SvcHostSplitThresholdInKB": "Agrupamento de serviços (avançado)"
+  },
+  "must_keep_technical_details_in_audit": true,
+  "avoid": "never expose naked IDs as labels; do not obscure safety and exact scope"
+}

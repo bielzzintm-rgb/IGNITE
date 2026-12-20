@@ -1,0 +1,6 @@
+ac_id,pendencia,status,bloqueador,evidencia_exigida
+AC72,Compilação final C#,BLOCKED,Repositório real + SDK/runner Windows,Commit; dotnet --info; restore/build/test; TRX; publish e hashes; smoke UI
+AC73,Testes reais Windows,BLOCKED,VM Windows e máquina física autorizadas,"Build/edição/RID; roteiro instalação, upgrade, recuperação, acessibilidade; logs"
+AC74,Homologação drivers/hardware,BLOCKED,Hardware representativo e dispositivos de teste não críticos,"Matriz por ID/arquitetura/OS; PnP antes/depois; política, assinatura; limites térmicos e rollback"
+AC75,Benchmarks jogos,BLOCKED,"Jogo, hardware e LIVE Studio disponíveis",Raw PresentMon CSV; configuração; FPS/1% low/P99; qualidade live; ≥5 pares
+AC76,Auditoria final código-fonte,BLOCKED,"Código real, lockfiles, histórico e revisor distinto","Diff, achados e severidade; fix commit; retest; SBOM; decisão/assinatura"

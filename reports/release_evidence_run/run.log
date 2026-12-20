@@ -1,0 +1,119 @@
+﻿**********************
+Início da transcrição do Windows PowerShell
+Hora de início: 20261218030112
+Nome de Usuário: BI3L\Admin
+Executar como Usuário: BI3L\Admin
+Nome da Configuração: 
+Computador: BI3L (Microsoft Windows NT 10.0.26300.0)
+Aplicativo Host: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\Invoke-ReleaseEvidence.ps1 -Solution Nexcore.sln -EvidenceDirectory reports\release_evidence_run -ReadOnlyTestFilter Category=ReadOnly -ReviewedSourceAndIsolatedRunner
+ID do Processo: 10456
+PSVersion: 5.1.26100.9444
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9444
+BuildVersion: 10.0.26100.9444
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcrição iniciada, o arquivo de saída é D:\Antigravity Projetos\NEXCORE\reports\release_evidence_run\run.log
+.NET SDK:
+ Version:           10.0.405
+ Commit:            13555f31c6
+ Workload version:  10.0.400-manifests.66f4e42f
+ MSBuild version:   18.9.25+13555f31c
+
+Ambiente de runtime:
+ OS Name:     Windows
+ OS Version:  10.0.26300
+ OS Platform: Windows
+ RID:         win-x64
+ Base Path:   C:\Program Files\dotnet\sdk\10.0.405\
+
+Cargas de trabalho do .NET instaladas:
+Não há cargas de trabalho instaladas para exibir.
+Configurado para usar workload sets ao instalar novos manifestos.
+Nenhum conjunto de cargas de trabalho está instalado. Execute "dotnet workload restore" para instalar um conjunto de cargas de trabalho.
+
+Host:
+  Version:      10.0.16
+  Architecture: x64
+  Commit:       70751fcf86
+
+.NET SDKs installed:
+  10.0.405 [C:\Program Files\dotnet\sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 10.0.16 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 10.0.16 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.WindowsDesktop.App 10.0.16 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  D:\Antigravity Projetos\NEXCORE\global.json
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+PASS: missing 28
+PASS: not configured 1
+PASS: disabled is problem, not missing
+PASS: invalid status
+PASS: disconnected
+PASS: problem flag required
+PASS: process window and PID reuse
+PASS: selection exclusions
+PASS: protected component wins
+PASS: modify only
+PASS: official removable
+PASS: maximum AC preview and no parking
+PASS: battery blocks
+PASS: unknown limits block
+PASS: conflict blocks
+Reference tests only; not a Windows app or hardware/driver test.
+PASS: C# deterministic frame-math fixtures
+  Determinando os projetos a serem restaurados...
+  Todos os projetos estão atualizados para restauração.
+  Nexcore.Core -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Core\bin\Release\net10.0\Nexcore.Core.dll
+  Nexcore.Recovery -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Recovery\bin\Release\net10.0\Nexcore.Recovery.dll
+  Nexcore.Hardware -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Hardware\bin\Release\net10.0-windows\Nexcore.Hardware.dll
+  Nexcore.Benchmark -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Benchmark\bin\Release\net10.0-windows\Nexcore.Benchmark.dll
+  Nexcore.Monitor -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Monitor\bin\Release\net10.0-windows\Nexcore.Monitor.dll
+  Nexcore.AdminBroker -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.AdminBroker\bin\Release\net10.0-windows\Ignite.AdminBroker.dll
+  Nexcore.Tests.Unit -> D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Unit\bin\Release\net10.0-windows\Nexcore.Tests.Unit.dll
+  Nexcore.Windows -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Windows\bin\Release\net10.0-windows\Nexcore.Windows.dll
+  Nexcore.Tests.Security -> D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll
+  Nexcore.Tests.Integration -> D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll
+  Nexcore.Desktop -> D:\Antigravity Projetos\NEXCORE\src\Nexcore.Desktop\bin\Release\net10.0-windows\IGNITE.dll
+
+Compilação com êxito.
+    0 Aviso(s)
+    0 Erro(s)
+
+Tempo Decorrido 00:00:15.33
+Execução de teste para D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll (.NETCoreApp,Version=v10.0)
+Execução de teste para D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Unit\bin\Release\net10.0-windows\Nexcore.Tests.Unit.dll (.NETCoreApp,Version=v10.0)
+Execução de teste para D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Integration\bin\Release\net10.0-windows\Nexcore.Tests.Integration.dll (.NETCoreApp,Version=v10.0)
+1 arquivos de teste no total corresponderam ao padrão especificado.
+1 arquivos de teste no total corresponderam ao padrão especificado.
+1 arquivos de teste no total corresponderam ao padrão especificado.
+Arquivo de resultados: D:\Antigravity Projetos\NEXCORE\reports\release_evidence_run\trx\Admin_BI3L_2026-12-18_03_01_46_net10.0.trx
+
+Aprovado!  – Com falha:     0, Aprovado:     3, Ignorado:     0, Total:     3, Duração: 551 ms - Nexcore.Tests.Security.dll (net10.0)
+Arquivo de resultados: D:\Antigravity Projetos\NEXCORE\reports\release_evidence_run\trx\Admin_BI3L_2026-12-18_03_01_46_net10.0[1].trx
+
+Aprovado!  – Com falha:     0, Aprovado:    12, Ignorado:     0, Total:    12, Duração: 485 ms - Nexcore.Tests.Unit.dll (net10.0)
+Arquivo de resultados: D:\Antigravity Projetos\NEXCORE\reports\release_evidence_run\trx\Admin_BI3L_2026-12-18_03_01_46_net10.0[2].trx
+
+Aprovado!  – Com falha:     0, Aprovado:     5, Ignorado:     0, Total:     5, Duração: 8 s - Nexcore.Tests.Integration.dll (net10.0)
+**********************
+Fim da transcrição do Windows PowerShell
+Hora de término: 20261218030154
+**********************

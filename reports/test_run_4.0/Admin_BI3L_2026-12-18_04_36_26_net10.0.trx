@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0e5c1c19-ce47-4a0e-b25f-40430efc80a9" name="Admin@BI3L 2026-12-18 04:36:26" runUser="BI3L\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-18T04:36:26.5498428-03:00" queuing="2026-12-18T04:36:26.5498430-03:00" start="2026-12-18T04:36:23.8382818-03:00" finish="2026-12-18T04:36:26.5611205-03:00" />
+  <TestSettings name="default" id="0a4478c0-d7e9-4fc0-8cd6-7e2f9b2e99b8">
+    <Deployment runDeploymentRoot="Admin_BI3L_2026-12-18_04_36_26" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="6667731c-a998-497c-8747-d1856fa6ab75" testId="089c6cdd-dd76-f449-0ae3-1886c543ccb2" testName="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_LocalLoopbackDownload_VerifiesHashBackupAndRejectsUnsignedAuthenticode" computerName="BI3L" duration="00:00:00.3136346" startTime="2026-12-18T04:36:25.9544620-03:00" endTime="2026-12-18T04:36:26.2750660-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6667731c-a998-497c-8747-d1856fa6ab75" />
+    <UnitTestResult executionId="981ccf9e-20ed-4eb7-afd1-2a676485821c" testId="5f7e28bd-82dc-5bdf-1e57-e620bd0389fb" testName="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_UnconfiguredChannel_ReturnsCleanChannelNotConfigured" computerName="BI3L" duration="00:00:00.0366031" startTime="2026-12-18T04:36:25.9176321-03:00" endTime="2026-12-18T04:36:25.9541072-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="981ccf9e-20ed-4eb7-afd1-2a676485821c" />
+    <UnitTestResult executionId="dcc6bc6f-5b62-473e-bb66-fe5b20b278f3" testId="b561dffb-70ab-2570-02ed-92b64a4c5fc2" testName="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_ManifestGate_RejectsAllAdversarialCases_AndAcceptsValidSignedManifest" computerName="BI3L" duration="00:00:00.2410513" startTime="2026-12-18T04:36:25.6123546-03:00" endTime="2026-12-18T04:36:25.8669202-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcc6bc6f-5b62-473e-bb66-fe5b20b278f3" />
+    <UnitTestResult executionId="94e72947-2acb-4270-84c3-0a153d37b7be" testId="6a5b4890-ef66-bdce-2221-27d68b406ca4" testName="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AdminBrokerDispatcher_EnforcesConsentSandboxAndFailClosedGates" computerName="BI3L" duration="00:00:00.0434517" startTime="2026-12-18T04:36:25.8674602-03:00" endTime="2026-12-18T04:36:25.9104698-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94e72947-2acb-4270-84c3-0a153d37b7be" />
+    <UnitTestResult executionId="94f57205-99f7-469a-8eff-ad9f950e66c6" testId="728c642f-a473-ad2c-df0f-d1f738c6bc8b" testName="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.TuningCenter_AlwaysBlocksCpuHardwareTuningAndBootOneClick" computerName="BI3L" duration="00:00:00.0067626" startTime="2026-12-18T04:36:25.9107886-03:00" endTime="2026-12-18T04:36:25.9173226-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94f57205-99f7-469a-8eff-ad9f950e66c6" />
+    <UnitTestResult executionId="c345523c-d362-43a2-b45e-895d1ba46f38" testId="7f675a03-8f36-3f70-d0cd-93f066c243d2" testName="Nexcore.Tests.Security.AdversarialSecurityTests.BrokerValidator_RejectsOversizeMalformedUnknownReplayExpiredAndSidSpoof" computerName="BI3L" duration="00:00:00.1004290" startTime="2026-12-18T04:36:25.6876851-03:00" endTime="2026-12-18T04:36:25.7861983-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c345523c-d362-43a2-b45e-895d1ba46f38" />
+    <UnitTestResult executionId="67d742cb-0d2d-4712-8597-1425d13c7caa" testId="db197579-0f00-182f-35d3-bd375831658c" testName="Nexcore.Tests.Security.AdversarialSecurityTests.StorageCleanup_BlocksPathTraversalAndToctouModification" computerName="BI3L" duration="00:00:00.0430126" startTime="2026-12-18T04:36:25.6700154-03:00" endTime="2026-12-18T04:36:25.6857424-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67d742cb-0d2d-4712-8597-1425d13c7caa" />
+    <UnitTestResult executionId="acbf141f-23ef-4bd2-9d48-4d7a2604fc68" testId="284b90af-87a7-075a-c799-06ef2e4b7b6a" testName="Nexcore.Tests.Security.AdversarialSecurityTests.AppUninstallReview_BlocksWebView2AndEnforcesEdgeModifyOnly" computerName="BI3L" duration="00:00:00.0100603" startTime="2026-12-18T04:36:25.6152553-03:00" endTime="2026-12-18T04:36:25.6411616-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="acbf141f-23ef-4bd2-9d48-4d7a2604fc68" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_UnconfiguredChannel_ReturnsCleanChannelNotConfigured" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="5f7e28bd-82dc-5bdf-1e57-e620bd0389fb">
+      <Execution id="981ccf9e-20ed-4eb7-afd1-2a676485821c" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests" name="AppUpdater_UnconfiguredChannel_ReturnsCleanChannelNotConfigured" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AdminBrokerDispatcher_EnforcesConsentSandboxAndFailClosedGates" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="6a5b4890-ef66-bdce-2221-27d68b406ca4">
+      <Execution id="94e72947-2acb-4270-84c3-0a153d37b7be" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests" name="AdminBrokerDispatcher_EnforcesConsentSandboxAndFailClosedGates" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.TuningCenter_AlwaysBlocksCpuHardwareTuningAndBootOneClick" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="728c642f-a473-ad2c-df0f-d1f738c6bc8b">
+      <Execution id="94f57205-99f7-469a-8eff-ad9f950e66c6" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests" name="TuningCenter_AlwaysBlocksCpuHardwareTuningAndBootOneClick" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.AdversarialSecurityTests.AppUninstallReview_BlocksWebView2AndEnforcesEdgeModifyOnly" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="284b90af-87a7-075a-c799-06ef2e4b7b6a">
+      <Execution id="acbf141f-23ef-4bd2-9d48-4d7a2604fc68" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.AdversarialSecurityTests" name="AppUninstallReview_BlocksWebView2AndEnforcesEdgeModifyOnly" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.AdversarialSecurityTests.StorageCleanup_BlocksPathTraversalAndToctouModification" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="db197579-0f00-182f-35d3-bd375831658c">
+      <Execution id="67d742cb-0d2d-4712-8597-1425d13c7caa" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.AdversarialSecurityTests" name="StorageCleanup_BlocksPathTraversalAndToctouModification" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_LocalLoopbackDownload_VerifiesHashBackupAndRejectsUnsignedAuthenticode" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="089c6cdd-dd76-f449-0ae3-1886c543ccb2">
+      <Execution id="6667731c-a998-497c-8747-d1856fa6ab75" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests" name="AppUpdater_LocalLoopbackDownload_VerifiesHashBackupAndRejectsUnsignedAuthenticode" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests.AppUpdater_ManifestGate_RejectsAllAdversarialCases_AndAcceptsValidSignedManifest" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="b561dffb-70ab-2570-02ed-92b64a4c5fc2">
+      <Execution id="dcc6bc6f-5b62-473e-bb66-fe5b20b278f3" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.Ignite40AdversarialSecurityTests" name="AppUpdater_ManifestGate_RejectsAllAdversarialCases_AndAcceptsValidSignedManifest" />
+    </UnitTest>
+    <UnitTest name="Nexcore.Tests.Security.AdversarialSecurityTests.BrokerValidator_RejectsOversizeMalformedUnknownReplayExpiredAndSidSpoof" storage="d:\antigravity projetos\nexcore\tests\nexcore.tests.security\bin\release\net10.0-windows\nexcore.tests.security.dll" id="7f675a03-8f36-3f70-d0cd-93f066c243d2">
+      <Execution id="c345523c-d362-43a2-b45e-895d1ba46f38" />
+      <TestMethod codeBase="D:\Antigravity Projetos\NEXCORE\tests\Nexcore.Tests.Security\bin\Release\net10.0-windows\Nexcore.Tests.Security.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Nexcore.Tests.Security.AdversarialSecurityTests" name="BrokerValidator_RejectsOversizeMalformedUnknownReplayExpiredAndSidSpoof" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="089c6cdd-dd76-f449-0ae3-1886c543ccb2" executionId="6667731c-a998-497c-8747-d1856fa6ab75" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f7e28bd-82dc-5bdf-1e57-e620bd0389fb" executionId="981ccf9e-20ed-4eb7-afd1-2a676485821c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b561dffb-70ab-2570-02ed-92b64a4c5fc2" executionId="dcc6bc6f-5b62-473e-bb66-fe5b20b278f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6a5b4890-ef66-bdce-2221-27d68b406ca4" executionId="94e72947-2acb-4270-84c3-0a153d37b7be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728c642f-a473-ad2c-df0f-d1f738c6bc8b" executionId="94f57205-99f7-469a-8eff-ad9f950e66c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f675a03-8f36-3f70-d0cd-93f066c243d2" executionId="c345523c-d362-43a2-b45e-895d1ba46f38" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db197579-0f00-182f-35d3-bd375831658c" executionId="67d742cb-0d2d-4712-8597-1425d13c7caa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="284b90af-87a7-075a-c799-06ef2e4b7b6a" executionId="acbf141f-23ef-4bd2-9d48-4d7a2604fc68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Resultados que não estão em uma lista" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Todos os resultados carregados" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="8" executed="8" passed="8" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.0.2+dd36e86129 (64-bit .NET 10.0.16)&#xD;
+[xUnit.net 00:00:00.22]   Discovering: Nexcore.Tests.Security&#xD;
+[xUnit.net 00:00:00.33]   Discovered:  Nexcore.Tests.Security&#xD;
+[xUnit.net 00:00:00.40]   Starting:    Nexcore.Tests.Security&#xD;
+[xUnit.net 00:00:01.13]   Finished:    Nexcore.Tests.Security&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

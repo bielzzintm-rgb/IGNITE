@@ -1,0 +1,93 @@
+{
+  "version": 3,
+  "default": "read_only",
+  "approved_profiles": [],
+  "profiles": [
+    {
+      "id": "balanced",
+      "label": "Equilibrado",
+      "settings": {}
+    },
+    {
+      "id": "high",
+      "label": "Alto desempenho",
+      "settings": {}
+    },
+    {
+      "id": "maximum_ac",
+      "label": "Máximo desempenho (CA)",
+      "kind": "clone_candidate",
+      "settings": {
+        "PROCTHROTTLEMIN": 100,
+        "PROCTHROTTLEMAX": 100,
+        "PERFEPP": 0,
+        "PERFBOOSTMODE": "preserve OEM enabled boost / supported validated choice"
+      },
+      "not_parking": true,
+      "dc_unchanged": true,
+      "automatic": false
+    },
+    {
+      "id": "adaptive_ac",
+      "label": "Desempenho adaptativo (CA)",
+      "kind": "clone_candidate",
+      "settings": {
+        "PROCTHROTTLEMIN": "preserve OEM",
+        "PROCTHROTTLEMAX": 100,
+        "PERFEPP": "validated supported index",
+        "PERFBOOSTMODE": "preserve OEM"
+      },
+      "not_parking": true,
+      "dc_unchanged": true,
+      "automatic": false
+    },
+    {
+      "id": "factory_boost_ac",
+      "label": "Boost de fábrica",
+      "kind": "clone_candidate",
+      "settings": {
+        "PROCTHROTTLEMIN": "validated OEM or explicit approved preset",
+        "PROCTHROTTLEMAX": 100,
+        "PERFEPP": "supported validated index",
+        "PERFBOOSTMODE": "enabled documented supported choice, only on explicit consent and OEM policy permits",
+        "PROCFREQMAX": "inspect effective cap; no unconditional removal"
+      },
+      "not_parking": true,
+      "dc_unchanged": true,
+      "automatic": false
+    }
+  ],
+  "parking_separate": {
+    "CPMINCORES": 100,
+    "CPMAXCORES": "must support 100 or block",
+    "explicit_only": true,
+    "not_in_maximum_profile": true
+  },
+  "gates": [
+    "AC mains stable",
+    "supported setting indices",
+    "OEM policy allows",
+    "thermal/power limits known",
+    "no ownership conflict",
+    "journal durable",
+    "consent",
+    "physical hardware homologation",
+    "verify effective values",
+    "compare-and-swap rollback"
+  ],
+  "never": [
+    "voltage",
+    "MSR",
+    "firmware",
+    "disable thermal protection",
+    "remove OEM policy",
+    "force frequency",
+    "automatic battery changes"
+  ],
+  "clone_owner": "single managed clone of OEM; reconcile choices and journal transaction; not one clone per feature",
+  "thermal_policy": "known sensor and validated device limits; stop/restore if AC loss, WHEA, thermal or provider fails; never universal limit",
+  "no_external_tool": true,
+  "no_fixed_ghz": true,
+  "compare": "read-only user-provided Quick CPU plan or captured active plan, no importing unreviewed values",
+  "frequency": "base, vendor up-to max, observed effective clock and quality distinct"
+}

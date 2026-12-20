@@ -1,0 +1,5 @@
+---
+name: context-governor
+description: Planejar e executar IGNITE com contexto mínimo sem omitir requisitos ou auditoria.
+---
+Gemini de maior capacidade disponível lê o kit completo uma vez, resolve inconsistências e registra CONTEXT_INDEX e PROJECT_STATE. Claude adequado implementa operações Windows e recuperação/segurança. Gemini econômico executa tarefas pequenas e documentação; ferramentas locais compilam/testam. Outra família revisa criticamente diffs e evidências. Não pressupor modelos, cotas nem troca automática. Sem gastar créditos pagos sem autorização. Se limite, terminar unidade segura, checkpoint/HANDOFF com commit, arquivos, AC, logs, próximo passo. Extrair apenas trecho dos logs necessário ao contexto; guardar íntegra em reports. Reutilizar docs/11_STATUS.md ou equivalente sem duplicar. Planejar reserva de 20% para QA como meta, não quota real. Nunca reduzir testes ou ocultar falha para economizar. Usar índices/grep/diffs, sem releitura de todo repo a cada patch. Atualizar documentação e imagem a cada cambio. Aplicar princípios de RTK/Graphify se pertinentes, sem alegar instalação. Nenhuma mutação no host.

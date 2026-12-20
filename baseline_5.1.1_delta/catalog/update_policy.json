@@ -1,0 +1,43 @@
+{
+  "channel": "stable",
+  "feed_url": null,
+  "pinned_manifest_key": null,
+  "configured": false,
+  "auto_check_configurable": true,
+  "auto_download_default": false,
+  "auto_install": false,
+  "release_host": "GitHub Releases or configured static HTTPS",
+  "installer": "Inno Setup (existing)",
+  "manifest_required": [
+    "schema",
+    "version",
+    "sequence",
+    "channel",
+    "rid",
+    "min_os_build",
+    "issued_utc",
+    "expires_utc",
+    "asset_name",
+    "asset_size",
+    "asset_sha256",
+    "asset_url",
+    "publisher_policy"
+  ],
+  "require": [
+    "valid_detached_signature",
+    "higher_semver",
+    "higher_sequence",
+    "matching_rid",
+    "supported_os",
+    "not_expired",
+    "allowed_https_origin",
+    "asset_size_hash",
+    "authenticode",
+    "publisher_match",
+    "reverify_elevated",
+    "no_game_live",
+    "consent",
+    "homologated_vm"
+  ],
+  "public_distribution": "BLOCKED until real endpoint, certificate and all required evidence"
+}

@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Nexcore.Desktop</RootNamespace>
+    <AssemblyName>IGNITE</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\ignite.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Nexcore.Core\Nexcore.Core.csproj" />
+    <ProjectReference Include="..\Nexcore.Recovery\Nexcore.Recovery.csproj" />
+    <ProjectReference Include="..\Nexcore.Hardware\Nexcore.Hardware.csproj" />
+    <ProjectReference Include="..\Nexcore.Monitor\Nexcore.Monitor.csproj" />
+    <ProjectReference Include="..\Nexcore.Windows\Nexcore.Windows.csproj" />
+    <ProjectReference Include="..\Nexcore.Benchmark\Nexcore.Benchmark.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ignite.ico" />
+    <Resource Include="Assets\ignite_icon_isolated.png" />
+    <Resource Include="Assets\ignite_emblem_transparent.png" />
+    <Resource Include="Assets\ignite_icon_mono.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\catalog\actions.json" Link="catalog\actions.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\navigation.json" Link="catalog\navigation.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\registry_policy.json" Link="catalog\registry_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\design_tokens.json" Link="catalog\design_tokens.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\power_profiles.json" Link="catalog\power_profiles.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\driver_policy.json" Link="catalog\driver_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\debloat_categories.json" Link="catalog\debloat_categories.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\app_removal_policy.json" Link="catalog\app_removal_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\flow_contract.json" Link="catalog\flow_contract.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\background_policy.json" Link="catalog\background_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\tuning_policy.json" Link="catalog\tuning_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\update_policy.json" Link="catalog\update_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\update_manifest_example.json" Link="catalog\update_manifest_example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\security_provider_policy.json" Link="catalog\security_provider_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\quarantine_policy.json" Link="catalog\quarantine_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\maintenance_policy.json" Link="catalog\maintenance_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\engine_manifest_example.json" Link="catalog\engine_manifest_example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\dns_presets.json" Link="catalog\dns_presets.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\driver_feed_policy.json" Link="catalog\driver_feed_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\driver_manifest_example.json" Link="catalog\driver_manifest_example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\driver_manifest_schema.json" Link="catalog\driver_manifest_schema.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\function_help.json" Link="catalog\function_help.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\games_policy.json" Link="catalog\games_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\metrics_policy.json" Link="catalog\metrics_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\network_policy.json" Link="catalog\network_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\ui_icons.json" Link="catalog\ui_icons.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\visual_manifest_55.json" Link="catalog\visual_manifest_55.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\plain_language_60.json" Link="catalog\plain_language_60.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\service_candidates_60.json" Link="catalog\service_candidates_60.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\service_selection_policy.json" Link="catalog\service_selection_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\system_energy_policy.json" Link="catalog\system_energy_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\source_intake_policy.json" Link="catalog\source_intake_policy.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\catalog\visual_manifest_60.json" Link="catalog\visual_manifest_60.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\config\update_channel.json" Link="config\update_channel.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\config\driver_catalog.json" Link="config\driver_catalog.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

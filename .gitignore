@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+reports/logs/*.trx
+artifacts/publish/
+artifacts/*.zip
+artifacts/installer/*.exe
+keys/
+*.pem
+dist-release/

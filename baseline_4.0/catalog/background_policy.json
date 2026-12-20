@@ -1,0 +1,32 @@
+{
+  "startup_default": false,
+  "start_at": "interactive_logon",
+  "monitor_background_opt_in": true,
+  "agent_elevated": false,
+  "service_optional": true,
+  "reapply_default": false,
+  "reapply_allowed": [
+    "power.plan.switch",
+    "power.profile.maximum",
+    "power.parking.profile",
+    "gaming.rules.apply"
+  ],
+  "never_reapply": [
+    "gpu.vendor.tuning.auto",
+    "drivers.update.selected",
+    "apps.uninstall.official",
+    "storage.temp.confirmed",
+    "app.update.install"
+  ],
+  "require": [
+    "approved",
+    "homologated",
+    "consent",
+    "current_scope",
+    "identity",
+    "no_conflict",
+    "compare_and_swap",
+    "safe_class"
+  ],
+  "exit_agent_stops_hud": true
+}

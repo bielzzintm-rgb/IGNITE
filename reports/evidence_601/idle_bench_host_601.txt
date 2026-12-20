@@ -1,0 +1,2 @@
+IGNITE_6.0_UI_IDLE_15s | CPU=2,71% | WorkingSet=103,8 MB | Private=170,8 MB | Threads=21 | Handles=1824 | AgeP95=2116,3 ms | RenderP95=26,5 ms | Drops=1
+IGNITE_6.0_TRAY_BG_10s | CPU=0,56% | WorkingSet=80,8 MB | Private=170,9 MB | Threads=21 | Handles=1824

@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "scope": "discovery hints, not allowed actions; Microsoft IoT reference not desktop approval",
+  "approved_ids": [],
+  "all_services_inventory": true,
+  "default_selection": "only verified candidates after inventory; normally zero until homologation",
+  "entries": [
+    {
+      "service_hint": "RetailDemo",
+      "label": "Demonstração de loja",
+      "purpose": "Modo de demonstração",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "MapsBroker",
+      "label": "Mapas offline",
+      "purpose": "Downloads e manutenção de mapas",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "Fax",
+      "label": "Fax",
+      "purpose": "Envio e recebimento de fax",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "RemoteRegistry",
+      "label": "Registro remoto",
+      "purpose": "Administração remota; verificar gestão corporativa",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WMPNetworkSvc",
+      "label": "Compartilhamento de mídia",
+      "purpose": "Compartilhar biblioteca em rede",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "HomeGroupListener",
+      "label": "Grupo doméstico legado",
+      "purpose": "Somente quando presente na build antiga",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "HomeGroupProvider",
+      "label": "Grupo doméstico legado",
+      "purpose": "Somente quando presente na build antiga",
+      "classification": "candidate",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "PhoneSvc",
+      "label": "Integração com telefone",
+      "purpose": "Verificar Vincular ao Celular e telefonia",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WalletService",
+      "label": "Carteira",
+      "purpose": "Carteira e pagamentos",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "icssvc",
+      "label": "Hotspot móvel",
+      "purpose": "Compartilhamento da conexão",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "SharedAccess",
+      "label": "Compartilhamento de internet",
+      "purpose": "Conexão, virtualização, VPN e firewall interações",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "XblAuthManager",
+      "label": "Autenticação Xbox",
+      "purpose": "Xbox/Game Pass/Store",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "XblGameSave",
+      "label": "Salvamento Xbox",
+      "purpose": "Jogos e nuvem",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "XboxNetApiSvc",
+      "label": "Rede Xbox",
+      "purpose": "Multiplayer",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "XboxGipSvc",
+      "label": "Acessórios Xbox",
+      "purpose": "Controles e periféricos",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WSearch",
+      "label": "Pesquisa do Windows",
+      "purpose": "Busca, indexação, e-mail",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "SysMain",
+      "label": "Inicialização otimizada",
+      "purpose": "Cache, IO; medir antes de qualquer ajuste",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "Spooler",
+      "label": "Fila de impressão",
+      "purpose": "Impressão e PDF",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "bthserv",
+      "label": "Bluetooth",
+      "purpose": "Áudio, periféricos, controles",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WbioSrvc",
+      "label": "Biometria",
+      "purpose": "Windows Hello e autenticação",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "lfsvc",
+      "label": "Localização",
+      "purpose": "Aplicativos e permissões de localização",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WiaRpc",
+      "label": "Eventos de imagem",
+      "purpose": "Scanners e dispositivos",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "stisvc",
+      "label": "Aquisição de imagens",
+      "purpose": "Scanners e câmeras",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "SEMgrSvc",
+      "label": "Pagamentos e NFC",
+      "purpose": "Hardware e pagamentos",
+      "classification": "context_only",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "wisvc",
+      "label": "Windows Insider",
+      "purpose": "Insider e atualizações",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "DiagTrack",
+      "label": "Diagnóstico e experiência",
+      "purpose": "Telemetria por preferências suportadas separadas",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "dmwappushservice",
+      "label": "Gerenciamento móvel",
+      "purpose": "MDM e dependências",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "InstallService",
+      "label": "Instalação da Store",
+      "purpose": "Store e apps",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "wuauserv",
+      "label": "Windows Update",
+      "purpose": "Atualizações e segurança",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    },
+    {
+      "service_hint": "WinDefend",
+      "label": "Microsoft Defender",
+      "purpose": "Segurança",
+      "classification": "protected",
+      "approved": false,
+      "source": "S225",
+      "condition": "validate present/build/edition/identity/feature and dependency/management use; only documented and homologated"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+environment,status,evidence,required
+Win11 x64 supported clean,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+Win11 x64 legitimate Defender unavailable,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+Win11 x64 third-party AV,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+Win11 ARM64 only supported native packages,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+Windows managed policy,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+Windows 10 supported ESU if applicable,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+pt-BR/en-US user and UAC cancelled,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+offline/stale/invalid DB,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+upgrade signed 4.0 to 5.1,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+VM disk-full/reboot/race,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+physical SSD/HDD/RAID,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result
+gaming+TikTok LIVE Studio,NOT_RUN,,record exact OS/build/RID/provider/version/source; scope AC and result

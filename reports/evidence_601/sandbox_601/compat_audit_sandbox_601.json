@@ -1,0 +1,180 @@
+{
+  "app_version": "6.0.1-dev",
+  "captured_utc": "2026-12-19T23:02:52.6032354\u002B00:00",
+  "os": {
+    "caption": "Microsoft Windows 11 Enterprise",
+    "edition": "Enterprise",
+    "build": 26100,
+    "display_version": "24H2",
+    "architecture": "X64",
+    "is_server": false,
+    "is_wine": false,
+    "is_vm": true,
+    "is_windows_sandbox": true,
+    "hvci_enabled": false,
+    "has_battery": false,
+    "is_on_battery": false,
+    "dpi_scale_percent": 100,
+    "monitor_count": 1,
+    "platform_tier": "Win11EnterpriseX64",
+    "write_allowed": true
+  },
+  "hardware": {
+    "cpu_name": "AMD Ryzen 5 2600 Six-Core Processor",
+    "physical_cores": 6,
+    "logical_processors": 12,
+    "processor_groups": 1,
+    "total_ram_gb": 4,
+    "gpu_count": 2,
+    "gpu_names": [
+      "AMD Radeon RX 6650 XT",
+      "Microsoft Remote Display Adapter"
+    ],
+    "cpu_usage_valid": true,
+    "ram_usage_valid": true,
+    "thermal_sensor_available": false
+  },
+  "subsystems": {
+    "pnp_devices_offline": 64,
+    "missing_drivers_code28": 1,
+    "independent_driver_wua_invocations": 0,
+    "scm_services_total": 267,
+    "scm_services_protected": 47,
+    "scm_services_already_adjusted": 26,
+    "power_schemes_count": 4,
+    "svchost_write_allowed": false,
+    "svchost_live_count": 38,
+    "hibernate_enabled": true,
+    "physical_disks_count": 0,
+    "volumes_count": 1,
+    "network_adapters_count": 4,
+    "security_probe_defender_state": "Servi\u00E7o parado / indispon\u00EDvel",
+    "journal_healthy": true
+  },
+  "compatibility_matrix": {
+    "supported_count": 6,
+    "readonly_or_degraded_count": 8,
+    "blocked_or_unsupported_count": 0,
+    "degradation_notes": [
+      "Windows Sandbox detectado (VM isolada descart\u00E1vel sem SDK): sensores f\u00EDsicos degradam para N/D com seguran\u00E7a.",
+      "Sensor t\u00E9rmico oficial indispon\u00EDvel: exibido como N/D (pol\u00EDtica driver-free preservada).",
+      "Nenhum SSD/NVMe com contador de desgaste detectado: indicador de desgaste permanece N/D.",
+      "M\u00FAltiplas GPUs detectadas (AMD \u002B Gen\u00E9rica): telemetria separada por adaptador."
+    ],
+    "features": [
+      {
+        "id": "platform.os",
+        "module": "Sistema Operacional e Arquitetura",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": true,
+        "reason": "Microsoft Windows 11 Enterprise (Build 26100, X64, edi\u00E7\u00E3o Enterprise)."
+      },
+      {
+        "id": "security.hvci",
+        "module": "Seguran\u00E7a \u2022 Integridade de Mem\u00F3ria (HVCI)",
+        "status": "Supported",
+        "label": "Compat\u00EDvel (driver-free)",
+        "can_mutate": false,
+        "reason": "Opera\u00E7\u00E3o 100% em user-mode sem drivers de kernel; compat\u00EDvel com HVCI ativado a qualquer momento."
+      },
+      {
+        "id": "telemetry.sensors",
+        "module": "Monitoramento \u2022 Sensores de Hardware",
+        "status": "DegradedGraceful",
+        "label": "Degradado (N/D gracioso)",
+        "can_mutate": false,
+        "reason": "VM/Sandbox sem sensores f\u00EDsicos: m\u00E9tricas indispon\u00EDveis aparecem como N/D sem erro ou crash."
+      },
+      {
+        "id": "cpu.topology",
+        "module": "CPU \u2022 Topologia e N\u00FAcleos",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": false,
+        "reason": "CPU AMD (6 f\u00EDsicos / 12 l\u00F3gicos, 1 grupo(s))."
+      },
+      {
+        "id": "cpu.parking",
+        "module": "CPU \u2022 Estacionamento de n\u00FAcleos",
+        "status": "ReadOnlyOnly",
+        "label": "Somente leitura (VM)",
+        "can_mutate": false,
+        "reason": "Hypervisor virtualiza estados de energia da CPU; ajuste f\u00EDsico desabilitado em VM."
+      },
+      {
+        "id": "cpu.boost",
+        "module": "CPU \u2022 Boost de f\u00E1brica (PowrProf)",
+        "status": "ReadOnlyOnly",
+        "label": "Somente leitura (VM)",
+        "can_mutate": false,
+        "reason": "Hypervisor virtualiza estados de energia da CPU; ajuste f\u00EDsico desabilitado em VM."
+      },
+      {
+        "id": "gpu.telemetry",
+        "module": "GPU \u2022 Telemetria e Sensores",
+        "status": "DegradedGraceful",
+        "label": "Virtual / B\u00E1sica (N/D)",
+        "can_mutate": false,
+        "reason": "GPU virtual ou Microsoft Basic Display detectada: sensores 3D/VRAM/temperatura degradam graciosamente para N/D."
+      },
+      {
+        "id": "storage.smart",
+        "module": "Armazenamento \u2022 Diagn\u00F3stico SSD/SMART",
+        "status": "DegradedGraceful",
+        "label": "Parcial (Desgaste = N/D)",
+        "can_mutate": false,
+        "reason": "Disco virtualizado em VM: espa\u00E7o e integridade de volume dispon\u00EDveis; contadores f\u00EDsicos SMART/desgaste exibem N/D."
+      },
+      {
+        "id": "debloat.services",
+        "module": "Debloat \u2022 Servi\u00E7os Seletivos (SCM)",
+        "status": "Supported",
+        "label": "Suportado (com CAS)",
+        "can_mutate": true,
+        "reason": "An\u00E1lise completa via SCM com prote\u00E7\u00E3o de servi\u00E7os cr\u00EDticos, bloqueio de Disabled\u2192Manual e revers\u00E3o CAS."
+      },
+      {
+        "id": "drivers.independent",
+        "module": "Drivers \u2022 Cat\u00E1logo Independente (0-WUA)",
+        "status": "Supported",
+        "label": "Invent\u00E1rio offline \u002B Importa\u00E7\u00E3o INF/CAT",
+        "can_mutate": true,
+        "reason": "Invent\u00E1rio PnP offline independente do Windows Update; importa\u00E7\u00E3o local valida cat\u00E1logo assinado (WTD_CHOICE_CATALOG)."
+      },
+      {
+        "id": "system.hibernate",
+        "module": "Sistema \u2022 Hiberna\u00E7\u00E3o (R2 opcional)",
+        "status": "ReadOnlyOnly",
+        "label": "Somente diagn\u00F3stico",
+        "can_mutate": false,
+        "reason": "Desabilitado para muta\u00E7\u00E3o em VM/Sandbox."
+      },
+      {
+        "id": "system.svchost",
+        "module": "Sistema \u2022 Agrupamento de servi\u00E7os (svchost)",
+        "status": "ReadOnlyOnly",
+        "label": "Somente leitura",
+        "can_mutate": false,
+        "reason": "Diagn\u00F3stico somente leitura por pol\u00EDtica de seguran\u00E7a (AC235\u2013AC236); escrita desabilitada em produ\u00E7\u00E3o."
+      },
+      {
+        "id": "gaming.etw_hud",
+        "module": "Gaming \u2022 FPS/Frametime e HUD Externo",
+        "status": "DegradedGraceful",
+        "label": "Passivo (sem GPU 3D)",
+        "can_mutate": false,
+        "reason": "Sem acelera\u00E7\u00E3o 3D dedicada (VM/b\u00E1sico): HUD externo abre sem erro exibindo N/D quando n\u00E3o h\u00E1 quadros DXGI."
+      },
+      {
+        "id": "ui.dpi_viewport",
+        "module": "Interface \u2022 DPI e Multi-monitor",
+        "status": "Supported",
+        "label": "100% DPI \u2022 1 monitor(es)",
+        "can_mutate": false,
+        "reason": "Layout WPF Per-Monitor DPI com sidebar responsiva (222/68 DIP) e m\u00EDnimo 800\u00D7600."
+      }
+    ]
+  },
+  "all_probes_succeeded": true
+}

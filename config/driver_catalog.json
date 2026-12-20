@@ -1,0 +1,14 @@
+{
+  "configured": false,
+  "manifest_url": null,
+  "dedicated_public_key_pem": "",
+  "allowed_hosts": [
+    "github.com",
+    "objects.githubusercontent.com",
+    "release-assets.githubusercontent.com",
+    "raw.githubusercontent.com",
+    "downloads.dell.com"
+  ],
+  "wua_enabled_by_default": false,
+  "notes": "Catálogo independente de drivers IGNITE (chave dedicada separada do updater do app). Enquanto configured=false, a rota padrão exibe 'Servidor ainda não configurado' e mantém inventário PnP offline + importação local INF/CAT sem consultar Windows Update."
+}

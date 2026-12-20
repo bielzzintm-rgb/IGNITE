@@ -1,0 +1,33 @@
+{
+  "hibernate": {
+    "default": "read_only",
+    "action": "powercfg native documented with exact fixed args; no arbitrary commands",
+    "risk": "R2",
+    "require": [
+      "supported",
+      "type_size_restore_known",
+      "consent",
+      "homologated",
+      "journal",
+      "no_policy_conflict",
+      "not_game_live"
+    ],
+    "warnings": [
+      "hibernate unavailable",
+      "fast startup unavailable",
+      "hybrid sleep protection loss",
+      "not FPS optimization"
+    ],
+    "automatic": false,
+    "on_boot": false,
+    "one_click": false,
+    "rollback": "restore prior enabled/type/size via supported API only; readback and CAS; block uncertainty"
+  },
+  "svchost": {
+    "mode": "read_only",
+    "no_release_write": true,
+    "experimental_lab_only": true,
+    "source": "S217",
+    "benefit_not_guaranteed": true
+  }
+}

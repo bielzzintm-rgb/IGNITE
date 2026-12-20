@@ -1,0 +1,31 @@
+{
+  "version": "5.1",
+  "engine": "ClamAV",
+  "risk": "R2",
+  "auto": false,
+  "restore_malware": false,
+  "require": [
+    "fresh_valid_db",
+    "confirmed_detection",
+    "per_item_consent",
+    "local_regular_file",
+    "authorized_scope",
+    "handle_identity",
+    "hash",
+    "not_active",
+    "no_protected_file",
+    "no_reparse",
+    "no_hardlink",
+    "no_ADS",
+    "no_UNC",
+    "durable_journal",
+    "encrypted_verified_copy",
+    "flush",
+    "revalidate_identity",
+    "safe_handle_removal",
+    "readback"
+  ],
+  "failure": "partial_or_blocked_no_automatic_delete",
+  "cryptography": "AES-GCM with unique nonce + DPAPI key + ACL",
+  "purge": "R2_explicit_irreversible"
+}

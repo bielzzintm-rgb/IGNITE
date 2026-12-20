@@ -1,0 +1,32 @@
+PASS: 438 hashes baseline original; 434 arquivos preservados byte a byte, 4 versões anteriores preservadas separadamente.
+PASS: 9 fontes, 7 links únicos, 17 gates pendentes, 3 templates, 2 novas skills documentais, política preservada, sem anexos no kit.
+validation/check_kit.py PASS — 152 AC, 94 actions, 161 sources, 30 modules, 12 PNGs + atlas; intact baseline hashes; static checks only.
+validation/test_contracts51.py OK
+validation/test_negative_gates51.py PASS: 11 active catalog tamper cases rejected
+baseline_4.0/validation/check_kit.py PASS 110 AC, 59 actions, 126 sources, 25 modules, 9 areas + settings, 21 mockups + atlas. Static only.
+baseline_4.0/validation/test_contracts_v4.py OK
+baseline_4.0/validation/test_negative_gates.py PASS: 9 tamper cases rejected
+validation/check_rede_jogos.py PASS: 176 AC, 106 ações, 183 fontes, 32 módulos, 4 telas + atlas; 5.1 base preservada, no binários.
+validation/test_rede_jogos.py OK
+PASS — 90 avaliações sintéticas herdadas + 22 novas = 112; validadores estáticos; sem Windows real.
+
+PASS: 117 ações, 212 AC, 215 fontes, 32 módulos, 8 telas + atlas; 5.1.1 preservada; sem aprovações falsas.
+
+
+........................................
+----------------------------------------------------------------------
+Ran 40 tests in 0.001s
+
+OK
+PASS consolidado — 112 avaliações sintéticas herdadas + 40 testes 5.5 = 152; validadores estáticos; sem Windows real.
+
+PASS: 127 ações; 245 AC; 233 fontes; 30 hints, 32 módulos, 7 PNG+atlas; base 212 AC intacta, registros read-only e fonte independente padrão; sem binários/scripts anexados.
+
+
+............................................
+----------------------------------------------------------------------
+Ran 44 tests in 0.001s
+
+OK
+PASS consolidado — 152 avaliações sintéticas herdadas + 44 novos testes = 196; validadores estáticos; sem Windows real.
+PASS — revisão documental de fontes e regressão das 196 avaliações sintéticas. 245 AC + 17 SRC6 continuam NOT_RUN para o produto.

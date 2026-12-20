@@ -1,0 +1,30 @@
+{
+  "version": "4.0",
+  "prototype_only": true,
+  "individual": [
+    "01_inicio.png",
+    "02_cpu.png",
+    "03_estacionamento.png",
+    "04_energia.png",
+    "05_tuning.png",
+    "06_monitoramento.png",
+    "07_gaming_fps.png",
+    "08_workload.png",
+    "09_debloat.png",
+    "10_aplicativos.png",
+    "11_drivers.png",
+    "12_sistema.png",
+    "13_recuperacao.png",
+    "14_segundo_plano.png",
+    "15_atualizacoes.png",
+    "16_aparencia.png",
+    "17_splash_storyboard.png",
+    "18_update_oferta.png",
+    "19_driver_revisao.png",
+    "20_tuning_revisao.png",
+    "21_hud_bandeja.png"
+  ],
+  "atlas": "00_atlas.png",
+  "baseline": "baseline_3.1/assets",
+  "note": "novas regiões de UI; imagens antigas são histórico; gerar screenshot real de todas as subpáginas pós implementação"
+}

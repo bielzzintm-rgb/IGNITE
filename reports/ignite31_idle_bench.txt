@@ -1,0 +1,1 @@
+IGNITE_3.1_IDLE_BENCH_15s | CPU=0,66% | WorkingSet=218,3 MB | Private=159,8 MB | Threads=25 | Handles=1924

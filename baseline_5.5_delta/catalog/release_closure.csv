@@ -1,0 +1,19 @@
+scope,status,required
+AC72 build,BLOCKED,"source, Windows runner, logs"
+AC73 Windows,BLOCKED,VM and physical
+AC74 hardware/drivers,BLOCKED,authorized hardware matrix
+AC75 games,BLOCKED,real paired captures
+AC76 audit,BLOCKED,source review and retest
+AC77-91 background/FPS/game,BLOCKED,implementation and Windows tests
+AC92-99 tuning/drivers/mutations,BLOCKED,vendor capability and homologation
+AC100-104 update,BLOCKED,URL/key/certificate and VM upgrade
+AC105-110 UI/release,BLOCKED,runtime UI and signed package
+AC111-130 health,BLOCKED,"Windows integration, EICAR, SFC/DISM/SSD, regression"
+AC131-138 engine,BLOCKED,"real packages, signed manifest, license, VM provider matrix"
+AC139-144 vault,BLOCKED,"review code, identity, fault injection, real isolated VM"
+AC145-152 recovery,BLOCKED,"native evidence, queue, updates, EICAR, Windows matrix"
+AC153–176 Rede/Jogos,BLOCKED,"Windows DNS dual-stack restore matrix, game/anti-cheat compatibility, paired live benchmark, C# audit and release evidence"
+AC177–185 CPU,BLOCKED,"C# power clone and Windows capability/no SDK install, rollback, thermal and physical matrix"
+AC186–197 drivers,BLOCKED,"real signed curated feed, license, no-WUA authorized lab, hardware rank/rollback matrix"
+AC198–206 metrics,BLOCKED,"independent time-aligned traces, UI pipeline, CPU/GPU/disk capture and overhead"
+AC207–212 release,BLOCKED,"4-theme runtime/accessible UI, final C# audit/build/signed installer, app and driver feeds"

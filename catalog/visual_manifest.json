@@ -1,0 +1,21 @@
+{
+  "version": "5.1",
+  "prototype_only": true,
+  "individual": [
+    "01_saude_visao_geral.png",
+    "02_motores_seguranca.png",
+    "03_scan.png",
+    "04_deteccoes.png",
+    "05_revisar_quarentena.png",
+    "06_cofre.png",
+    "07_reparacao.png",
+    "08_limpeza.png",
+    "09_diagnostico_ssd.png",
+    "10_recuperacao_pos_infeccao.png",
+    "11_definicoes.png",
+    "12_inicio_51.png"
+  ],
+  "atlas": "00_atlas.png",
+  "inherited": "baseline_4.0/assets/00_atlas.png",
+  "history": "baseline_5.1_preliminar/assets"
+}

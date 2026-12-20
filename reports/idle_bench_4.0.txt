@@ -1,0 +1,9 @@
+# IGNITE 4.0 Post-Audit Idle & Tray Benchmark
+
+## Run 1
+IGNITE_4.0_UI_IDLE_15s | CPU=0,95% | WorkingSet=78,2 MB | Private=157,7 MB | Threads=24 | Handles=1927
+IGNITE_4.0_TRAY_BG_10s | CPU=0,05% | WorkingSet=40,4 MB | Private=152,6 MB | Threads=24 | Handles=1927
+
+## Run 2
+IGNITE_4.0_UI_IDLE_15s | CPU=0,97% | WorkingSet=77,0 MB | Private=155,1 MB | Threads=24 | Handles=1927
+IGNITE_4.0_TRAY_BG_10s | CPU=0,01% | WorkingSet=42,3 MB | Private=151,4 MB | Threads=24 | Handles=1927

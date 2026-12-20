@@ -1,0 +1,10 @@
+source_id,type,locator,expected_sha256,expected_size_bytes,prior_status,next_step
+FONTE-PACK,attachment,Pack Lite Xerife Tech.exe,1824761581076a7196ec120f411348235d84ba38c6ca22f0ebd6cea3413ac035,5898794,BLOCKED_PASSWORD_REQUIRED,Rever hash e inventário; ler exclusivamente scripts autorizados em texto.
+FONTE-PS1,attachment,Windows10DebloaterGUI.ps1,80ebb7f0d1992a20f8710d4a75b3756615a3729c11b3eb136e5b39aacccbcdbe,76621,READ_STATIC,Rever hash e auditoria de operações; não executar.
+FONTE-YT-01,video,https://www.youtube.com/watch?v=3CD-_-XQEfk,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-02,video,https://www.youtube.com/watch?v=ss3zyXrv1NU,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-03,video,https://www.youtube.com/watch?v=DWH3-pnRE1k,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-04,video,https://www.youtube.com/watch?v=JFeSR2LWmsk,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-05,video,https://www.youtube.com/watch?v=5REm6GPZRHk,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-06,video,https://www.youtube.com/watch?v=GPZjUsXD5HU,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.
+FONTE-YT-07,video,https://www.youtube.com/watch?v=r9f6yRrXZgk,,,BLOCKED_ACCESS,Verificar título/canal/minutagem e transcrição acessível; pedir trecho autorizado se faltar.

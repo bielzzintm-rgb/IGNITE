@@ -1,0 +1,30 @@
+{
+  "version": 5,
+  "approved_operations": [],
+  "cpu_hardware_write": false,
+  "gpu_adlx_auto_candidate": true,
+  "gpu_manual_values": false,
+  "gpu_on_boot": false,
+  "gpu_one_click": false,
+  "firmware_or_msr": false,
+  "kernel_driver_added": false,
+  "require": [
+    "official_sdk",
+    "redistribution_review",
+    "device_driver_os_match",
+    "supported_capability",
+    "homologation",
+    "limits_known",
+    "rollback_available",
+    "explicit_consent",
+    "no_game_live",
+    "post_verify"
+  ],
+  "external_handoff": false,
+  "cpu_native_power_profiles": [
+    "power.profile.maximum",
+    "power.profile.adaptive"
+  ],
+  "cpu_monitoring_sdk": "read-only optional, no prerequisite for boost; licensing/capability gated",
+  "label": "Boost e tuning — ajuste de energia, não OC físico"
+}

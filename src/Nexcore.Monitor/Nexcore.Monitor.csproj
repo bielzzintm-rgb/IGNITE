@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Nexcore.Monitor</RootNamespace>
+    <AssemblyName>Nexcore.Monitor</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Nexcore.Core\Nexcore.Core.csproj" />
+    <ProjectReference Include="..\Nexcore.Hardware\Nexcore.Hardware.csproj" />
+  </ItemGroup>
+</Project>

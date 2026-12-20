@@ -1,0 +1,10 @@
+scope,status,required
+AC72 build,BLOCKED,"source, Windows runner, logs"
+AC73 Windows,BLOCKED,VM and physical
+AC74 hardware/drivers,BLOCKED,authorized hardware matrix
+AC75 games,BLOCKED,real paired captures
+AC76 audit,BLOCKED,source review and retest
+AC77-91 background/FPS/game,BLOCKED,implementation and Windows tests
+AC92-99 tuning/drivers/mutations,BLOCKED,vendor capability and homologation
+AC100-104 update,BLOCKED,URL/key/certificate and VM upgrade
+AC105-110 UI/release,BLOCKED,runtime UI and signed package

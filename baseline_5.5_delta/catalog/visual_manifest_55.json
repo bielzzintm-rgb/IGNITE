@@ -1,0 +1,20 @@
+{
+  "type": "prototypes_only",
+  "new": [
+    "assets_55/00_atlas.png",
+    "assets_55/01_dashboard.png",
+    "assets_55/02_cpu_boost.png",
+    "assets_55/03_cpu_previa.png",
+    "assets_55/04_drivers_fontes.png",
+    "assets_55/05_drivers.png",
+    "assets_55/06_driver_revisao.png",
+    "assets_55/07_metricas.png",
+    "assets_55/08_icones.png"
+  ],
+  "inherited": [
+    "assets/",
+    "assets_rede_jogos/",
+    "baseline_4.0/assets/"
+  ],
+  "superseded": "new CPU, drivers, dashboard/metrics, descriptions/icons override conflicting older screens"
+}

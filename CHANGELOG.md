@@ -1,0 +1,35 @@
+# CHANGELOG — IGNITE (anteriormente NEXCORE)
+
+## [6.0.1-dev] — 2026-12-19 (Qualidade, Estabilidade, Segurança e Auditoria Integral)
+
+### Correções Críticas e Estruturais (`B01`–`B08` + 13 Achados da Auditoria Independente)
+- **B01 / B02 (P0/P1 — Estabilidade WPF "Otimizar agora"):**
+  - Causa raiz comprovada via Windows Event Viewer (`Id 1000/1026`, 3 crashes na v6.0.0 em `MainViewModel.cs:852` por mutação cross-thread de `LoaderCompletedItems`).
+  - Substituído `Progress<T>` por `StaSafeFlowProgress` thread-safe com coalescing latest-wins, correlação `runId`, guarda atômica `Interlocked` `_optimizeBusyGate`, gerenciamento atômico de `_optimizerCts`, `InvokeUiSafeAsync` seguro no shutdown, mapeamento exaustivo de `TerminalState` (`Done/Partial/Blocked/Cancelled`) e log estruturado sanitizado (`SafetyPolicy.RedactSensitiveText` + `correlation_id` + stack trace redigido + rotação 2 MiB).
+  - Novo modo de validação `--stress-optimize-100`: **100/100 ciclos PASS no host** (`p95 = 1,25 ms`, `0` crashes) e **100/100 ciclos PASS na Windows Sandbox limpa sem SDK** (`p95 = 1,77 ms`, `0` crashes).
+- **B03 (P1 — Efetividade do Ciclo "Otimizar agora"):**
+  - `GuidedOptimizationOrchestrator` executa ações reais mensuráveis: `DnsFlushResolverCache()` nativo e limpeza congelada em OP01 de `%TEMP% >24h` (anti-reparse, anti-TOCTOU, `PlanHash` recomputado e verificado em OP02, `<24h` e pastas pessoais preservados).
+- **B04 (P0 — Motor E2E do Catálogo Independente de Drivers):**
+  - Substituído stub por `RunDefaultIndependentScanAsync` + `MatchCatalogOffers` + `DownloadAndVerifyDriverOfferAsync` (HTTPS/host allowlist, `AllowAutoRedirect=false`, `UriBuilder` para `.sig`, ECDSA/RSA-PSS, sequência monotônica persistida em SQLite WAL, matching exato de HWID/OS/Arch/Versão, bloqueio de downgrade/classes críticas, SHA-256 + `WinVerifyTrust` com `WTD_REVOCATION_CHECK_CHAIN`, 0 chamadas ao WUA).
+  - `config/driver_catalog.json` mantido honestamente como `configured: false` até provisão de URL e chave de produção.
+- **B05 / B06 (P0/P1 — CPU Boost Nativo e Telemetria Térmica Desacoplada):**
+  - `NativeCpuBoostService` lê, pré-visualiza, aplica, faz readback e restaura via CAS `PERFBOOSTMODE` e `PROCFREQMAX` dentro dos limites OEM (preservando bateria/DC e Core Parking; `RolledBack` impede mutação de plano OEM original).
+  - `ThermalTelemetryReading` desacoplado de `WheaHealthy` e `SupportsThrottleMinMax`; `MaximumAc` bloqueado fail-closed sem sensor térmico real fresco (`<=15s`) e seguro (`<90 °C`) em todas as rotas (`F20`, `CP02`, `PowerPlanService`, `AdminBroker`).
+- **B07 (P1 — Separação Clock Base vs Medido):**
+  - `HardwareMetricsProvider` separa `BaseFrequencyMhz` (`Estimated`) de `FrequencyMhz` (`Valid` somente via contador dinâmico; nunca rotula registro estático como observado ao vivo).
+- **B08 (P1 — Política Central Única de Serviços):**
+  - `ServiceSelectionPolicyCatalog` centraliza `catalog/service_selection_policy.json` (`default_services_write_allowlist: []`, deny-by-default) de forma idêntica no Desktop UI e `Ignite.AdminBroker`.
+- **Instalador (`installer/IGNITE.iss`):**
+  - Versão `6.0.1` (`6.0.1.0`), `restartreplace` para tolerância a scans transitórios de AV durante upgrade in-place; **6/6 gates PASS** na Windows Sandbox limpa (instalação, broker, `--compat-audit` offline, stress 100x, upgrade preservando `recovery/ignite_journal.db`, desinstalação limpa preservando dados do usuário).
+
+### Testes, Auditoria e Curadoria
+- **157/157 testes xUnit PASS** (`76` Unit + `59` Security + `22` Integration), `0` erros, `0` avisos (`-warnaserror`), `0` CVEs NuGet.
+- **193/193 arquivos próprios (100%)** revisados em `reports/CODE_COVERAGE_REVIEW.csv` com `0` achados P0/P1/P2 abertos na auditoria independente (`reports/AUDIT_FINDINGS_6.0.1.md`).
+- Curadoria completa de dependências e candidatas em `reports/LIBRARY_REVIEW.csv` (`LibreHardwareMonitorLib` formalmente rejeitada por violar política driver-free/HVCI).
+- Classificação final de liberação mantida honestamente como **`dev` (não assinada / não aprovada para distribuição pública)** até provisão das pendências externas (`B09` feed HTTPS updater, `B10` certificado Authenticode comercial, `B11` multi-hardware físico e benchmarks A/B/C/D, feed oficial de drivers).
+
+## [6.0.0-dev] — 2026-12-19
+- Revisão Fontes 6.0: inventário completo de serviços SCM, 30 dicas de serviços, linguagem simples PT-BR, comparador de planos Quick CPU, hibernação R2 e SvcHost somente leitura, motor de compatibilidade `PlatformCompatibilityEngine` (9 tiers × 14 gates), validação em Windows Sandbox limpa.
+
+## [5.5.0-dev] — 2026-12-18
+- Núcleo funcional 5.5, loader global inferior esquerdo, `OperationOrchestrator`, Rede/DNS nativo, Biblioteca de Jogos, Saúde do PC (ClamAV/Quarentena/SFC/DISM/SMART), `Ignite.ReleasePublisher`.

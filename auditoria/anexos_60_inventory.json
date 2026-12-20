@@ -1,0 +1,248 @@
+{
+  "ps1": {
+    "name": "Windows10DebloaterGUI.ps1",
+    "size_bytes": 76621,
+    "sha256": "80ebb7f0d1992a20f8710d4a75b3756615a3729c11b3eb136e5b39aacccbcdbe",
+    "lines": 1487,
+    "archive_reference": "https://github.com/Sycnex/Windows10Debloater/blob/master/Windows10DebloaterGUI.ps1",
+    "provenance": "structure, title, line count and visible snippets consistent with upstream; bytes not matched cryptographically; upstream archived 2023-09-21",
+    "blocklist_count": 50,
+    "allowlist_count": 26,
+    "blocklist_original_candidates": [
+      "Microsoft.PPIProjection",
+      "Microsoft.BingNews",
+      "Microsoft.GetHelp",
+      "Microsoft.Getstarted",
+      "Microsoft.Messaging",
+      "Microsoft.Microsoft3DViewer",
+      "Microsoft.MicrosoftOfficeHub",
+      "Microsoft.MicrosoftSolitaireCollection",
+      "Microsoft.NetworkSpeedTest",
+      "Microsoft.News",
+      "Microsoft.Office.Lens",
+      "Microsoft.Office.OneNote",
+      "Microsoft.Office.Sway",
+      "Microsoft.OneConnect",
+      "Microsoft.People",
+      "Microsoft.Print3D",
+      "Microsoft.RemoteDesktop",
+      "Microsoft.SkypeApp",
+      "Microsoft.StorePurchaseApp",
+      "Microsoft.Office.Todo.List",
+      "Microsoft.Whiteboard",
+      "Microsoft.WindowsAlarms",
+      "microsoft.windowscommunicationsapps",
+      "Microsoft.WindowsFeedbackHub",
+      "Microsoft.WindowsMaps",
+      "Microsoft.WindowsSoundRecorder",
+      "Microsoft.Xbox.TCUI",
+      "Microsoft.XboxApp",
+      "Microsoft.XboxGameOverlay",
+      "Microsoft.XboxGamingOverlay",
+      "Microsoft.XboxIdentityProvider",
+      "Microsoft.XboxSpeechToTextOverlay",
+      "Microsoft.ZuneMusic",
+      "Microsoft.ZuneVideo",
+      "EclipseManager",
+      "ActiproSoftwareLLC",
+      "AdobeSystemsIncorporated.AdobePhotoshopExpress",
+      "Duolingo-LearnLanguagesforFree",
+      "PandoraMediaInc",
+      "CandyCrush",
+      "BubbleWitch3Saga",
+      "Wunderlist",
+      "Flipboard",
+      "Twitter",
+      "Facebook",
+      "Spotify",
+      "Minecraft",
+      "Royal Revolt",
+      "Sway",
+      "Dolby"
+    ],
+    "allowlist_original_candidates": [
+      "Microsoft.WindowsCalculator",
+      "Microsoft.WindowsStore",
+      "Microsoft.Windows.Photos",
+      "CanonicalGroupLimited.UbuntuonWindows",
+      "Microsoft.Xbox.TCUI",
+      "Microsoft.XboxApp",
+      "Microsoft.XboxGameOverlay",
+      "Microsoft.XboxGamingOverlay",
+      "Microsoft.XboxIdentityProvider",
+      "Microsoft.XboxSpeechToTextOverlay",
+      "Microsoft.MicrosoftStickyNotes",
+      "Microsoft.MSPaint",
+      "Microsoft.WindowsCamera",
+      "\\.NET",
+      "Microsoft.HEIFImageExtension",
+      "Microsoft.ScreenSketch",
+      "Microsoft.StorePurchaseApp",
+      "Microsoft.VP9VideoExtensions",
+      "Microsoft.WebMediaExtensions",
+      "Microsoft.WebpImageExtension",
+      "Microsoft.DesktopAppInstaller",
+      "WindSynthBerry",
+      "MIDIBerry",
+      "Slack",
+      "*Nvidia*",
+      "Microsoft.MixedReality.Portal"
+    ],
+    "policy_conflicts": [
+      "Microsoft.StorePurchaseApp",
+      "Microsoft.Xbox.TCUI",
+      "Microsoft.XboxApp",
+      "Microsoft.XboxGameOverlay",
+      "Microsoft.XboxGamingOverlay",
+      "Microsoft.XboxIdentityProvider",
+      "Microsoft.XboxSpeechToTextOverlay"
+    ],
+    "direct_services_changed": [
+      "InstallService",
+      "dmwappushservice",
+      "DiagTrack"
+    ],
+    "adopt": "concepts only; exact identifiers and policy re-evaluated; inventory only before homologation",
+    "risky_regex": true
+  },
+  "pack": {
+    "name": "Pack Lite Xerife Tech.exe",
+    "sha256": "1824761581076a7196ec120f411348235d84ba38c6ca22f0ebd6cea3413ac035",
+    "size_bytes": 5898794,
+    "container": "PE32 x86 with appended ZIP; strings indicate AutoPlay Media Studio / ZipArchive",
+    "pe_certificate_directory_present": false,
+    "verification": "no certificate directory, no runtime trust or malware verdict",
+    "entry_count": 15,
+    "total_uncompressed_declared_bytes": 8945540,
+    "entries": [
+      {
+        "name": "AutoPlay/Audio/Click1.ogg",
+        "uncompressed_bytes": 3872,
+        "compressed_bytes": 3078,
+        "encrypted": true,
+        "crc32": "ddc2a1aa",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Audio/High1.ogg",
+        "uncompressed_bytes": 3833,
+        "compressed_bytes": 3042,
+        "encrypted": true,
+        "crc32": "5977a033",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/autorun.cdd",
+        "uncompressed_bytes": 165419,
+        "compressed_bytes": 165448,
+        "encrypted": true,
+        "crc32": "4363da09",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Buttons/10_1339.Btn",
+        "uncompressed_bytes": 10484,
+        "compressed_bytes": 9903,
+        "encrypted": true,
+        "crc32": "c6283244",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Buttons/Ileri-.Btn",
+        "uncompressed_bytes": 4410,
+        "compressed_bytes": 4000,
+        "encrypted": true,
+        "crc32": "fe93d5a5",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Docs/CompactOS.cmd",
+        "uncompressed_bytes": 56,
+        "compressed_bytes": 60,
+        "encrypted": true,
+        "crc32": "6a2e1533",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Docs/win.bat",
+        "uncompressed_bytes": 6703,
+        "compressed_bytes": 1281,
+        "encrypted": true,
+        "crc32": "b5ae5b12",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Docs/Win10.ps1",
+        "uncompressed_bytes": 1985,
+        "compressed_bytes": 856,
+        "encrypted": true,
+        "crc32": "336f350a",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Docs/Win10.psm1",
+        "uncompressed_bytes": 245274,
+        "compressed_bytes": 31028,
+        "encrypted": true,
+        "crc32": "91f7ad2f",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Icons/Ordinateur-Portable.ico",
+        "uncompressed_bytes": 230771,
+        "compressed_bytes": 150354,
+        "encrypted": true,
+        "crc32": "b88998cb",
+        "readable": false
+      },
+      {
+        "name": "AutoPlay/Images/untitled_by_devilhydra_deme0ob.jpg",
+        "uncompressed_bytes": 1138954,
+        "compressed_bytes": 1117475,
+        "encrypted": true,
+        "crc32": "1da2a760",
+        "readable": false
+      },
+      {
+        "name": "autorun.exe",
+        "uncompressed_bytes": 6561792,
+        "compressed_bytes": 3461200,
+        "encrypted": true,
+        "crc32": "fd5cc02d",
+        "readable": false
+      },
+      {
+        "name": "lua5.1.dll",
+        "uncompressed_bytes": 329952,
+        "compressed_bytes": 182914,
+        "encrypted": true,
+        "crc32": "643cf3ab",
+        "readable": false
+      },
+      {
+        "name": "lua51.dll",
+        "uncompressed_bytes": 11264,
+        "compressed_bytes": 3894,
+        "encrypted": true,
+        "crc32": "47454b7c",
+        "readable": false
+      },
+      {
+        "name": "Ordinateur-Portable.ico",
+        "uncompressed_bytes": 230771,
+        "compressed_bytes": 150354,
+        "encrypted": true,
+        "crc32": "b88998cb",
+        "readable": false
+      }
+    ],
+    "text_candidate_reads": {
+      "AutoPlay/Docs/win.bat": "BLOCKED_PASSWORD_REQUIRED",
+      "AutoPlay/Docs/Win10.ps1": "BLOCKED_PASSWORD_REQUIRED",
+      "AutoPlay/Docs/Win10.psm1": "BLOCKED_PASSWORD_REQUIRED",
+      "AutoPlay/Docs/CompactOS.cmd": "BLOCKED_PASSWORD_REQUIRED"
+    },
+    "usable_as_runtime": false,
+    "extraction": "BLOCKED; all entries encrypted; request lawful password or plaintext source; do not run SFX or attempt password recovery"
+  }
+}

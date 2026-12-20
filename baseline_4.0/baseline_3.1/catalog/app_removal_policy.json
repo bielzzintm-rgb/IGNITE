@@ -1,0 +1,43 @@
+{
+  "default": "inventory_only",
+  "approved_targets": [],
+  "status": [
+    "removable",
+    "modify_only",
+    "protected",
+    "unknown",
+    "managed",
+    "not_installed",
+    "pending_restart",
+    "removed_verified",
+    "failed"
+  ],
+  "methods": [
+    "MSI official product code",
+    "validated Win32 registered interactive uninstall",
+    "WinGet exact identity supported",
+    "AppX/MSIX current user exact package identity"
+  ],
+  "edge": "only official removable capability on current build/edition/region; no override",
+  "never": [
+    "WebView2",
+    "shell components",
+    "forced Edge uninstall",
+    "region spoofing",
+    "registry ownership hacks",
+    "folder delete",
+    "wildcard AppX removal",
+    "generic script",
+    "erase uninstall key"
+  ],
+  "require": [
+    "identity",
+    "scope",
+    "dependency check",
+    "official capability",
+    "consent",
+    "recheck",
+    "exit code and post-inventory",
+    "R2 no guaranteed rollback"
+  ]
+}

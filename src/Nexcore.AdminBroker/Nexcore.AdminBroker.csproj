@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Nexcore.AdminBroker</RootNamespace>
+    <AssemblyName>Ignite.AdminBroker</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Nexcore.Core\Nexcore.Core.csproj" />
+    <ProjectReference Include="..\Nexcore.Recovery\Nexcore.Recovery.csproj" />
+    <ProjectReference Include="..\Nexcore.Windows\Nexcore.Windows.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,91 @@
+{
+  "version": 3,
+  "default": "preview_only",
+  "groups": [
+    {
+      "name": "Apps opcionais",
+      "scope": "usuário atual, provisionamento separado",
+      "risk": "R2",
+      "actions": [
+        "debloat.inventory",
+        "apps.uninstall.official"
+      ]
+    },
+    {
+      "name": "Recursos/capacidades",
+      "scope": "por edição, dependências",
+      "risk": "R1 condicionado",
+      "actions": [
+        "debloat.features.inspect",
+        "debloat.optional.feature"
+      ]
+    },
+    {
+      "name": "Inicialização",
+      "scope": "origem e escopo",
+      "risk": "R1 condicionado",
+      "actions": [
+        "startup.inspect",
+        "startup.thirdparty.preference"
+      ]
+    },
+    {
+      "name": "Tarefas agendadas",
+      "scope": "terceiros independentes",
+      "risk": "R1 condicionado",
+      "actions": [
+        "debloat.tasks.inspect",
+        "debloat.thirdparty.task"
+      ]
+    },
+    {
+      "name": "Serviços",
+      "scope": "inventário completo; nativos opcionais homologados + terceiros separados",
+      "risk": "R1 Manual / R2 Disabled condicionado",
+      "actions": [
+        "service.inspect",
+        "service.optional.native.manual",
+        "service.optional.native.disable",
+        "service.restore.selected",
+        "service.optional.thirdparty"
+      ]
+    },
+    {
+      "name": "Privacidade e sugestões",
+      "scope": "somente políticas suportadas",
+      "risk": "R0 inicial",
+      "actions": [
+        "privacy.inspect"
+      ]
+    },
+    {
+      "name": "Armazenamento",
+      "scope": "temporários elegíveis",
+      "risk": "R2",
+      "actions": [
+        "storage.preview",
+        "storage.temp.confirmed"
+      ]
+    }
+  ],
+  "presets": [
+    "Diagnóstico",
+    "Recomendado — serviços opcionais do Windows",
+    "Gaming",
+    "Personalizado"
+  ],
+  "rule": "presets only prefilter candidates; never authorize protected items or irreversible operations; explicit per item",
+  "selection": {
+    "default": "none",
+    "select_all": "only currently verified eligible within visible scope",
+    "preserve_manual_exclusions": true,
+    "requires_preview": true,
+    "risk_R2_individual_confirmation": true,
+    "invalidate_on_inventory_change": true,
+    "protected_or_unknown_never_eligible": true,
+    "identity": "service internal name + machine/build + configuration version",
+    "checkbox_binding": "two-way by stable ID, checked only if eligible",
+    "refresh": "retain explicit exclusions; stale selection invalidates preview, never autoapply",
+    "already_safe": "disabled or intended state -> no-op, never change Disabled to Manual by default"
+  }
+}

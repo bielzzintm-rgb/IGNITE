@@ -1,0 +1,2 @@
+# C# .NET 10 — Contracts31
+Reference code to integrate after build and review. Pure classifiers + optional read-only local process snapshot; no power writes, PnP adapter, uninstall, WUA, WPF or privileges. Run dotnet run --project reference/Contracts31/Contracts31.csproj -c Release on SDK 10. It runs 15 assertions. --observe-processes is optional, read-only; use only approved development/test environment. Reference code uncompiled in current Linux without SDK; do not mistake it for product.

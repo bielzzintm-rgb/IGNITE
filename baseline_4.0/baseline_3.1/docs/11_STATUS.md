@@ -1,0 +1,2 @@
+# Estado — IGNITE 3.1
+18/12/2026. Revisão do kit, não código final. Busca anterior encontrou kits, imagens e NEXCORE.exe, não solução C# do Antigravity; Linux sem SDK dotnet; conexão Windows de teste não confirmada. Não executar EXE desconhecido. C# de referência incluído, não compilado aqui. AC01–AC76 NOT_RUN; release BLOQUEADO sem fonte, SDK e evidências Windows/hardware. Referências e validação em validation/RESULTADO.md; roteiro de fechamento docs/33_RELEASE_CLOSURE.md.

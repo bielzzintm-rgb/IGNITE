@@ -1,0 +1,10 @@
+# IGNITE 5.1.0-dev — SHA-256 Integrity Manifest
+# Generated UTC: 2026-12-18T15:19:35.675794Z
+
+418de0f5c6810d2d333100d8d5e5afeea72f5478d3512bc475a85c471c332989  artifacts/installer/IGNITE_Setup_x64.exe
+2d5dc0a5a8d63d48157b020f4bb4d089313deb183772b2e8421647aa4d10e6e7  artifacts/IGNITE_v5.1.0-dev_Portable_win-x64.zip
+08518497b1b45c6bae79baf2d822a65cb79efafcdfddd1ec91d551e280b50a19  artifacts/publish/win-x64/IGNITE.exe
+9890375ae7af9645cd89cf792f39157c82306272bc302615ee31c827082127ce  artifacts/publish/win-x64/Ignite.AdminBroker.exe
+edb7536a1ad4475f6edf88bf07e5df924ca1e10363e6251e6065101a2d13a98d  reports/SBOM_5.1.cdx.json
+19f62b666272940e25e8deeeb0c13c65e6095dbcc76827925229daad7217a6bb  TRACEABILITY_5.1.csv
+210661fd0c2fc12e01843aa62192bb38722bb6e8d820ea1ef78025c666c9fb59  artifacts/IGNITE_v5.1.0-dev_ENTREGA_COMPLETA.zip

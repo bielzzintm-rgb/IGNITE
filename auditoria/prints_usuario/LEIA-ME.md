@@ -1,0 +1,1 @@
+Três imagens fornecidas pelo usuário como evidência prévia: Debloat com zero elegíveis, Ryzen 5 5500 3,60 GHz, valor SvcHostSplitThresholdInKB e tabela. Usar apenas análise/UX/reprodução de problema; não copiar UI concorrente, não tratar número do print como telemetria ou benchmark atual. Ver docs/16–21.

@@ -1,0 +1,222 @@
+{
+  "version": "5.5-spec",
+  "primary": [
+    {
+      "title": "Início",
+      "modules": [
+        "F01"
+      ]
+    },
+    {
+      "title": "CPU",
+      "modules": [
+        "F02",
+        "F20"
+      ]
+    },
+    {
+      "title": "Desempenho",
+      "modules": [
+        "F03",
+        "F04",
+        "F05",
+        "F21",
+        "F24"
+      ]
+    },
+    {
+      "title": "Gaming",
+      "modules": [
+        "F13",
+        "F14",
+        "F15",
+        "F22",
+        "F32"
+      ]
+    },
+    {
+      "title": "Rede",
+      "modules": [
+        "F31"
+      ]
+    },
+    {
+      "title": "Debloat",
+      "modules": [
+        "F06",
+        "F07",
+        "F08",
+        "F11"
+      ]
+    },
+    {
+      "title": "Aplicativos",
+      "modules": [
+        "F12"
+      ]
+    },
+    {
+      "title": "Drivers",
+      "modules": [
+        "F19"
+      ]
+    },
+    {
+      "title": "Sistema",
+      "modules": [
+        "F09",
+        "F10",
+        "F16"
+      ]
+    },
+    {
+      "title": "Saúde do PC",
+      "modules": [
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30"
+      ]
+    },
+    {
+      "title": "Recuperação",
+      "modules": [
+        "F17"
+      ]
+    }
+  ],
+  "footer": {
+    "title": "Configurações",
+    "modules": [
+      "F18",
+      "F23",
+      "F25"
+    ]
+  },
+  "gaming_children": [
+    "Jogos",
+    "Perfis",
+    "FPS/HUD",
+    "Carga simultânea",
+    "Latência e rede",
+    "Benchmark"
+  ],
+  "advanced_default": "collapsed",
+  "quick_actions": [
+    "Otimizar agora",
+    "Abrir CPU",
+    "Debloat seletivo",
+    "Verificar drivers",
+    "Analisar processos",
+    "Limpeza",
+    "Desinstalar apps",
+    "Gaming + live",
+    "Recuperação",
+    "Analisar saúde",
+    "Analisar rede",
+    "Biblioteca de jogos"
+  ],
+  "cpu_children": [
+    "Visão geral CPU",
+    "Estacionamento",
+    "Energia",
+    "Boost e tuning"
+  ],
+  "drivers_children": [
+    "Visão geral",
+    "Fontes",
+    "Ausentes",
+    "Atualizações",
+    "Problemas",
+    "Histórico"
+  ],
+  "dashboard_excludes": [
+    "core parking map",
+    "core parking controls",
+    "energy controls",
+    "tuning controls"
+  ],
+  "regions": [
+    {
+      "title": "Visão geral",
+      "areas": [
+        "Início"
+      ]
+    },
+    {
+      "title": "Performance",
+      "areas": [
+        "CPU",
+        "Desempenho",
+        "Gaming",
+        "Rede"
+      ]
+    },
+    {
+      "title": "Manutenção",
+      "areas": [
+        "Debloat",
+        "Aplicativos",
+        "Drivers",
+        "Sistema",
+        "Saúde do PC",
+        "Recuperação"
+      ]
+    }
+  ],
+  "performance_children": [
+    "Monitoramento",
+    "GPU",
+    "Memória",
+    "Processos",
+    "Diagnóstico avançado"
+  ],
+  "settings_children": [
+    "Aparência",
+    "Segundo plano",
+    "Atualizações"
+  ],
+  "header": [
+    "CPU",
+    "GPU",
+    "RAM",
+    "Disco ativo",
+    "Processos"
+  ],
+  "icons": {
+    "Início": "house",
+    "CPU": "cpu",
+    "Desempenho": "chart-no-axes-combined",
+    "Gaming": "gamepad-2",
+    "Rede": "network",
+    "Debloat": "list-filter",
+    "Aplicativos": "layout-grid",
+    "Drivers": "hard-drive-download",
+    "Sistema": "sliders-horizontal",
+    "Saúde do PC": "shield-check",
+    "Recuperação": "history",
+    "Configurações": "settings"
+  },
+  "health_children": [
+    "Visão geral",
+    "Segurança",
+    "Reparação",
+    "Limpeza",
+    "Diagnóstico"
+  ],
+  "security_children": [
+    "Motores",
+    "Verificação",
+    "Detecções",
+    "Quarentena",
+    "Definições",
+    "Recuperação pós-infecção"
+  ],
+  "network_children": [
+    "Visão geral",
+    "DNS",
+    "Diagnóstico",
+    "Histórico"
+  ]
+}

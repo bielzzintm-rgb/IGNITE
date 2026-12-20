@@ -1,0 +1,174 @@
+{
+  "app_version": "6.0.0-dev",
+  "captured_utc": "2026-12-19T07:07:03.5217316\u002B00:00",
+  "os": {
+    "caption": "Microsoft Windows 11 Pro",
+    "edition": "Professional",
+    "build": 26300,
+    "display_version": "26H2",
+    "architecture": "X64",
+    "is_server": false,
+    "is_wine": false,
+    "is_vm": false,
+    "is_windows_sandbox": false,
+    "hvci_enabled": false,
+    "has_battery": false,
+    "is_on_battery": false,
+    "dpi_scale_percent": 100,
+    "monitor_count": 2,
+    "platform_tier": "Win11HomeProX64",
+    "write_allowed": true
+  },
+  "hardware": {
+    "cpu_name": "AMD Ryzen 5 2600 Six-Core Processor",
+    "physical_cores": 6,
+    "logical_processors": 12,
+    "processor_groups": 1,
+    "total_ram_gb": 23.95,
+    "gpu_count": 1,
+    "gpu_names": [
+      "AMD Radeon RX 6650 XT"
+    ],
+    "cpu_usage_valid": true,
+    "ram_usage_valid": true,
+    "thermal_sensor_available": true
+  },
+  "subsystems": {
+    "pnp_devices_offline": 217,
+    "missing_drivers_code28": 0,
+    "independent_driver_wua_invocations": 0,
+    "scm_services_total": 296,
+    "scm_services_protected": 55,
+    "scm_services_already_adjusted": 28,
+    "power_schemes_count": 5,
+    "svchost_write_allowed": false,
+    "svchost_live_count": 43,
+    "hibernate_enabled": false,
+    "physical_disks_count": 2,
+    "volumes_count": 2,
+    "network_adapters_count": 43,
+    "security_probe_defender_state": "Ativo (adaptador opcional)",
+    "journal_healthy": true
+  },
+  "compatibility_matrix": {
+    "supported_count": 13,
+    "readonly_or_degraded_count": 1,
+    "blocked_or_unsupported_count": 0,
+    "degradation_notes": [],
+    "features": [
+      {
+        "id": "platform.os",
+        "module": "Sistema Operacional e Arquitetura",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": true,
+        "reason": "Microsoft Windows 11 Pro (Build 26300, X64, edi\u00E7\u00E3o Professional)."
+      },
+      {
+        "id": "security.hvci",
+        "module": "Seguran\u00E7a \u2022 Integridade de Mem\u00F3ria (HVCI)",
+        "status": "Supported",
+        "label": "Compat\u00EDvel (driver-free)",
+        "can_mutate": false,
+        "reason": "Opera\u00E7\u00E3o 100% em user-mode sem drivers de kernel; compat\u00EDvel com HVCI ativado a qualquer momento."
+      },
+      {
+        "id": "telemetry.sensors",
+        "module": "Monitoramento \u2022 Sensores de Hardware",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": false,
+        "reason": "Telemetria oficial user-mode ativa (CPU, GPU, RAM, Disco f\u00EDsico PDH e sensores suportados)."
+      },
+      {
+        "id": "cpu.topology",
+        "module": "CPU \u2022 Topologia e N\u00FAcleos",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": false,
+        "reason": "CPU AMD (6 f\u00EDsicos / 12 l\u00F3gicos, 1 grupo(s))."
+      },
+      {
+        "id": "cpu.parking",
+        "module": "CPU \u2022 Estacionamento de n\u00FAcleos",
+        "status": "Supported",
+        "label": "Suportado (Na tomada)",
+        "can_mutate": true,
+        "reason": "Pronto para pr\u00E9via e confirma\u00E7\u00E3o com clone seguro do plano e revers\u00E3o CAS."
+      },
+      {
+        "id": "cpu.boost",
+        "module": "CPU \u2022 Boost de f\u00E1brica (PowrProf)",
+        "status": "Supported",
+        "label": "Suportado (Na tomada)",
+        "can_mutate": true,
+        "reason": "Pronto para pr\u00E9via e confirma\u00E7\u00E3o com clone seguro do plano e revers\u00E3o CAS."
+      },
+      {
+        "id": "gpu.telemetry",
+        "module": "GPU \u2022 Telemetria e Sensores",
+        "status": "Supported",
+        "label": "Suportado (AMD)",
+        "can_mutate": false,
+        "reason": "1 adaptador(es) detectado(s) (AMD Radeon RX 6650 XT); leitura oficial user-mode sem driver de kernel."
+      },
+      {
+        "id": "storage.smart",
+        "module": "Armazenamento \u2022 Diagn\u00F3stico SSD/SMART",
+        "status": "Supported",
+        "label": "Suportado",
+        "can_mutate": false,
+        "reason": "Contadores nativos WMI de confiabilidade/SSD dispon\u00EDveis em modo somente leitura."
+      },
+      {
+        "id": "debloat.services",
+        "module": "Debloat \u2022 Servi\u00E7os Seletivos (SCM)",
+        "status": "Supported",
+        "label": "Suportado (com CAS)",
+        "can_mutate": true,
+        "reason": "An\u00E1lise completa via SCM com prote\u00E7\u00E3o de servi\u00E7os cr\u00EDticos, bloqueio de Disabled\u2192Manual e revers\u00E3o CAS."
+      },
+      {
+        "id": "drivers.independent",
+        "module": "Drivers \u2022 Cat\u00E1logo Independente (0-WUA)",
+        "status": "Supported",
+        "label": "Invent\u00E1rio offline \u002B Importa\u00E7\u00E3o INF/CAT",
+        "can_mutate": true,
+        "reason": "Invent\u00E1rio PnP offline independente do Windows Update; importa\u00E7\u00E3o local valida cat\u00E1logo assinado (WTD_CHOICE_CATALOG)."
+      },
+      {
+        "id": "system.hibernate",
+        "module": "Sistema \u2022 Hiberna\u00E7\u00E3o (R2 opcional)",
+        "status": "Supported",
+        "label": "Opcional R2 (revers\u00EDvel)",
+        "can_mutate": true,
+        "reason": "Desktop em tomada: diagn\u00F3stico dispon\u00EDvel e altera\u00E7\u00E3o R2 mediante consentimento expl\u00EDcito e snapshot CAS."
+      },
+      {
+        "id": "system.svchost",
+        "module": "Sistema \u2022 Agrupamento de servi\u00E7os (svchost)",
+        "status": "ReadOnlyOnly",
+        "label": "Somente leitura",
+        "can_mutate": false,
+        "reason": "Diagn\u00F3stico somente leitura por pol\u00EDtica de seguran\u00E7a (AC235\u2013AC236); escrita desabilitada em produ\u00E7\u00E3o."
+      },
+      {
+        "id": "gaming.etw_hud",
+        "module": "Gaming \u2022 FPS/Frametime e HUD Externo",
+        "status": "Supported",
+        "label": "Suportado (ETW sem inje\u00E7\u00E3o)",
+        "can_mutate": false,
+        "reason": "Captura externa ETW DXGI/D3D9 e PresentMon sem inje\u00E7\u00E3o em jogos ou anti-cheat."
+      },
+      {
+        "id": "ui.dpi_viewport",
+        "module": "Interface \u2022 DPI e Multi-monitor",
+        "status": "Supported",
+        "label": "100% DPI \u2022 2 monitor(es)",
+        "can_mutate": false,
+        "reason": "Layout WPF Per-Monitor DPI com sidebar responsiva (222/68 DIP) e m\u00EDnimo 800\u00D7600."
+      }
+    ]
+  },
+  "all_probes_succeeded": true
+}

@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "source_allowlist": [
+    "Windows Update via WUA respecting enterprise policy",
+    "official OEM/vendor support links (manual handoff)"
+  ],
+  "default": "read_only",
+  "approved_install_actions": [],
+  "match": [
+    "present PnP instance",
+    "hardware/compatible ID",
+    "OS architecture and build",
+    "package ranking by Windows",
+    "policy",
+    "signature validated by OS",
+    "OEM specificity and exact offer identity"
+  ],
+  "prohibited": [
+    "unsigned packages",
+    "arbitrary URLs",
+    "driver store delete",
+    "force install",
+    "bulk unattended update",
+    "firmware/BIOS",
+    "security bypass",
+    "install while game or stream running"
+  ],
+  "status": [
+    "not_scanned",
+    "detected",
+    "offer_available",
+    "no_offer_from_current_source",
+    "ambiguous",
+    "managed",
+    "blocked",
+    "offline",
+    "install_pending",
+    "restart_required",
+    "verified",
+    "failed",
+    "manual_recovery",
+    "missing_driver",
+    "not_configured",
+    "device_problem",
+    "not_present",
+    "unknown",
+    "missing_with_offer",
+    "missing_no_offer",
+    "missing_offer_unknown"
+  ],
+  "missing_detection": {
+    "present_device_required": true,
+    "status_valid_required": true,
+    "dn_has_problem_required": true,
+    "code_28": "missing_driver",
+    "code_1": "not_configured",
+    "other_problem": "device_problem",
+    "unknown": "unknown",
+    "absent_device": "not_present",
+    "offline_detection": true,
+    "offer_source_separate": true
+  }
+}

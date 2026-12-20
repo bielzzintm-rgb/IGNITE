@@ -1,0 +1,5 @@
+﻿bf7ecac353db33375386483b45c1afd15cea3d74d640f4ebcf5e89f9c3b724e0  artifacts\publish\win-x64\IGNITE.exe
+1a05ac90ba424c0c92f5c3b9fed4d588e420c29154df7bd472687a475b87ff8f  artifacts\publish\win-x64\Ignite.AdminBroker.exe
+d4970162a1bde846240ae8cf2f45ba4cf9943403c3caa0794bfc9ef3f6a55352  artifacts\installer\IGNITE_Setup_x64.exe
+4125dc9ac0e5238626f5c2da9600ab569dd340088b7d295ae3bb952aebe22b5c  artifacts\IGNITE_v4.0.0-dev_Portable_win-x64.zip
+ea8834d7ffecbb400d69d035b9eb70786d55928188b72ec1b3ce22432d39074f  artifacts\IGNITE_v4.0.0-dev_ENTREGA_COMPLETA.zip
