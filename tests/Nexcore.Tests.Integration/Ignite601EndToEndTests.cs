@@ -324,6 +324,75 @@ public sealed class Ignite601EndToEndTests
         }
     }
 
+    [Fact]
+    public void V603_UserPrivacyHkcu_AppliesReadsBack_RestoresViaCas_AndRespectsExternalDrift()
+    {
+        string tempDb = Path.Combine(Path.GetTempPath(), $"ignite603_priv_{Guid.NewGuid():N}.db");
+        string sandboxRoot = $@"Software\IGNITE\TestSandbox\Privacy603_{Guid.NewGuid():N}";
+        try
+        {
+            using var journal = new RecoveryJournalStore(tempDb);
+            var svc = new PrivacyAndRegistryService();
+
+            // Seed one pre-existing DWORD=1 value (AdvertisingInfo) while leaving BingSearchEnabled absent
+            using (var seedKey = Microsoft.Win32.Registry.CurrentUser.CreateSubKey($@"{sandboxRoot}\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo", true))
+            {
+                seedKey.SetValue("Enabled", 1, Microsoft.Win32.RegistryValueKind.DWord);
+            }
+
+            // 1. Without consent -> blocked fail-closed
+            var noConsent = svc.ApplyUserPrivacyTogglesVerified(journal, ["privacy.advertising_id"], explicitUserConfirmed: false, sandboxRootPrefix: sandboxRoot);
+            Assert.False(noConsent.Succeeded);
+            Assert.Equal(0, noConsent.AppliedAndVerifiedCount);
+
+            // 2. Unknown toggle ID -> rejected fail-closed
+            var badId = svc.ApplyUserPrivacyTogglesVerified(journal, ["privacy.hklm_forbidden"], explicitUserConfirmed: true, sandboxRootPrefix: sandboxRoot);
+            Assert.False(badId.Succeeded);
+            Assert.Equal(1, badId.FailedCount);
+
+            // 3. Apply all 10 curated HKCU privacy/ads/Bing/Copilot toggles cleanly
+            var allIds = PrivacyAndRegistryService.SafeUserPrivacyToggles.Select(s => s.Id).ToList();
+            var applied = svc.ApplyUserPrivacyTogglesVerified(journal, allIds, explicitUserConfirmed: true, sandboxRootPrefix: sandboxRoot);
+            Assert.True(applied.Succeeded);
+            Assert.Equal(10, applied.AppliedAndVerifiedCount);
+            Assert.Equal(0, applied.FailedCount);
+
+            var postInspect = svc.InspectUserPrivacyToggles(sandboxRoot);
+            Assert.All(postInspect, s => Assert.True(s.IsAlreadyOptimized));
+
+            // 4. Simulate manual external drift on ShowCopilotButton (user turned it back to 1 outside IGNITE)
+            using (var driftKey = Microsoft.Win32.Registry.CurrentUser.CreateSubKey($@"{sandboxRoot}\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced", true))
+            {
+                driftKey.SetValue("ShowCopilotButton", 1, Microsoft.Win32.RegistryValueKind.DWord);
+            }
+
+            // 5. Compare-and-Swap restore: restores 9 untouched values (AdvertisingInfo->1, BingSearch->deleted) and preserves the 1 drifted value!
+            var restored = svc.RestoreUserPrivacyTogglesCas(journal, explicitUserConfirmed: true, sandboxRootPrefix: sandboxRoot);
+            Assert.True(restored.Succeeded);
+            Assert.Equal(9, restored.RestoredCount);
+            Assert.Equal(1, restored.SkippedDriftCount);
+            Assert.Equal(0, restored.FailedCount);
+
+            using (var advKey = Microsoft.Win32.Registry.CurrentUser.OpenSubKey($@"{sandboxRoot}\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo", false))
+            {
+                Assert.Equal(1, advKey?.GetValue("Enabled"));
+            }
+            using (var bingKey = Microsoft.Win32.Registry.CurrentUser.OpenSubKey($@"{sandboxRoot}\Software\Microsoft\Windows\CurrentVersion\Search", false))
+            {
+                Assert.Null(bingKey?.GetValue("BingSearchEnabled"));
+            }
+            using (var copKey = Microsoft.Win32.Registry.CurrentUser.OpenSubKey($@"{sandboxRoot}\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced", false))
+            {
+                Assert.Equal(1, copKey?.GetValue("ShowCopilotButton")); // External manual change respected!
+            }
+        }
+        finally
+        {
+            try { Microsoft.Win32.Registry.CurrentUser.DeleteSubKeyTree(sandboxRoot, throwOnMissingSubKey: false); } catch { }
+            try { if (File.Exists(tempDb)) File.Delete(tempDb); } catch { }
+        }
+    }
+
     private sealed class SyncProgress(Action<GuidedStepProgress> cb) : IProgress<GuidedStepProgress>
     {
         public void Report(GuidedStepProgress value) => cb(value);

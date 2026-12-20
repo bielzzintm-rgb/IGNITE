@@ -330,9 +330,9 @@
                                 <Ellipse Width="7" Height="7" Fill="{DynamicResource SuccessBrush}" Margin="0,0,6,0" VerticalAlignment="Center" />
                                 <TextBlock Text="{Binding AgentStatusBadgeText}" FontSize="11" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Center" />
                             </StackPanel>
-                            <TextBlock Text="IGNITE  /  v6.0.2" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" Margin="10,4,0,2"
+                            <TextBlock Text="IGNITE  /  v6.0.3" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" Margin="10,4,0,2"
                                        Visibility="{Binding IsExpandedSidebar, Converter={StaticResource BoolToVis}}" />
-                            <TextBlock Text="v6.0.2" FontSize="10.5" Foreground="{DynamicResource MutedTextBrush}" HorizontalAlignment="Center" Margin="0,6,0,2"
+                            <TextBlock Text="v6.0.3" FontSize="10.5" Foreground="{DynamicResource MutedTextBrush}" HorizontalAlignment="Center" Margin="0,6,0,2"
                                        Visibility="{Binding IsCompactSidebar, Converter={StaticResource BoolToVis}}" />
                         </StackPanel>
 
@@ -822,7 +822,7 @@
                                             Style="{StaticResource PrimaryButtonStyle}" Height="40" Padding="18,0" VerticalAlignment="Center" Margin="14,0,0,0" />
                                     <StackPanel VerticalAlignment="Center">
                                         <TextBlock Text="Pré-debloat Recomendado em 1 clique" FontFamily="{StaticResource DisplayFont}" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" />
-                                        <TextBlock Text="Marca automaticamente apenas serviços opcionais sem uso, programas extras da inicialização e arquivos temporários antigos. Nunca mexe no antivírus, Windows Update, rede, som ou seus arquivos pessoais — e só aplica depois da sua confirmação."
+                                        <TextBlock Text="Marca automaticamente serviços opcionais sem uso, redução de anúncios/telemetria opcional (Bing, sugestões e Copilot na barra), apps pré-instalados inúteis (Copilot, Clipchamp, Bing, Solitaire) e temporários antigos — sem mexer no antivírus, Windows Update, rede, som ou jogos, e só aplicando após sua confirmação."
                                                    FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" Margin="0,4,0,0" />
                                     </StackPanel>
                                 </DockPanel>
@@ -954,6 +954,7 @@
                             <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,0,14">
                                 <DockPanel>
                                     <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                                        <Button Content="Restaurar privacidade" Command="{Binding RestoreUserPrivacyPreferencesCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
                                         <Button Content="Selecionar todos elegíveis" Command="{Binding SelectAllEligibleDebloatCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
                                         <Button Content="Limpar seleção" Command="{Binding ClearDebloatSelectionCommand}" Style="{StaticResource SecondaryButtonStyle}" />
                                     </StackPanel>

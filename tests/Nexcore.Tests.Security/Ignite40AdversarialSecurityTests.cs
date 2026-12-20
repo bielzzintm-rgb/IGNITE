@@ -183,7 +183,7 @@ public sealed class Ignite40AdversarialSecurityTests
                 stagingRoot: stagingDir, allowLoopbackHttpForTesting: true);
 
             var validManifest = new UpdateManifestV1(
-                1, "6.1.0", 7, "stable", "win-x64", 19045,
+                1, "6.1.0", 8, "stable", "win-x64", 19045,
                 "2026-12-01T00:00:00Z", "2027-01-01T00:00:00Z",
                 "IGNITE_Setup_x64.exe", $"{prefix}IGNITE_Setup_x64.exe",
                 fakeInstallerBytes.Length, exactSha, "CN=IGNITE");

@@ -478,7 +478,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             : $"Diretório de dados IGNITE ativo em {BrandMigrationService.GetIgniteDataDirectory()}.";
 
         string elevLabel = inv.IsElevated ? "Administrador" : "Usuário padrão";
-        FooterStatusText = $"Nenhuma alteração acontece sem sua confirmação.  •  IGNITE v6.0.2  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
+        FooterStatusText = $"Nenhuma alteração acontece sem sua confirmação.  •  IGNITE v6.0.3  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
         RefreshAdvancedCapabilitySummary();
     }
 
@@ -1299,7 +1299,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             : string.Join("\n", preview.SelectedItems.Take(20).Select(i => $"• {i.DisplayName} ({i.GroupName})"));
 
         string body =
-            $"Itens prontos para revisão: {preview.SelectedItems.Count}\n" +
+            $"Itens prontos para aplicar: {preview.SelectedItems.Count}\n" +
             $"Itens que você desmarcou manualmente (preservados): {preview.ManuallyExcludedCount}\n\n" +
             $"O que será feito:\n{itemsList}";
 
@@ -1309,62 +1309,151 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             return;
         }
 
+        bool hasApps = preview.SelectedItems.Any(i => i.Id.StartsWith("app:", StringComparison.OrdinalIgnoreCase));
+        bool hasPrivacy = preview.SelectedItems.Any(i => i.Id.StartsWith("privacy.hkcu:", StringComparison.OrdinalIgnoreCase));
+        string notes =
+            (hasPrivacy ? "\n• Ajustes de privacidade, anúncios, Bing e botão do Copilot salvam cópia automática e podem ser desfeitos em 1 clique em 'Restaurar privacidade'." : "") +
+            (hasApps ? "\n• Aplicativos opcionais marcados (como Copilot, Clipchamp, Bing ou Solitaire) serão removidos pelo desinstalador oficial do Windows e podem ser reinstalados pela Microsoft Store." : "") +
+            "\n• Programas de inicialização selecionados podem ser reativados em 1 clique e seus arquivos pessoais nunca são tocados.";
+
         OpenConfirmModal(
-            "Confirmar limpeza e ajustes",
+            "Confirmar limpeza, privacidade e remoção de apps",
             preview.R2Count > 0 ? "Requer sua confirmação" : "Alteração reversível",
-            body + "\n\n• Programas de inicialização selecionados serão desativados com opção de reativar em 1 clique.\n• Arquivos temporários selecionados serão apagados com segurança (seus arquivos pessoais nunca são tocados).",
+            body + "\n" + notes,
             $"Confirmar e aplicar ({preview.SelectedItems.Count})",
             async () =>
             {
+                int privacyApplied = 0;
+                int appsRemoved = 0;
                 int startupApplied = 0;
                 int tempDeleted = 0;
                 long reclaimedBytes = 0;
-                int delegated = 0;
+                int skipped = 0;
 
-                await Task.Run(() =>
-                {
-                    foreach (var item in preview.SelectedItems)
+                await _orchestrator.RunAsync(
+                    "debloat.checklist.apply",
+                    $"Aplicar {preview.SelectedItems.Count} item(ns) de Debloat e privacidade",
+                    "debloat_checklist_apply",
+                    isHeavyOperation: true,
+                    canCancelSafely: true,
+                    async ctx =>
                     {
-                        if (item.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase))
+                        var privacyIds = preview.SelectedItems
+                            .Where(i => i.Id.StartsWith("privacy.hkcu:", StringComparison.OrdinalIgnoreCase))
+                            .Select(i => i.Id["privacy.hkcu:".Length..])
+                            .ToList();
+
+                        if (privacyIds.Count > 0)
                         {
-                            var st = _cachedStartup.FirstOrDefault(s =>
-                                string.Equals(s.Name, item.DisplayName, StringComparison.OrdinalIgnoreCase) &&
-                                s.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase) &&
-                                !s.IsProtected);
-                            if (st is not null)
+                            ctx.Report(OperationStage.Executing, $"Aplicando {privacyIds.Count} ajuste(s) reversível(is) de privacidade e anúncios…", 20, 0, preview.SelectedItems.Count, 0);
+                            var pRes = _privacyRegistry.ApplyUserPrivacyTogglesVerified(_journal, privacyIds, explicitUserConfirmed: true);
+                            privacyApplied = pRes.AppliedAndVerifiedCount;
+                        }
+
+                        int idx = privacyIds.Count;
+                        foreach (var item in preview.SelectedItems)
+                        {
+                            if (item.Id.StartsWith("privacy.hkcu:", StringComparison.OrdinalIgnoreCase))
+                                continue;
+
+                            ctx.CancellationToken.ThrowIfCancellationRequested();
+                            idx++;
+                            ctx.Report(OperationStage.Executing, $"Processando: {item.DisplayName}…",
+                                Math.Min(95.0, 100.0 * idx / Math.Max(1, preview.SelectedItems.Count)),
+                                idx, preview.SelectedItems.Count, privacyApplied + appsRemoved + startupApplied + (tempDeleted > 0 ? 1 : 0));
+
+                            if (item.Id.StartsWith("app:", StringComparison.OrdinalIgnoreCase))
                             {
-                                var outcome = _actionExecutor.ExecuteStartupToggle(st.Name, enable: false, explicitUserConfirmed: true);
-                                if (outcome.Executed) startupApplied++;
+                                string appKey = item.Id["app:".Length..];
+                                var appTarget = _cachedApps.FirstOrDefault(a =>
+                                    string.Equals(a.IdentityKey, appKey, StringComparison.OrdinalIgnoreCase)
+                                    && !a.IsProtected
+                                    && a.RemovalState == AppRemovalState.Removable);
+                                if (appTarget is not null)
+                                {
+                                    var appRes = await _apps.ExecuteOfficialUninstallAsync(appTarget, explicitUserConfirmed: true, ctx.CancellationToken).ConfigureAwait(false);
+                                    if (appRes.Succeeded && appRes.VerifiedRemoved) appsRemoved++;
+                                    else skipped++;
+                                    continue;
+                                }
+                            }
+                            else if (item.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase))
+                            {
+                                var st = _cachedStartup.FirstOrDefault(s =>
+                                    string.Equals(s.Name, item.DisplayName, StringComparison.OrdinalIgnoreCase) &&
+                                    s.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase) &&
+                                    !s.IsProtected);
+                                if (st is not null)
+                                {
+                                    var outcome = _actionExecutor.ExecuteStartupToggle(st.Name, enable: false, explicitUserConfirmed: true);
+                                    if (outcome.Executed) startupApplied++;
+                                    else skipped++;
+                                    continue;
+                                }
+                            }
+                            else if (item.Id.Equals("storage:temp.eligible", StringComparison.OrdinalIgnoreCase) && _cachedTempScan is not null)
+                            {
+                                var eligibleFiles = _cachedTempScan.Items.Where(f => f.IsEligible && !f.IsReparsePoint).ToList();
+                                string[] allowedRoots =
+                                [
+                                    Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "IGNITE", "temp"),
+                                    Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "NEXCORE", "temp"),
+                                    Path.GetTempPath()
+                                ];
+                                var delOutcome = _storageCleanup.DeleteConfirmedFiles(eligibleFiles, allowedRoots);
+                                tempDeleted += delOutcome.DeletedCount;
+                                reclaimedBytes += delOutcome.ReclaimedBytes;
                                 continue;
                             }
+                            skipped++;
                         }
-                        else if (item.Id.Equals("storage:temp.eligible", StringComparison.OrdinalIgnoreCase) && _cachedTempScan is not null)
-                        {
-                            var eligibleFiles = _cachedTempScan.Items.Where(f => f.IsEligible && !f.IsReparsePoint).ToList();
-                            string[] allowedRoots =
-                            [
-                                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "IGNITE", "temp"),
-                                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "NEXCORE", "temp"),
-                                Path.GetTempPath()
-                            ];
-                            var delOutcome = _storageCleanup.DeleteConfirmedFiles(eligibleFiles, allowedRoots);
-                            tempDeleted += delOutcome.DeletedCount;
-                            reclaimedBytes += delOutcome.ReclaimedBytes;
-                            continue;
-                        }
-                        delegated++;
-                    }
-                    _cachedStartup = _startup.GetStartupItems();
-                    _cachedTempScan = _storageCleanup.ScanEligibleTempFiles();
+
+                        ctx.Report(OperationStage.Verifying, "Conferindo alterações no Windows…", 95, preview.SelectedItems.Count, preview.SelectedItems.Count, privacyApplied + appsRemoved + startupApplied);
+                        _cachedUserPrivacyToggles = _privacyRegistry.InspectUserPrivacyToggles();
+                        _cachedApps = _apps.GetInstalledApplications();
+                        _cachedStartup = _startup.GetStartupItems();
+                        _cachedTempScan = _storageCleanup.ScanEligibleTempFiles();
+
+                        double mb = reclaimedBytes / (1024.0 * 1024.0);
+                        string doneMsg = $"Concluído: {privacyApplied} privacidade/anúncios, {appsRemoved} app(s) removido(s), {startupApplied} inicialização(ões) e {tempDeleted} temporário(s) ({mb:F1} MB livres).";
+                        return new OperationRunOutcome(ctx.OperationId, ctx.ActionId, OperationStage.Completed, doneMsg,
+                            preview.SelectedItems.Count, privacyApplied + appsRemoved + startupApplied + (tempDeleted > 0 ? 1 : 0),
+                            preview.SelectedItems.Count, TimeSpan.Zero, TimeSpan.Zero);
+                    });
+
+                await InvokeUiSafeAsync(() =>
+                {
+                    _debloatSelectedIds.Clear();
+                    RebuildDebloatChecklistRows();
+                    RefreshActionLedger();
+                    double mb = reclaimedBytes / (1024.0 * 1024.0);
+                    ShowToast($"Debloat concluído: {privacyApplied} privacidade/anúncios, {appsRemoved} app(s) removido(s), {startupApplied} inicialização(ões) e {tempDeleted} temporário(s) ({mb:F1} MB livres).");
+                }).ConfigureAwait(false);
+            });
+    }
+
+    [RelayCommand]
+    private void RestoreUserPrivacyPreferences()
+    {
+        OpenConfirmModal(
+            "Restaurar preferências de privacidade e anúncios",
+            "Restauração segura",
+            "O IGNITE vai restaurar apenas as configurações de privacidade, anúncios, Bing e botão do Copilot alteradas anteriormente por aqui, respeitando qualquer mudança que você tenha feito manualmente no Windows.",
+            "Confirmar restauração",
+            async () =>
+            {
+                var outcome = await Task.Run(() =>
+                {
+                    var r = _privacyRegistry.RestoreUserPrivacyTogglesCas(_journal, explicitUserConfirmed: true);
+                    _cachedUserPrivacyToggles = _privacyRegistry.InspectUserPrivacyToggles();
+                    return r;
                 }).ConfigureAwait(false);
 
                 await InvokeUiSafeAsync(() =>
                 {
-                    _debloatSelectedIds.Remove("storage:temp.eligible");
                     RebuildDebloatChecklistRows();
                     RefreshActionLedger();
-                    double mb = reclaimedBytes / (1024.0 * 1024.0);
-                    ShowToast($"Limpeza concluída: {startupApplied} inicialização(ões) ajustada(s) e {tempDeleted} arquivo(s) temporário(s) removidos ({mb:F1} MB livres).");
+                    ShowToast(outcome.Summary);
                 }).ConfigureAwait(false);
             });
     }
@@ -1747,6 +1836,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
                         _cachedServices = _cachedServices.Count == 0 ? _services.GetServices() : _cachedServices;
                         _cachedTempScan ??= _storageCleanup.ScanEligibleTempFiles();
                         _cachedFeaturesTasks = _cachedFeaturesTasks.Count == 0 ? _debloat.InspectFeaturesAndTasksReadOnly() : _cachedFeaturesTasks;
+                        _cachedUserPrivacyToggles = _privacyRegistry.InspectUserPrivacyToggles();
                         if (_fullServicesSnapshot is null)
                             _fullServicesSnapshot = _optionalServices.InspectFullServicesInventory(_plainCatalog);
                         break;
@@ -1810,8 +1900,9 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
     private void RebuildDebloatChecklistRows()
     {
         var scan = _cachedTempScan ?? new TempScanSummary([], 0, 0, 0, 0, DateTimeOffset.UtcNow);
+        var privacyToggles = _cachedUserPrivacyToggles ?? _privacyRegistry.InspectUserPrivacyToggles();
         // Compute inventory fingerprint on FULL unfiltered inventory so switching presets preserves manual selections (AC68)
-        var allItems = _debloat.BuildChecklist(_cachedApps, _cachedStartup, _cachedServices, scan, _cachedFeaturesTasks, "Personalizado");
+        var allItems = _debloat.BuildChecklist(_cachedApps, _cachedStartup, _cachedServices, scan, _cachedFeaturesTasks, "Personalizado", privacyToggles);
         string newFingerprint = DebloatChecklistService.ComputeInventoryFingerprint(allItems);
 
         if (!string.IsNullOrEmpty(_debloatInventoryFingerprint) && _debloatInventoryFingerprint != newFingerprint)
@@ -1822,7 +1913,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
 
         var items = SelectedDebloatPreset == "Personalizado"
             ? allItems
-            : _debloat.BuildChecklist(_cachedApps, _cachedStartup, _cachedServices, scan, _cachedFeaturesTasks, SelectedDebloatPreset);
+            : _debloat.BuildChecklist(_cachedApps, _cachedStartup, _cachedServices, scan, _cachedFeaturesTasks, SelectedDebloatPreset, privacyToggles);
         _cachedDebloatItems = items;
 
         DebloatChecklistRows.Clear();

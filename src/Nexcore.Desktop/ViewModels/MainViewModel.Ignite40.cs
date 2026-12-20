@@ -110,7 +110,7 @@ public sealed partial class MainViewModel
     // F25 Atualizações in-app (GitHub Releases + ECDSA P-256 + Download Progress)
     [ObservableProperty] private bool _autoCheckAppUpdates;
     [ObservableProperty] private string _updaterChannelStatus = "Canal não configurado";
-    [ObservableProperty] private string _updaterBuildSummary = "IGNITE 6.0.2-dev • seq 6 • canal dev • win-x64";
+    [ObservableProperty] private string _updaterBuildSummary = "IGNITE 6.0.3-dev • seq 7 • canal dev • win-x64";
     [ObservableProperty] private string _updaterFeedUrlDisplay = "Endpoint GitHub Releases: aguardando configuração em config/update_channel.json";
     // L-06 fix: honest cryptographic algorithm description matching AppUpdaterService (RSA-PSS + ECDSA P-256/P-384 SHA-256)
     [ObservableProperty] private string _updaterDetailText = "Canal oficial de atualizações (feed_url) e chave pública pinada ainda não configurados neste build dev. Todas as verificações criptográficas (RSA-PSS / ECDSA SHA-256, SemVer, sequence, SHA-256, WinVerifyTrust com revogação e backup SQLite) estão implementadas e validadas.";

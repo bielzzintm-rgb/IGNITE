@@ -173,14 +173,14 @@ public partial class App : Application
         // Wire background agent tray & minimize-to-tray behavior (F23)
         if (!automatedMode)
         {
-            tray.Initialize("IGNITE 6.0.2 • Monitoramento ativo");
+            tray.Initialize("IGNITE 6.0.3 • Monitoramento ativo");
             tray.OpenRequested += (_, _) => Dispatcher.BeginInvoke(RestoreMainWindow);
             tray.ToggleHudRequested += (_, _) => Dispatcher.BeginInvoke(() => ToggleHudOverlay(vm));
             tray.TogglePauseRequested += (_, _) => Dispatcher.BeginInvoke(() =>
             {
                 vm.ToggleAgentPauseCommand.Execute(null);
                 tray.UpdateStatus(
-                    sessionAgent.IsPaused ? "IGNITE 6.0.2 • Pausado" : "IGNITE 6.0.2 • Monitoramento ativo",
+                    sessionAgent.IsPaused ? "IGNITE 6.0.3 • Pausado" : "IGNITE 6.0.3 • Monitoramento ativo",
                     sessionAgent.IsPaused, IsHudVisible);
             });
             tray.ExitRequested += (_, _) => Dispatcher.BeginInvoke(ExitApplicationCleanly);
@@ -326,7 +326,7 @@ public partial class App : Application
 
         vm.NotifyHudVisibilityChanged(_hudVisible);
         _serviceProvider?.GetService<SystemTrayService>()?.UpdateStatus(
-            vm.IsAgentPaused ? "IGNITE 6.0.2 • Pausado" : "IGNITE 6.0.2 • Monitoramento ativo",
+            vm.IsAgentPaused ? "IGNITE 6.0.3 • Pausado" : "IGNITE 6.0.3 • Monitoramento ativo",
             vm.IsAgentPaused, _hudVisible);
         return _hudVisible;
     }
@@ -460,7 +460,7 @@ public partial class App : Application
 
             var payload = new
             {
-                app_version = "6.0.2-dev",
+                app_version = "6.0.3-dev",
                 captured_utc = DateTimeOffset.UtcNow.ToString("O"),
                 os = new
                 {
@@ -746,7 +746,7 @@ public partial class App : Application
                 var payload = new
                 {
                     schema = "ignite.stress.optimize.100.v1",
-                    app_version = "6.0.2-dev",
+                    app_version = "6.0.3-dev",
                     started_utc = startedUtc,
                     finished_utc = DateTimeOffset.UtcNow,
                     machine_os = Environment.OSVersion.VersionString,

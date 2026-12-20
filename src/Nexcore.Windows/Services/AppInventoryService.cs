@@ -240,8 +240,12 @@ public sealed class AppInventoryService
                         || pkgName.Contains("WindowsStore", StringComparison.OrdinalIgnoreCase)
                         || pkgName.Contains("SecHealthUI", StringComparison.OrdinalIgnoreCase)
                         || pkgName.Contains("ShellExperience", StringComparison.OrdinalIgnoreCase)
+                        || pkgName.Contains("PeopleExperienceHost", StringComparison.OrdinalIgnoreCase)
                         || pkgName.Contains("XboxGameCallableUI", StringComparison.OrdinalIgnoreCase)
-                        || pkgName.Contains("XboxIdentityProvider", StringComparison.OrdinalIgnoreCase);
+                        || pkgName.Contains("XboxIdentityProvider", StringComparison.OrdinalIgnoreCase)
+                        || pkgName.StartsWith("Microsoft.UI.", StringComparison.OrdinalIgnoreCase)
+                        || pkgName.StartsWith("Microsoft.VCLibs", StringComparison.OrdinalIgnoreCase)
+                        || pkgName.StartsWith("Microsoft.NET.", StringComparison.OrdinalIgnoreCase);
 
                     if (!isConsumer && !isProtected) continue;
 
@@ -278,13 +282,28 @@ public sealed class AppInventoryService
 
     private static string FormatAppxFriendlyName(string packageName)
     {
-        if (packageName.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase)) return "Clipchamp (AppX)";
-        if (packageName.Contains("GamingApp", StringComparison.OrdinalIgnoreCase)) return "Xbox App (AppX)";
-        if (packageName.Contains("XboxGameOverlay", StringComparison.OrdinalIgnoreCase)) return "Xbox Game Bar (AppX)";
-        if (packageName.Contains("MicrosoftSolitaireCollection", StringComparison.OrdinalIgnoreCase)) return "Microsoft Solitaire Collection (AppX)";
-        if (packageName.Contains("Copilot", StringComparison.OrdinalIgnoreCase)) return "Microsoft Copilot (AppX)";
-        if (packageName.Contains("WindowsStore", StringComparison.OrdinalIgnoreCase)) return "Microsoft Store (AppX)";
-        if (packageName.Contains("SecHealthUI", StringComparison.OrdinalIgnoreCase)) return "Windows Security (AppX)";
+        if (packageName.Contains("Copilot", StringComparison.OrdinalIgnoreCase)) return "Microsoft Copilot";
+        if (packageName.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase)) return "Clipchamp (Editor de vídeo)";
+        if (packageName.Contains("BingNews", StringComparison.OrdinalIgnoreCase)) return "Microsoft Notícias (Bing News)";
+        if (packageName.Contains("BingWeather", StringComparison.OrdinalIgnoreCase)) return "Clima (Bing Weather)";
+        if (packageName.Contains("BingSearch", StringComparison.OrdinalIgnoreCase)) return "Pesquisa Web Bing";
+        if (packageName.Contains("BingFinance", StringComparison.OrdinalIgnoreCase)) return "Finanças (Bing)";
+        if (packageName.Contains("BingSports", StringComparison.OrdinalIgnoreCase)) return "Esportes (Bing)";
+        if (packageName.Contains("MicrosoftSolitaireCollection", StringComparison.OrdinalIgnoreCase)) return "Microsoft Solitaire (Paciência)";
+        if (packageName.Contains("549981C3F5F10", StringComparison.OrdinalIgnoreCase) || packageName.Contains("Cortana", StringComparison.OrdinalIgnoreCase)) return "Cortana (legado)";
+        if (packageName.Contains("Getstarted", StringComparison.OrdinalIgnoreCase)) return "Dicas do Windows (Microsoft Tips)";
+        if (packageName.Contains("WindowsFeedbackHub", StringComparison.OrdinalIgnoreCase)) return "Hub de Feedback Microsoft";
+        if (packageName.Contains("MicrosoftOfficeHub", StringComparison.OrdinalIgnoreCase)) return "Atalho Microsoft 365 (Office Hub)";
+        if (packageName.Contains("WindowsMaps", StringComparison.OrdinalIgnoreCase)) return "Mapas do Windows";
+        if (packageName.Contains("PowerAutomateDesktop", StringComparison.OrdinalIgnoreCase)) return "Power Automate Desktop";
+        if (packageName.Contains("QuickAssist", StringComparison.OrdinalIgnoreCase)) return "Assistência Rápida";
+        if (packageName.Contains("MixedReality", StringComparison.OrdinalIgnoreCase)) return "Portal de Realidade Mista";
+        if (packageName.Contains("3DBuilder", StringComparison.OrdinalIgnoreCase) || packageName.Contains("Microsoft3DViewer", StringComparison.OrdinalIgnoreCase)) return "Visualizador 3D Microsoft";
+        if (packageName.Contains("SkypeApp", StringComparison.OrdinalIgnoreCase)) return "Skype";
+        if (packageName.Contains("GamingApp", StringComparison.OrdinalIgnoreCase)) return "Xbox App";
+        if (packageName.Contains("XboxGameOverlay", StringComparison.OrdinalIgnoreCase)) return "Xbox Game Bar";
+        if (packageName.Contains("WindowsStore", StringComparison.OrdinalIgnoreCase)) return "Microsoft Store";
+        if (packageName.Contains("SecHealthUI", StringComparison.OrdinalIgnoreCase)) return "Segurança do Windows";
         return packageName;
     }
 
@@ -547,19 +566,72 @@ public sealed class AppInventoryService
         catch { return null; }
     }
 
+    /// <summary>
+    /// Curated safe consumer bloatware list based on Raphire Win11Debloat &amp; Chris Titus WinUtil:
+    /// removable via official user-scoped AppX/Win32 uninstaller, reinstallable via Microsoft Store,
+    /// NEVER touching WebView2, Store, Security, ShellExperience, or PeopleExperienceHost.
+    /// </summary>
+    public static bool IsSafeRecommendedBloatApp(InstalledAppInfo app)
+    {
+        if (app.IsProtected || app.RemovalState != AppRemovalState.Removable)
+            return false;
+        string key = $"{app.IdentityKey} {app.DisplayName}";
+        if (key.Contains("PeopleExperienceHost", StringComparison.OrdinalIgnoreCase))
+            return false;
+
+        return key.Contains("Copilot", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("BingNews", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("BingWeather", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("BingSearch", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("BingFinance", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("BingSports", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("Solitaire", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("549981C3F5F10", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("Cortana", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("Getstarted", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("WindowsFeedbackHub", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("MicrosoftOfficeHub", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("WindowsMaps", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("MixedReality", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("3DBuilder", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("Microsoft3DViewer", StringComparison.OrdinalIgnoreCase)
+            || key.Contains("SkypeApp", StringComparison.OrdinalIgnoreCase);
+    }
+
     private static bool IsOptionalConsumerApp(string name, string publisher)
     {
+        if (name.Contains("PeopleExperienceHost", StringComparison.OrdinalIgnoreCase))
+            return false;
         string combined = $"{name} {publisher}";
-        return combined.Contains("Xbox", StringComparison.OrdinalIgnoreCase)
+        return combined.Contains("Copilot", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("BingNews", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("BingWeather", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("BingSearch", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("BingFinance", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("BingSports", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Solitaire", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("549981C3F5F10", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Cortana", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Getstarted", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("WindowsFeedbackHub", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("MicrosoftOfficeHub", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("WindowsMaps", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("PowerAutomateDesktop", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("QuickAssist", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("MixedReality", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("3DBuilder", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Microsoft3DViewer", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("SkypeApp", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("OutlookForWindows", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Microsoft.Todos", StringComparison.OrdinalIgnoreCase)
+            || combined.Contains("Xbox", StringComparison.OrdinalIgnoreCase)
             || combined.Contains("GamingApp", StringComparison.OrdinalIgnoreCase)
             || combined.Contains("OneDrive", StringComparison.OrdinalIgnoreCase)
-            || combined.Contains("Copilot", StringComparison.OrdinalIgnoreCase)
-            || combined.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase)
             || combined.Contains("Spotify", StringComparison.OrdinalIgnoreCase)
             || combined.Contains("TikTok", StringComparison.OrdinalIgnoreCase)
-            || combined.Contains("Solitaire", StringComparison.OrdinalIgnoreCase)
             || combined.Contains("Teams", StringComparison.OrdinalIgnoreCase)
-            || combined.Contains("BingNews", StringComparison.OrdinalIgnoreCase)
-            || combined.Contains("BingWeather", StringComparison.OrdinalIgnoreCase);
+            || name.Equals("Microsoft.People", StringComparison.OrdinalIgnoreCase);
     }
 }

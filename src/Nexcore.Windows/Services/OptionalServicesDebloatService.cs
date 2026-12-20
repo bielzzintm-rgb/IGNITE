@@ -201,7 +201,31 @@ public sealed class OptionalServicesDebloatService
             "Pagamentos por aproximação NFC passam a iniciar apenas sob demanda.",
             "NFC e Pagamentos",
             "Auditoria segura de serviços opcionais do Windows",
-            "Evita inicialização automática em PCs sem leitor NFC.")
+            "Evita inicialização automática em PCs sem leitor NFC."),
+        new("TrkWks", "Rastreamento de links distribuídos em rede corporativa", ServiceDemandStart, "R1",
+            "Mantém atalhos de arquivos sincronizados entre servidores de empresas; em PCs domésticos pode ficar em Manual.",
+            "Atalhos locais continuam funcionando normalmente; inicia sob demanda se necessário.",
+            "Links distribuídos em rede corporativa",
+            "Referência WinUtil (serviços opcionais em Manual)",
+            "Reduz atividade em segundo plano no boot sem afetar arquivos ou jogos."),
+        new("lfsvc", "Serviço de geolocalização", ServiceDemandStart, "R1",
+            "Fornece localização aproximada para apps do Windows; seguro manter em Manual para iniciar só quando solicitado.",
+            "Inicia automaticamente sob demanda se você abrir um app que peça localização.",
+            "Geolocalização do Windows",
+            "Referência WinUtil (serviços opcionais em Manual)",
+            "Evita inicialização automática sem uso; totalmente reversível."),
+        new("WerSvc", "Relatórios de erro do Windows", ServiceDemandStart, "R1",
+            "Envia relatórios automáticos de falhas de programas para a Microsoft; seguro manter em Manual.",
+            "Relatórios de erro só iniciam quando acionados manualmente ou sob demanda.",
+            "Relatório de erros Microsoft",
+            "Referência WinUtil (serviços opcionais em Manual)",
+            "Reduz coleta automática de relatórios de erro em segundo plano."),
+        new("stisvc", "Aquisição de imagens (scanners)", ServiceDemandStart, "R1",
+            "Usado por scanners físicos antigos; seguro manter em Manual quando não há scanner ligado direto.",
+            "Scanners continuam funcionando sob demanda ao abrir o software de digitalização.",
+            "Scanners físicos",
+            "Referência WinUtil (serviços opcionais em Manual)",
+            "Evita manter serviço de scanner carregado sem equipamento conectado.")
     ];
 
     [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]

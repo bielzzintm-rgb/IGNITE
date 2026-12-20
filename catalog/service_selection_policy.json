@@ -35,7 +35,11 @@
     "SCardSvr",
     "ScDeviceEnum",
     "WpcMonSvc",
-    "workfolderssvc"
+    "workfolderssvc",
+    "TrkWks",
+    "lfsvc",
+    "WerSvc",
+    "stisvc"
   ],
   "restore": "CAS exact prior fields; no automatic start; separate runtime status",
   "criteria": "AC213–224"

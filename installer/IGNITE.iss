@@ -4,7 +4,7 @@
 ; Security: NEVER performs elevated recursive deletion of %LOCALAPPDATA%\IGNITE or the Quarantine Vault (AC144).
 
 #define MyAppName "IGNITE"
-#define MyAppVersion "6.0.2"
+#define MyAppVersion "6.0.3"
 #define MyAppPublisher "IGNITE Project (Dev Build — Unsigned)"
 #define MyAppExeName "IGNITE.exe"
 #define PublishDir "..\artifacts\publish\win-x64"
@@ -37,10 +37,10 @@ DisableProgramGroupPage=yes
 CloseApplications=yes
 RestartApplications=no
 SetupLogging=yes
-VersionInfoVersion=6.0.2.0
+VersionInfoVersion=6.0.3.0
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoProductName={#MyAppName}
-VersionInfoDescription=Instalador de desenvolvimento IGNITE 6.0.2 (x64, driver-free, Debloat 1-clique, FPS instantâneo, servidor de drivers independente)
+VersionInfoDescription=Instalador de desenvolvimento IGNITE 6.0.3 (x64, driver-free, Debloat completo com Copilot/anúncios/telemetria HKCU reversível)
 
 [Languages]
 Name: "brazilianportuguese"; MessagesFile: "compiler:Languages\BrazilianPortuguese.isl"
@@ -62,8 +62,8 @@ Type: filesandordirs; Name: "{app}\catalog"
 Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: none; ValueName: "IGNITE"; Flags: uninsdeletevalue
 
 [Icons]
-Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Comment: "IGNITE 6.0.2"
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon; Comment: "IGNITE 6.0.2"
+Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Comment: "IGNITE 6.0.3"
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon; Comment: "IGNITE 6.0.3"
 
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#StringChange(MyAppName, '&', '&&')}}"; Flags: nowait postinstall skipifsilent runasoriginaluser
@@ -74,7 +74,7 @@ begin
   Result := True;
   if not IsWin64 then
   begin
-    MsgBox('IGNITE 6.0.2 requer Windows 64 bits (x64).', mbCriticalError, MB_OK);
+    MsgBox('IGNITE 6.0.3 requer Windows 64 bits (x64).', mbCriticalError, MB_OK);
     Result := False;
   end;
 end;
@@ -83,7 +83,7 @@ procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 begin
   if (CurUninstallStep = usPostUninstall) and (not UninstallSilent) then
   begin
-    MsgBox('O IGNITE 6.0.2 foi desinstalado com sucesso.' + #13#10 +
+    MsgBox('O IGNITE 6.0.3 foi desinstalado com sucesso.' + #13#10 +
            'Por segurança (AC144), suas preferências locais, o histórico de recuperação e o Cofre de Quarentena em %LOCALAPPDATA%\IGNITE foram preservados e nunca são apagados silenciosamente.',
            mbInformation, MB_OK);
   end;

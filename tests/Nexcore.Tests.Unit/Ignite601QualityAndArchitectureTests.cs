@@ -225,7 +225,7 @@ public sealed class Ignite601QualityAndArchitectureTests
         {
             var defaultPolicy = ServiceSelectionPolicyCatalog.LoadFromCatalogOrFailClosed(repoRoot);
             Assert.True(defaultPolicy.LoadedFromCatalog);
-            Assert.Equal(14, defaultPolicy.DefaultWriteAllowlist.Count);
+            Assert.Equal(18, defaultPolicy.DefaultWriteAllowlist.Count);
             Assert.Equal(30, defaultPolicy.DiscoveryHints.Count);
 
             // Every centrally allowlisted service must be non-protected and in ConservativeAllowlist
@@ -323,6 +323,23 @@ public sealed class Ignite601QualityAndArchitectureTests
         var perf = NavigationRegistry.GetArea("performance");
         Assert.Contains("F07", perf.ScreenIds);
         Assert.Equal(11, NavigationRegistry.PrimaryAreas.Count);
+    }
+
+    [Fact]
+    public void V603_RecommendedBloatApps_IncludesCopilotClipchampBing_AndNeverMatchesProtectedShell()
+    {
+        var copilot = new InstalledAppInfo("appx:user:Microsoft.Copilot_1.0_x64__8wekyb3d8bbwe", "Microsoft Copilot", "Microsoft", "1.0", "Usuário atual (AppX)", "AppX/MSIX", false, true, AppRemovalState.Removable, "Opcional (AppX)", "Removível");
+        var clipchamp = new InstalledAppInfo("appx:user:Clipchamp.Clipchamp_1.0_x64__yxz", "Clipchamp", "Microsoft", "1.0", "Usuário atual (AppX)", "AppX/MSIX", false, true, AppRemovalState.Removable, "Opcional (AppX)", "Removível");
+        var bingNews = new InstalledAppInfo("appx:user:Microsoft.BingNews_1.0_x64__8we", "Bing News", "Microsoft", "1.0", "Usuário atual (AppX)", "AppX/MSIX", false, true, AppRemovalState.Removable, "Opcional (AppX)", "Removível");
+        var peopleHost = new InstalledAppInfo("appx:user:Microsoft.Windows.PeopleExperienceHost_10.0_neutral__cw5", "PeopleExperienceHost", "Microsoft", "10.0", "Usuário atual (AppX)", "AppX/MSIX", false, true, AppRemovalState.Removable, "Sistema/AppX", "Protegido");
+        var webView = new InstalledAppInfo("win32:m:webview2", "Microsoft Edge WebView2 Runtime", "Microsoft", "130.0", "Máquina", "Win32", true, false, AppRemovalState.Protected, "Sistema", "Protegido");
+
+        Assert.True(AppInventoryService.IsSafeRecommendedBloatApp(copilot));
+        Assert.True(AppInventoryService.IsSafeRecommendedBloatApp(clipchamp));
+        Assert.True(AppInventoryService.IsSafeRecommendedBloatApp(bingNews));
+        Assert.False(AppInventoryService.IsSafeRecommendedBloatApp(peopleHost));
+        Assert.False(AppInventoryService.IsSafeRecommendedBloatApp(webView));
+        Assert.Equal(10, PrivacyAndRegistryService.SafeUserPrivacyToggles.Count);
     }
 
     private static string FindRepoRoot()

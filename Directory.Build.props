@@ -1,9 +1,9 @@
 <Project>
   <PropertyGroup>
-    <Version>6.0.2</Version>
-    <AssemblyVersion>6.0.2.0</AssemblyVersion>
-    <FileVersion>6.0.2.0</FileVersion>
-    <InformationalVersion>6.0.2-dev</InformationalVersion>
+    <Version>6.0.3</Version>
+    <AssemblyVersion>6.0.3.0</AssemblyVersion>
+    <FileVersion>6.0.3.0</FileVersion>
+    <InformationalVersion>6.0.3-dev</InformationalVersion>
     <Company>IGNITE Project</Company>
     <Product>IGNITE</Product>
     <Copyright>Copyright (c) 2026 IGNITE Contributors</Copyright>

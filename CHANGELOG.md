@@ -1,5 +1,26 @@
 # CHANGELOG — IGNITE (anteriormente NEXCORE)
 
+## [6.0.3-dev] — 2026-12-20 (Debloat Real: Copilot, Apps Inúteis e Privacidade/Telemetria HKCU Reversível)
+
+### Melhorias e Correções (baseadas em Chris Titus WinUtil, Raphire Win11Debloat e Microsoft Learn)
+- **Privacidade, anúncios e telemetria opcional (`HKCU`, 100% reversível com CAS):**
+  - Implementados 10 ajustes seguros no escopo do usuário em `PrivacyAndRegistryService` com snapshot prévio em SQLite, confirmação por leitura independente (readback) e botão **Restaurar privacidade** (Compare-and-Swap que respeita mudanças manuais do usuário):
+    1. ID de publicidade (`AdvertisingInfo\Enabled = 0`)
+    2. Experiências personalizadas com dados de diagnóstico (`TailoredExperiencesWithDiagnosticDataEnabled = 0`)
+    3. Pedidos de avaliação da Microsoft (`Siuf\Rules\NumberOfSIUFInPeriod = 0`)
+    4. Instalação silenciosa de apps patrocinados (`SilentInstalledAppsEnabled = 0`)
+    5. Sugestões e anúncios no Menu Iniciar (`SubscribedContent-338388Enabled = 0`)
+    6. Conteúdo sugerido nas Configurações (`SubscribedContent-338393Enabled = 0`)
+    7. Dicas e anúncios flutuantes (`SoftLandingEnabled = 0`)
+    8. Anúncios e curiosidades na tela de bloqueio (`RotatingLockScreenOverlayEnabled = 0`)
+    9. Busca web do Bing na pesquisa local (`BingSearchEnabled = 0`)
+    10. Ocultar botão do Microsoft Copilot na barra de tarefas (`ShowCopilotButton = 0`)
+- **Remoção real de apps pré-instalados inúteis direto no Debloat (com confirmação):**
+  - Cobertura expandida em `AppInventoryService` e `DebloatChecklistService`: **Microsoft Copilot**, Clipchamp, Bing News/Weather/Search/Finance/Sports, Solitaire, Cortana legado, Dicas (`Getstarted`), Hub de Feedback, Office Hub, Mapas, Mixed Reality, 3D Viewer e Skype — removidos pelo método oficial `Remove-AppxPackage` no usuário atual (reinstaláveis pela Microsoft Store), protegendo explicitamente `PeopleExperienceHost`, `WebView2`, `Microsoft Store`, `Segurança do Windows`, `Edge Update` e runtimes.
+- **Serviços opcionais em modo Manual (filosofia WinUtil):**
+  - Expandida a lista central auditada (`catalog/service_selection_policy.json`) de 14 para **18 serviços opcionais seguros** (`+TrkWks`, `lfsvc`, `WerSvc`, `stisvc` em `Manual`), preservando Defender, Windows Update, Firewall, Rede, Áudio, Bluetooth, Biometria, Store, Xbox, Anti-cheat e `DiagTrack` protegidos.
+- **Pré-debloat Recomendado em 1 clique atualizado:** pré-seleciona serviços opcionais, os 10 ajustes de privacidade/anúncios/Bing/Copilot, apps inúteis instalados, inicialização extra do usuário e temporários antigos — sem aplicar nada antes da sua confirmação.
+
 ## [6.0.2-dev] — 2026-12-20 (Debloat 1-Clique, FPS Instantâneo, Energia/Suspensão, Servidor de Drivers e Linguagem Simples)
 
 ### Melhorias e Correções

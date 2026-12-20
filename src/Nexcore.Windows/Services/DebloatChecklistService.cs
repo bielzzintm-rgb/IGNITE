@@ -39,7 +39,8 @@ public sealed class DebloatChecklistService
         IReadOnlyList<WindowsServiceInfo> services,
         TempScanSummary storageScan,
         IReadOnlyList<OptionalFeatureOrTaskItem> featuresAndTasks,
-        string presetFilter = "Personalizado")
+        string presetFilter = "Personalizado",
+        IReadOnlyList<UserPrivacyToggleState>? userPrivacyStates = null)
     {
         var items = new List<DebloatCandidateItem>();
         var seenIds = new HashSet<string>(StringComparer.Ordinal);
@@ -49,8 +50,13 @@ public sealed class DebloatChecklistService
             if (seenIds.Add(item.Id)) items.Add(item);
         }
 
-        // Group 1: Apps opcionais (R2)
-        foreach (var app in apps.Where(a => a.RemovalState == AppRemovalState.Protected || a.CategoryTag.Contains("Opcional", StringComparison.OrdinalIgnoreCase) || a.DisplayName.Contains("Xbox", StringComparison.OrdinalIgnoreCase) || a.DisplayName.Contains("Clipchamp", StringComparison.OrdinalIgnoreCase) || a.DisplayName.Contains("OneDrive", StringComparison.OrdinalIgnoreCase) || a.DisplayName.Contains("Copilot", StringComparison.OrdinalIgnoreCase)).Take(30))
+        // Group 1: Apps opcionais (Copilot, Clipchamp, Bing, Solitaire, etc. — remoção oficial no usuário)
+        foreach (var app in apps.Where(a =>
+            a.RemovalState == AppRemovalState.Protected
+            || AppInventoryService.IsSafeRecommendedBloatApp(a)
+            || a.CategoryTag.Contains("Opcional", StringComparison.OrdinalIgnoreCase)
+            || a.DisplayName.Contains("Xbox", StringComparison.OrdinalIgnoreCase)
+            || a.DisplayName.Contains("OneDrive", StringComparison.OrdinalIgnoreCase)).Take(35))
         {
             bool prot = app.RemovalState == AppRemovalState.Protected;
             bool eligible = !prot && app.RemovalState == AppRemovalState.Removable;
@@ -64,7 +70,7 @@ public sealed class DebloatChecklistService
                 prot,
                 ScopeMatches: true,
                 app.SourceType,
-                prot ? "Protegido (bloqueado)" : (eligible ? "Elegível (confirmar R2 individual)" : app.RemovalStateLabel)));
+                prot ? "Protegido (essencial)" : (eligible ? "Removível (reinstalável na Loja)" : app.RemovalStateLabel)));
         }
 
         // Group 2: Recursos/capacidades & Group 4: Tarefas agendadas (DB01)
@@ -118,40 +124,44 @@ public sealed class DebloatChecklistService
                 prot ? "Protegido (Windows/Segurança)" : "Elegível para revisão (terceiro)"));
         }
 
-        // Group 6: Privacidade e sugestões (R0 inicial)
-        TryAdd(new DebloatCandidateItem(
-            "privacy:suggestions.inspect",
-            "Auditoria de sugestões e telemetria documentada",
-            "Privacidade e sugestões",
-            "Somente políticas suportadas",
-            RiskLevel.R0,
-            Eligible: true,
-            Protected: false,
-            ScopeMatches: true,
-            "Registry Read-Only",
-            "R0 (diagnóstico somente leitura)"));
+        // Group 6: Privacidade, anúncios, Bing e telemetria opcional (HKCU — 100% reversível com CAS)
+        var privacyToggles = userPrivacyStates ?? new PrivacyAndRegistryService().InspectUserPrivacyToggles();
+        foreach (var pt in privacyToggles)
+        {
+            TryAdd(new DebloatCandidateItem(
+                $"privacy.hkcu:{pt.Spec.Id}",
+                pt.Spec.SimpleLabel,
+                pt.Spec.Category,
+                "Preferência do usuário",
+                RiskLevel.R1,
+                Eligible: !pt.IsAlreadyOptimized,
+                Protected: false,
+                ScopeMatches: true,
+                "HKCU",
+                pt.IsAlreadyOptimized ? "Já otimizado" : "Disponível (100% reversível)"));
+        }
 
-        // Group 7: Armazenamento (R2)
+        // Group 7: Armazenamento (temporários elegíveis)
         if (storageScan.EligibleCount > 0)
         {
             TryAdd(new DebloatCandidateItem(
                 "storage:temp.eligible",
-                $"Temporários elegíveis ({storageScan.EligibleCount} arquivos • {storageScan.TotalEligibleBytes / (1024.0 * 1024.0):F1} MB)",
-                "Armazenamento",
-                "Temporários elegíveis",
+                $"Arquivos temporários inúteis ({storageScan.EligibleCount} arquivos • {storageScan.TotalEligibleBytes / (1024.0 * 1024.0):F1} MB)",
+                "Limpeza de disco",
+                "Temporários seguros",
                 RiskLevel.R2,
                 Eligible: true,
                 Protected: false,
                 ScopeMatches: true,
                 "StorageCleanupService",
-                "Elegível (confirmar R2 individual)"));
+                "Pronto para limpar (confirmação)"));
         }
 
         // Presets ONLY prefilter visible scope; never authorize protected items or execute
         IEnumerable<DebloatCandidateItem> filtered = presetFilter switch
         {
             "Diagnóstico" => items.Where(i => i.Risk == RiskLevel.R0 || i.Protected),
-            "Gaming" => items.Where(i => i.GroupName is "Inicialização" or "Tarefas agendadas" or "Serviços" or "Armazenamento" || i.Protected),
+            "Gaming" => items.Where(i => i.GroupName is "Inicialização" or "Tarefas agendadas" or "Serviços" or "Limpeza de disco" or "Privacidade e telemetria" or "Anúncios e sugestões" or "Apps opcionais" || i.Protected),
             _ => items
         };
 

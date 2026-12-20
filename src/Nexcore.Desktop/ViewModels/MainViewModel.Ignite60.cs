@@ -71,6 +71,9 @@ public sealed partial class MainViewModel
     [ObservableProperty] private bool _isBreadcrumbVisible = true;
     [ObservableProperty] private GridLength _sidebarColumnWidth = new(222);
 
+    // Cached user HKCU privacy/telemetry/ads toggles (6.0.3)
+    private IReadOnlyList<UserPrivacyToggleState>? _cachedUserPrivacyToggles;
+
     // Debloat 6.0 Full Windows Services Inventory (AC213–AC221) — UI-thread owned selection sets
     private volatile FullServicesInventorySnapshot? _fullServicesSnapshot;
     private readonly HashSet<string> _selectedFullServiceIds = new(StringComparer.OrdinalIgnoreCase);
@@ -213,18 +216,24 @@ public sealed partial class MainViewModel
             canCancelSafely: true,
             async ctx =>
             {
-                ctx.Report(OperationStage.Analyzing, "Verificando serviços opcionais sem uso, inicialização e arquivos temporários…", 45, 1, 2, 0);
+                ctx.Report(OperationStage.Analyzing, "Verificando serviços opcionais, privacidade/anúncios, Copilot/apps pré-instalados, inicialização e temporários…", 45, 1, 2, 0);
                 var svcSnap = _optionalServices.InspectFullServicesInventory(_plainCatalog);
+                var privacyStates = _privacyRegistry.InspectUserPrivacyToggles();
+                var appsList = _apps.GetInstalledApplications();
                 var tempScan = _storageCleanup.ScanEligibleTempFiles();
                 var startupList = _startup.GetStartupItems();
 
                 int selectedSvcCount = 0;
-                int selectedChecklistCount = 0;
+                int selectedPrivacyCount = 0;
+                int selectedAppsCount = 0;
+                int selectedOtherCount = 0;
                 double tempMb = tempScan.TotalEligibleBytes / (1024.0 * 1024.0);
 
                 await (Application.Current?.Dispatcher.InvokeAsync(() =>
                 {
                     if (_disposed) return;
+                    _cachedUserPrivacyToggles = privacyStates;
+                    _cachedApps = appsList;
                     _cachedTempScan = tempScan;
                     _cachedStartup = startupList;
 
@@ -242,28 +251,37 @@ public sealed partial class MainViewModel
                     RebuildFilteredFullServices();
                     selectedSvcCount = _selectedFullServiceIds.Count;
 
-                    // 2. Also pre-select safe temporary junk files + eligible third-party HKCU startup in granular checklist
+                    // 2. Pre-select safe HKCU privacy/ads/Bing/Copilot toggles + safe bloat apps (Copilot/Clipchamp/Bing/Solitaire) + temp files + HKCU startup
+                    var recommendedAppIds = new HashSet<string>(
+                        appsList.Where(AppInventoryService.IsSafeRecommendedBloatApp).Select(a => $"app:{a.IdentityKey}"),
+                        StringComparer.OrdinalIgnoreCase);
+
                     SelectedDebloatPreset = "Personalizado";
                     RebuildDebloatChecklistRows();
                     foreach (var row in DebloatChecklistRows)
                     {
                         if (!row.CanToggle || _debloatManualExclusions.Contains(row.Id))
                             continue;
-                        bool isSafePresetTarget =
+                        bool isPrivacy = row.Id.StartsWith("privacy.hkcu:", StringComparison.OrdinalIgnoreCase);
+                        bool isRecommendedBloatApp = recommendedAppIds.Contains(row.Id);
+                        bool isTempOrStartup =
                             row.Id.Equals("storage:temp.eligible", StringComparison.OrdinalIgnoreCase)
                             || (row.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase)
                                 && row.Item.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase));
-                        if (isSafePresetTarget)
+
+                        if (isPrivacy || isRecommendedBloatApp || isTempOrStartup)
                         {
                             _debloatSelectedIds.Add(row.Id);
                             row.SetCheckedSilently(true, false);
-                            selectedChecklistCount++;
+                            if (isPrivacy) selectedPrivacyCount++;
+                            else if (isRecommendedBloatApp) selectedAppsCount++;
+                            else selectedOtherCount++;
                         }
                     }
                     UpdateDebloatCounters();
                 }).Task ?? Task.CompletedTask).ConfigureAwait(false);
 
-                string summary = $"Pré-debloat pronto: {selectedSvcCount} serviço(s) opcional(is) e {selectedChecklistCount} item(ns) de limpeza/inicialização ({tempMb:F1} MB temporários) marcados. Revise e clique em 'Revisar e aplicar'.";
+                string summary = $"Pré-debloat marcado: {selectedSvcCount} serviço(s), {selectedPrivacyCount} ajuste(s) de privacidade/anúncios, {selectedAppsCount} app(s) inútil(is) e {selectedOtherCount} limpeza/inicialização ({tempMb:F1} MB). Revise e clique em 'Revisar e aplicar'.";
                 await (Application.Current?.Dispatcher.InvokeAsync(() => ShowToast(summary)).Task ?? Task.CompletedTask).ConfigureAwait(false);
                 return new OperationRunOutcome(ctx.OperationId, ctx.ActionId, OperationStage.Completed, summary, 2, 2, 2, TimeSpan.Zero, TimeSpan.Zero);
             });
