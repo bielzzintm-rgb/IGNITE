@@ -1,8 +1,10 @@
 using System.Reflection;
 using System.Text.Json;
 using Nexcore.AdminBroker;
+using Nexcore.Benchmark;
 using Nexcore.Core.Catalog;
 using Nexcore.Core.Contracts;
+using Nexcore.Core.Navigation;
 using Nexcore.Hardware.Providers;
 using Nexcore.Recovery;
 using Nexcore.Windows.Services;
@@ -223,20 +225,26 @@ public sealed class Ignite601QualityAndArchitectureTests
         {
             var defaultPolicy = ServiceSelectionPolicyCatalog.LoadFromCatalogOrFailClosed(repoRoot);
             Assert.True(defaultPolicy.LoadedFromCatalog);
-            Assert.Empty(defaultPolicy.DefaultWriteAllowlist);
+            Assert.Equal(14, defaultPolicy.DefaultWriteAllowlist.Count);
             Assert.Equal(30, defaultPolicy.DiscoveryHints.Count);
 
-            // NONE of the 6 conservative entries OR 30 discovery hints are write-authorized when catalog allowlist is []!
-            foreach (var entry in OptionalServicesDebloatService.ConservativeAllowlist)
+            // Every centrally allowlisted service must be non-protected and in ConservativeAllowlist
+            foreach (string svcName in defaultPolicy.DefaultWriteAllowlist)
             {
-                Assert.False(defaultPolicy.IsAuthorizedForWrite(entry.ServiceName));
-                var eval = OptionalServicesDebloatService.EvaluateSingleServiceEligibility(entry, defaultPolicy);
-                Assert.False(eval.Eligible);
+                Assert.False(OptionalServicesDebloatService.IsProtectedService(svcName));
+                Assert.Contains(OptionalServicesDebloatService.ConservativeAllowlist, c => c.ServiceName.Equals(svcName, StringComparison.OrdinalIgnoreCase));
             }
 
-            // AdminBroker MUST enforce the exact same central deny-by-default policy!
+            // Unlisted discovery hints & critical services MUST remain deny-by-default!
+            Assert.False(defaultPolicy.IsAuthorizedForWrite("WSearch"));
+            Assert.False(defaultPolicy.IsAuthorizedForWrite("SysMain"));
+            Assert.False(defaultPolicy.IsAuthorizedForWrite("DiagTrack"));
+            Assert.False(defaultPolicy.IsAuthorizedForWrite("WinDefend"));
+
+            // AdminBroker MUST enforce the exact same central deny-by-default policy when passed an empty policy or unlisted service!
             using var journal = new RecoveryJournalStore(tempDb);
-            var dispatcher = new BrokerActionDispatcher(journal, servicePolicy: defaultPolicy);
+            var emptyPolicy = ServiceSelectionPolicyCatalog.CreateExplicit([]);
+            var dispatcher = new BrokerActionDispatcher(journal, servicePolicy: emptyPolicy);
             var req = new BrokerRequest(
                 ProtocolVersion: 1,
                 OperationId: "service.optional.native.manual",
@@ -264,6 +272,57 @@ public sealed class Ignite601QualityAndArchitectureTests
         {
             try { if (File.Exists(tempDb)) File.Delete(tempDb); } catch { }
         }
+    }
+
+    [Fact]
+    public void V602_LiveFpsSlidingWindow_RapidlyConvergesOn40FpsDrop_InsteadOf50sLag()
+    {
+        using var svc = new PresentMonLiveCaptureService();
+        long t = 10_000;
+
+        // 1,200 frames at 144 FPS (~6.944 ms/frame)
+        for (int i = 0; i < 1200; i++)
+        {
+            t += 7;
+            svc.IngestLiveFrameSample(4242, "TestGame", 1000.0 / 144.0, isDirectDxgiOrD3d9: true, tickMsOverride: t);
+        }
+        var highSnap = svc.GetCurrentSnapshot(t);
+        Assert.NotNull(highSnap.PresentedFps);
+        Assert.InRange(highSnap.PresentedFps!.Value, 140.0, 148.0);
+        Assert.False(highSnap.IsPreliminary);
+
+        // Sudden real drop to 40 FPS (25.0 ms/frame) for just 1.0 second (40 frames)
+        for (int i = 0; i < 40; i++)
+        {
+            t += 25;
+            svc.IngestLiveFrameSample(4242, "TestGame", 25.0, isDirectDxgiOrD3d9: true, tickMsOverride: t);
+        }
+
+        // Instantaneous live FPS MUST converge to ~40 FPS immediately within 1s (previously took 50s!)
+        var dropSnap = svc.GetCurrentSnapshot(t);
+        Assert.NotNull(dropSnap.PresentedFps);
+        Assert.InRange(dropSnap.PresentedFps!.Value, 39.0, 41.0);
+        Assert.Equal(1240, dropSnap.SampleCount);
+        Assert.NotNull(dropSnap.OnePercentLowFps);
+        Assert.NotNull(dropSnap.P99FrametimeMs);
+    }
+
+    [Fact]
+    public void V602_PowerPlan_ReadsRealHostPerfEppAndSleepTimeout()
+    {
+        var pps = new PowerPlanService();
+        var diag = pps.InspectDiagnostics();
+        Assert.NotNull(diag.ActiveSchemeGuid);
+        Assert.Contains(diag.MaximumAcPreviewRows, r => r.SettingKey == "STANDBYIDLE");
+        Assert.Contains(diag.MaximumAcPreviewRows, r => r.SettingKey == "PERFEPP");
+    }
+
+    [Fact]
+    public void V602_NavigationRegistry_IntegratesDebloatInsidePerformanceWithoutBreakingAreas()
+    {
+        var perf = NavigationRegistry.GetArea("performance");
+        Assert.Contains("F07", perf.ScreenIds);
+        Assert.Equal(11, NavigationRegistry.PrimaryAreas.Count);
     }
 
     private static string FindRepoRoot()

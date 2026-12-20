@@ -29,14 +29,14 @@
                 </Grid.ColumnDefinitions>
                 <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                     <Ellipse Width="7" Height="7" Fill="{DynamicResource PrimaryBrush}" Margin="0,0,6,0" />
-                    <TextBlock Text="IGNITE HUD • SEM INJEÇÃO"
+                    <TextBlock Text="IGNITE • MEDIDOR SEGURO"
                                FontSize="10"
                                FontWeight="SemiBold"
                                Foreground="{DynamicResource SecondaryTextBrush}" />
                 </StackPanel>
                 <TextBlock x:Name="ModeBadgeText"
                            Grid.Column="1"
-                           Text="CLICK-THROUGH"
+                           Text="FIXO NA TELA"
                            FontSize="9"
                            FontWeight="Bold"
                            Foreground="{DynamicResource PrimaryBrush}" />
@@ -48,11 +48,11 @@
                     <TextBlock x:Name="FpsValueText" Text="N/D" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" />
                 </StackPanel>
                 <StackPanel Margin="0,0,8,0">
-                    <TextBlock Text="1% LOW" FontSize="9" Foreground="{DynamicResource MutedTextBrush}" />
+                    <TextBlock Text="MÍNIMO FLUIDO" FontSize="9" Foreground="{DynamicResource MutedTextBrush}" />
                     <TextBlock x:Name="OnePctValueText" Text="N/D" FontSize="15" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}" />
                 </StackPanel>
                 <StackPanel>
-                    <TextBlock Text="P99 MS" FontSize="9" Foreground="{DynamicResource MutedTextBrush}" />
+                    <TextBlock Text="PICOS (MS)" FontSize="9" Foreground="{DynamicResource MutedTextBrush}" />
                     <TextBlock x:Name="P99ValueText" Text="N/D" FontSize="15" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}" />
                 </StackPanel>
             </UniformGrid>
@@ -82,7 +82,7 @@
                        Margin="0,6,0,0"
                        FontSize="9.5"
                        Foreground="{DynamicResource MutedTextBrush}"
-                       Text="Borderless externo • Atalho Ctrl+Shift+H • Tela cheia exclusiva usa mini-janela" />
+                       Text="Atalho Ctrl+Shift+H • Modo seguro para anti-cheat" />
         </StackPanel>
     </Border>
 </Window>

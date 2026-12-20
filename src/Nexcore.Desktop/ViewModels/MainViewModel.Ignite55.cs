@@ -360,16 +360,16 @@ public sealed partial class MainViewModel
                 d.MappedDriveLetters.Any(l => string.Equals(l, sysDrive, StringComparison.OrdinalIgnoreCase)) && d.ActivePercent.HasValidValue)
                 ?? frame.PhysicalDisks?.FirstOrDefault(d => d.ActivePercent.HasValidValue);
             DiskSubText = matchedDisk is not null && matchedDisk.MappedDriveLetters.Count > 0
-                ? $"Disco ativo físico ({string.Join("/", matchedDisk.MappedDriveLetters)}) • PDH"
-                : "Disco ativo físico • PDH";
-            MiniDiskText = $"DISCO ATIVO {diskAct.Value:F0}%";
+                ? $"Atividade do disco ({string.Join("/", matchedDisk.MappedDriveLetters)})"
+                : "Atividade física do disco";
+            MiniDiskText = $"DISCO {diskAct.Value:F0}%";
         }
         else
         {
             DiskValueText = frame.IsWarming ? "…" : "N/D";
             DiskFillPercent = 0;
-            DiskSubText = frame.IsWarming ? "Aquecendo amostra delta PDH (warming)…" : "Atividade física N/D";
-            MiniDiskText = frame.IsWarming ? "DISCO ATIVO …" : "DISCO ATIVO N/D";
+            DiskSubText = frame.IsWarming ? "Iniciando leitura do disco…" : "Atividade indisponível";
+            MiniDiskText = frame.IsWarming ? "DISCO …" : "DISCO N/D";
         }
 
         var osVol = frame.Storage.FirstOrDefault(s => s.DriveLetter.StartsWith("C", StringComparison.OrdinalIgnoreCase))
@@ -378,7 +378,7 @@ public sealed partial class MainViewModel
             ? $"Armazenamento {osVol.DriveLetter} ocupado: {osVol.UsedPercent:F0}% ({osVol.FreeGb:F1} GB livres de {osVol.TotalGb:F0} GB)"
             : "Armazenamento volume: N/D";
 
-        HomeSnapshotProvenanceText = $"Snapshot único Seq #{frame.Sequence} • idade {Math.Max(0, snapshotAgeMs):F0} ms • {frame.CapturedUtc.ToLocalTime():HH:mm:ss}";
+        HomeSnapshotProvenanceText = $"Atualizado às {frame.CapturedUtc.ToLocalTime():HH:mm:ss} • resposta em {Math.Max(0, snapshotAgeMs):F0} ms";
         return true;
     }
 

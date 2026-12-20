@@ -36,7 +36,7 @@ public partial class HudOverlayWindow : Window
     public void SetClickThrough(bool enabled)
     {
         _clickThrough = enabled;
-        ModeBadgeText.Text = enabled ? "CLICK-THROUGH" : "ARRASTÁVEL";
+        ModeBadgeText.Text = enabled ? "FIXO NA TELA" : "ARRASTÁVEL";
         ApplyWindowExtendedStyle();
     }
 
@@ -61,8 +61,8 @@ public partial class HudOverlayWindow : Window
         FooterNoteText.Text = !string.IsNullOrWhiteSpace(note)
             ? note
             : isPreliminary
-                ? "Preliminar (< 1000 quadros) • Externo sem injeção • Ctrl+Shift+H"
-                : "Externo sem injeção • Borderless/Janela • Ctrl+Shift+H";
+                ? "Calibrando estatísticas • Modo seguro • Ctrl+Shift+H"
+                : "Modo seguro para jogos • Atalho Ctrl+Shift+H";
     }
 
     private void ApplyWindowExtendedStyle()

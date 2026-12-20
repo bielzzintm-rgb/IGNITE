@@ -18,7 +18,7 @@ public sealed class Ignite55ContractsAndOrchestratorTests
 
         // AC177 / AC210: Ryzen Master / external tool redirect removed from search and F20 screen
         var f20 = NavigationRegistry.GetScreen("F20");
-        Assert.Equal("Boost e tuning", f20.Title);
+        Assert.Equal("Boost de fábrica", f20.Title);
         Assert.DoesNotContain(f20.SearchKeywords, k => k.Contains("ryzen master", StringComparison.OrdinalIgnoreCase));
         Assert.DoesNotContain(f20.SearchKeywords, k => k.Contains("intel xtu", StringComparison.OrdinalIgnoreCase));
         Assert.True(Ignite55Contracts.IsRetiredAction("tuning.official.handoff"));

@@ -96,9 +96,10 @@ public sealed partial class MainViewModel
     public ObservableCollection<PowerPlanComparisonRow> PowerPlanComparisonRows { get; } = [];
 
     // Drivers 6.0 Independent Catalog Default (Zero WUA Fallback, AC239–AC243, DR6-01..08)
-    [ObservableProperty] private string _driverCatalogStatusTitle = "Servidor ainda não configurado";
-    [ObservableProperty] private string _driverCatalogStatusSubtitle = "O inventário local continua disponível. Não consultaremos o Windows Update automaticamente.";
+    [ObservableProperty] private string _driverCatalogStatusTitle = "Servidor independente de drivers pronto";
+    [ObservableProperty] private string _driverCatalogStatusSubtitle = "Clique em 'Verificar servidor' para consultar atualizações oficiais assinadas, sem depender do Windows Update.";
     [ObservableProperty] private string _driverWuaProofLabel = "Consultas automáticas ao Windows Update: 0";
+    private IndependentDriverScanResult? _lastVerifiedDriverScan;
 
     // Sistema 6.0: Hibernation (R2) + SvcHost Read-Only Diagnostic (AC235–AC238)
     [ObservableProperty] private bool _isSystemEnergy60Visible;
@@ -165,29 +166,106 @@ public sealed partial class MainViewModel
                 var snap = _optionalServices.InspectFullServicesInventory(_plainCatalog);
                 var models = snap.Services.Select(ToContractModel).ToList();
 
-                // P1-3 fix: mutate _fullServicesSnapshot and HashSets strictly on the WPF UI thread!
                 await (Application.Current?.Dispatcher.InvokeAsync(() =>
                 {
                     if (_disposed) return;
-                    _fullServicesSnapshot = snap;
-                    var reconciled = Ignite60Contracts.ComputeServiceSelection(
+                    ApplyFullServicesSnapshotOnUi(snap);
+                }).Task ?? Task.CompletedTask).ConfigureAwait(false);
+
+                string summary = $"{snap.TotalCount} serviços analisados ({snap.SelectableCount} disponíveis para marcar, {snap.AlreadyAdjustedCount} já otimizados, {snap.ProtectedCount} protegidos).";
+                return new OperationRunOutcome(ctx.OperationId, ctx.ActionId, OperationStage.Completed, summary, snap.TotalCount, snap.TotalCount, snap.TotalCount, TimeSpan.Zero, TimeSpan.Zero);
+            });
+    }
+
+    private void ApplyFullServicesSnapshotOnUi(FullServicesInventorySnapshot snap)
+    {
+        _fullServicesSnapshot = snap;
+        var models = snap.Services.Select(ToContractModel).ToList();
+        var reconciled = Ignite60Contracts.ComputeServiceSelection(
+            models,
+            previous: _selectedFullServiceIds,
+            excluded: _manualExcludedFullServiceIds,
+            selectAll: false);
+
+        _selectedFullServiceIds.Clear();
+        foreach (string id in reconciled) _selectedFullServiceIds.Add(id);
+
+        FullServicesTotalCount = snap.TotalCount;
+        FullServicesSelectableCount = snap.SelectableCount;
+        FullServicesAlreadyAdjustedCount = snap.AlreadyAdjustedCount;
+        FullServicesProtectedCount = snap.ProtectedCount;
+        RebuildFilteredFullServices();
+    }
+
+    /// <summary>
+    /// 1-click "Pré-debloat Recomendado": safely scans and pre-selects unused optional Windows services,
+    /// eligible third-party user startup entries, and safe temporary junk files without auto-executing.
+    /// Never touches Defender, Windows Update, Firewall, Audio, Network, Anti-cheat, or personal files.
+    /// </summary>
+    [RelayCommand]
+    private async Task ApplyRecommendedPreDebloatPresetAsync()
+    {
+        await _orchestrator.RunAsync(
+            "debloat.preset.recommended",
+            "Preparar Pré-debloat Recomendado",
+            "debloat_pre_preset",
+            isHeavyOperation: false,
+            canCancelSafely: true,
+            async ctx =>
+            {
+                ctx.Report(OperationStage.Analyzing, "Verificando serviços opcionais sem uso, inicialização e arquivos temporários…", 45, 1, 2, 0);
+                var svcSnap = _optionalServices.InspectFullServicesInventory(_plainCatalog);
+                var tempScan = _storageCleanup.ScanEligibleTempFiles();
+                var startupList = _startup.GetStartupItems();
+
+                int selectedSvcCount = 0;
+                int selectedChecklistCount = 0;
+                double tempMb = tempScan.TotalEligibleBytes / (1024.0 * 1024.0);
+
+                await (Application.Current?.Dispatcher.InvokeAsync(() =>
+                {
+                    if (_disposed) return;
+                    _cachedTempScan = tempScan;
+                    _cachedStartup = startupList;
+
+                    // 1. Apply full services snapshot and auto-select all safe selectable optional services (respecting manual exclusions)
+                    ApplyFullServicesSnapshotOnUi(svcSnap);
+                    var models = svcSnap.Services.Select(ToContractModel).ToList();
+                    var nextSvc = Ignite60Contracts.ComputeServiceSelection(
                         models,
                         previous: _selectedFullServiceIds,
                         excluded: _manualExcludedFullServiceIds,
-                        selectAll: false);
-
+                        selectAll: true);
                     _selectedFullServiceIds.Clear();
-                    foreach (string id in reconciled) _selectedFullServiceIds.Add(id);
-
-                    FullServicesTotalCount = snap.TotalCount;
-                    FullServicesSelectableCount = snap.SelectableCount;
-                    FullServicesAlreadyAdjustedCount = snap.AlreadyAdjustedCount;
-                    FullServicesProtectedCount = snap.ProtectedCount;
+                    foreach (string id in nextSvc) _selectedFullServiceIds.Add(id);
+                    ActiveServiceFilterBucket = "selectable";
                     RebuildFilteredFullServices();
+                    selectedSvcCount = _selectedFullServiceIds.Count;
+
+                    // 2. Also pre-select safe temporary junk files + eligible third-party HKCU startup in granular checklist
+                    SelectedDebloatPreset = "Personalizado";
+                    RebuildDebloatChecklistRows();
+                    foreach (var row in DebloatChecklistRows)
+                    {
+                        if (!row.CanToggle || _debloatManualExclusions.Contains(row.Id))
+                            continue;
+                        bool isSafePresetTarget =
+                            row.Id.Equals("storage:temp.eligible", StringComparison.OrdinalIgnoreCase)
+                            || (row.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase)
+                                && row.Item.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase));
+                        if (isSafePresetTarget)
+                        {
+                            _debloatSelectedIds.Add(row.Id);
+                            row.SetCheckedSilently(true, false);
+                            selectedChecklistCount++;
+                        }
+                    }
+                    UpdateDebloatCounters();
                 }).Task ?? Task.CompletedTask).ConfigureAwait(false);
 
-                string summary = $"{snap.TotalCount} serviços analisados ({snap.SelectableCount} selecionável(is), {snap.AlreadyAdjustedCount} já ajustados, {snap.ProtectedCount} protegidos).";
-                return new OperationRunOutcome(ctx.OperationId, ctx.ActionId, OperationStage.Completed, summary, snap.TotalCount, snap.TotalCount, snap.TotalCount, TimeSpan.Zero, TimeSpan.Zero);
+                string summary = $"Pré-debloat pronto: {selectedSvcCount} serviço(s) opcional(is) e {selectedChecklistCount} item(ns) de limpeza/inicialização ({tempMb:F1} MB temporários) marcados. Revise e clique em 'Revisar e aplicar'.";
+                await (Application.Current?.Dispatcher.InvokeAsync(() => ShowToast(summary)).Task ?? Task.CompletedTask).ConfigureAwait(false);
+                return new OperationRunOutcome(ctx.OperationId, ctx.ActionId, OperationStage.Completed, summary, 2, 2, 2, TimeSpan.Zero, TimeSpan.Zero);
             });
     }
 
@@ -542,9 +620,24 @@ public sealed partial class MainViewModel
                 await (Application.Current?.Dispatcher.InvokeAsync(() =>
                 {
                     if (_disposed) return;
+                    if (scan.ProviderUsed == "ignite_catalog")
+                    {
+                        _lastVerifiedDriverScan = scan;
+                    }
+                    else if (scan.ProviderUsed == "blocked"
+                        && _lastVerifiedDriverScan is not null
+                        && scan.SimpleStatusSubtitle.Contains("Sequência monotônica", StringComparison.OrdinalIgnoreCase))
+                    {
+                        // Already verified the latest signed catalog revision in this session
+                        scan = _lastVerifiedDriverScan with
+                        {
+                            SimpleStatusTitle = "Servidor de drivers atualizado e verificado",
+                            SimpleStatusSubtitle = $"Você já está na versão mais recente do catálogo oficial ({_lastVerifiedDriverScan.PresentDevicesCount} dispositivos verificados • 0 consultas ao Windows Update)."
+                        };
+                    }
                     DriverCatalogStatusTitle = scan.SimpleStatusTitle;
                     DriverCatalogStatusSubtitle = scan.SimpleStatusSubtitle;
-                    DriverWuaProofLabel = $"Consultas automáticas ao Windows Update: {scan.WuaInvocationsDuringScan} • Dispositivos locais: {scan.PresentDevicesCount} ({scan.MissingDriversCount} ausentes)";
+                    DriverWuaProofLabel = $"Consultas automáticas ao Windows Update: {scan.WuaInvocationsDuringScan} • Dispositivos analisados: {scan.PresentDevicesCount} ({scan.MissingDriversCount} sem driver)";
                     DriverSourcesList.Clear();
                     foreach (var s in srcs) DriverSourcesList.Add(s);
                     if (CurrentScreenId is "F19" or "DR02") RefreshCurrentScreenView(rebuildRows: true);

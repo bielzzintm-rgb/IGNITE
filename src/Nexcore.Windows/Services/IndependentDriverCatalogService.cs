@@ -407,9 +407,9 @@ public sealed class IndependentDriverCatalogService
                 MatchedOffersCount: matched.Count,
                 WuaInvocationsDuringScan: 0,
                 SimpleStatusTitle: matched.Count > 0
-                    ? $"{matched.Count} atualização(ões) oficial(is) compatível(is) encontrada(s)"
-                    : "Drivers verificados • nenhuma oferta pendente no catálogo",
-                SimpleStatusSubtitle: $"Manifesto assinado verificado (seq {verification.Sequence}, {offers.Count} oferta(s) no catálogo, {matched.Count} compatível(is) com este hardware; 0 chamadas ao Windows Update).",
+                    ? $"{matched.Count} atualização(ões) oficial(is) de driver encontrada(s)"
+                    : "Servidor de drivers conectado • nenhuma atualização pendente",
+                SimpleStatusSubtitle: $"Catálogo oficial assinado verificado (versão #{verification.Sequence} • {offers.Count} pacote(s) catalogado(s) • 0 consultas automáticas ao Windows Update).",
                 CapturedUtc: DateTimeOffset.UtcNow,
                 MatchedOffers: matched);
         }
@@ -529,7 +529,7 @@ public sealed class IndependentDriverCatalogService
             using var ownedClient = _httpClient is null ? CreateHardenedHttpClient(TimeSpan.FromSeconds(120)) : null;
             var client = _httpClient ?? ownedClient!;
 
-            using var resp = await client.GetAsync(offer.DownloadUrl, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
+            using var resp = await SendValidatedGetAsync(client, offer.DownloadUrl, ct).ConfigureAwait(false);
             if (!resp.IsSuccessStatusCode)
                 return new DriverDownloadVerificationResult(false, null, null, false, $"Download HTTP falhou com status {(int)resp.StatusCode}.");
 
@@ -709,9 +709,40 @@ public sealed class IndependentDriverCatalogService
         catch { /* non-fatal persistence */ }
     }
 
-    private static async Task<byte[]> DownloadCappedBytesAsync(HttpClient client, string url, long maxBytes, CancellationToken ct)
+    private async Task<HttpResponseMessage> SendValidatedGetAsync(HttpClient client, string initialUrl, CancellationToken ct)
     {
-        using var resp = await client.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
+        const int maxRedirects = 4;
+        string currentUrl = initialUrl;
+
+        for (int hop = 0; hop <= maxRedirects; hop++)
+        {
+            if (!IsAllowedDriverFeedUrl(currentUrl))
+                throw new InvalidOperationException($"Redirecionamento bloqueado fora dos servidores permitidos ({currentUrl}).");
+
+            using var req = new HttpRequestMessage(HttpMethod.Get, currentUrl);
+            req.Headers.UserAgent.ParseAdd("IGNITE-DriverCatalog/6.0.2");
+            var resp = await client.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, ct).ConfigureAwait(false);
+
+            int code = (int)resp.StatusCode;
+            if (code is 301 or 302 or 303 or 307 or 308 && resp.Headers.Location is not null)
+            {
+                Uri nextUri = resp.Headers.Location.IsAbsoluteUri
+                    ? resp.Headers.Location
+                    : new Uri(new Uri(currentUrl), resp.Headers.Location);
+                resp.Dispose();
+                currentUrl = nextUri.AbsoluteUri;
+                continue;
+            }
+
+            return resp;
+        }
+
+        throw new InvalidOperationException("Excesso de redirecionamentos ao consultar o servidor de drivers.");
+    }
+
+    private async Task<byte[]> DownloadCappedBytesAsync(HttpClient client, string url, long maxBytes, CancellationToken ct)
+    {
+        using var resp = await SendValidatedGetAsync(client, url, ct).ConfigureAwait(false);
         resp.EnsureSuccessStatusCode();
         using var ms = new MemoryStream();
         using var remote = await resp.Content.ReadAsStreamAsync(ct).ConfigureAwait(false);
@@ -810,30 +841,30 @@ public sealed class IndependentDriverCatalogService
         [
             new(
                 "curated",
-                "Catálogo IGNITE curado",
-                "Metadados oficiais assinados (chave dedicada)",
-                _feedConfig.Configured ? "Configurado" : "Não configurado",
+                "Servidor independente de drivers IGNITE",
+                "Catálogo oficial assinado com chave própria",
+                _feedConfig.Configured ? "Ativo e pronto" : "Não configurado",
                 _feedConfig.Configured,
                 IsOptional: false,
                 _feedConfig.Configured
-                    ? $"Feed HTTPS configurado ({_feedConfig.ManifestUrl}) com {_feedConfig.AllowedHosts.Count} host(s) permitidos."
-                    : "Nenhum feed público provisionado neste pacote; inventário PnP offline e importação local INF/CAT funcionam normalmente."),
+                    ? $"Conectado ao servidor seguro ({_feedConfig.ManifestUrl}) com verificação digital independente."
+                    : "Servidor ainda não configurado; a lista local e a importação de pacotes oficiais continuam funcionando."),
             new(
                 "local",
-                "Pacote oficial local (INF / CAT)",
+                "Pacote oficial do fabricante (.inf)",
                 "Importação manual verificada",
-                "Disponível (offline)",
+                "Disponível (funciona sem internet)",
                 IsConfigured: true,
                 IsOptional: false,
-                "Vincula criptograficamente o hash do INF ao catálogo (.cat) assinado via WinVerifyTrust (WTD_CHOICE_CATALOG), valida classe/ClassGuid e dispositivos afetados."),
+                "Verifica a assinatura oficial da Microsoft/fabricante e mostra exatamente quais peças do PC serão atualizadas."),
             new(
                 "wua",
-                "Windows Update (WUA)",
-                "Opcional • sob demanda",
+                "Windows Update (opcional)",
+                "Somente se você pedir",
                 wuaPolicyBlocked ? "Bloqueado por política" : "Opcional (sob demanda)",
                 IsConfigured: !wuaPolicyBlocked,
                 IsOptional: true,
-                "Caminho opcional herdado; o IGNITE nunca reativa Windows Update automaticamente nem depende dele para inventário PnP.")
+                "Nunca é consultado automaticamente; fica disponível apenas como opção extra se você quiser comparar.")
         ];
     }
 

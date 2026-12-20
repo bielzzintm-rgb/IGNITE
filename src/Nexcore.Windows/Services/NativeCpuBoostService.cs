@@ -127,7 +127,7 @@ public sealed class NativeCpuBoostService
     private static readonly Guid SubgroupProcessor = new("54533251-82be-4824-96c1-47b60b740d00");
     private static readonly Guid SettingProcThrottleMin = new("893dee8e-2bef-41e0-89c6-b55d0929964c");
     private static readonly Guid SettingProcThrottleMax = new("bc5038f7-23e0-4960-96da-33abaf5935ec");
-    private static readonly Guid SettingPerfEpp = new("36687f9e-e3a5-4dbf-b1dc-15eb381c50a3");
+    private static readonly Guid SettingPerfEpp = new("36687f9e-e3a5-4dbf-b1dc-15eb381c6863");
     private static readonly Guid SettingPerfBoostMode = new("be337238-0d82-4146-a960-4f3749d470c7");
     private static readonly Guid SettingPerfBoostPol = new("45bcc044-d885-43e2-8605-ee0ec6e96b59");
     private static readonly Guid SettingProcFreqMax = new("75b0ae3f-bce0-45a7-8c89-c9611c25e100");

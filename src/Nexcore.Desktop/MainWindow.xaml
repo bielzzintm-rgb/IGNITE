@@ -330,9 +330,9 @@
                                 <Ellipse Width="7" Height="7" Fill="{DynamicResource SuccessBrush}" Margin="0,0,6,0" VerticalAlignment="Center" />
                                 <TextBlock Text="{Binding AgentStatusBadgeText}" FontSize="11" Foreground="{DynamicResource SecondaryTextBrush}" VerticalAlignment="Center" />
                             </StackPanel>
-                            <TextBlock Text="IGNITE  /  v6.0.1" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" Margin="10,4,0,2"
+                            <TextBlock Text="IGNITE  /  v6.0.2" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" Margin="10,4,0,2"
                                        Visibility="{Binding IsExpandedSidebar, Converter={StaticResource BoolToVis}}" />
-                            <TextBlock Text="v6.0.1" FontSize="10.5" Foreground="{DynamicResource MutedTextBrush}" HorizontalAlignment="Center" Margin="0,6,0,2"
+                            <TextBlock Text="v6.0.2" FontSize="10.5" Foreground="{DynamicResource MutedTextBrush}" HorizontalAlignment="Center" Margin="0,6,0,2"
                                        Visibility="{Binding IsCompactSidebar, Converter={StaticResource BoolToVis}}" />
                         </StackPanel>
 
@@ -585,13 +585,13 @@
                                     <StackPanel>
                                         <TextBlock Text="Status do IGNITE e drivers" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
                                         <TextBlock Text="{Binding AgentStatusBadgeText}" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SuccessBrush}" Margin="0,0,0,6" />
-                                        <TextBlock Text="Drivers ausentes (PnP offline)" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Drivers sem instalação" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding HomeDriversMissingText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,8" />
 
-                                        <TextBlock Text="Fontes de drivers (5.5)" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Servidor de drivers" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding HomeDriversUpdatesText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,8" />
 
-                                        <TextBlock Text="Saúde do PC (5.1 + 5.5)" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Saúde e proteção do PC" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding HomeHealthStatusText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,0" />
                                     </StackPanel>
                                 </Border>
@@ -633,9 +633,9 @@
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
                                     <StackPanel>
-                                        <TextBlock Text="Lógicos" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Núcleos lógicos" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding CpLogicalCoresText}" FontFamily="{StaticResource DisplayFont}" FontSize="28" FontWeight="Bold" Margin="0,6,0,4" />
-                                        <TextBlock Text="Threads / CPU Sets" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Threads do processador" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                     </StackPanel>
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
@@ -703,9 +703,9 @@
 
                                         <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
                                             <Ellipse Width="8" Height="8" Fill="{DynamicResource SuccessBrush}" VerticalAlignment="Center" Margin="0,0,6,0" />
-                                            <TextBlock Text="Livre = não estacionado (Parked=0)" FontSize="12" Foreground="{DynamicResource SuccessBrush}" Margin="0,0,18,0" />
+                                            <TextBlock Text="Ativo = pronto para usar imediatamente" FontSize="12" Foreground="{DynamicResource SuccessBrush}" Margin="0,0,18,0" />
                                             <Ellipse Width="8" Height="8" Fill="{DynamicResource WarningBrush}" VerticalAlignment="Center" Margin="0,0,6,0" />
-                                            <TextBlock Text="Park = estacionado pelo Windows (Parked=1)" FontSize="12" Foreground="{DynamicResource WarningBrush}" />
+                                            <TextBlock Text="Em repouso = pausado pelo Windows para economizar energia" FontSize="12" Foreground="{DynamicResource WarningBrush}" />
                                         </StackPanel>
                                     </StackPanel>
                                 </Border>
@@ -718,8 +718,8 @@
                                         <TextBlock Text="{Binding CpSourceSummary}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,14" />
                                         <TextBlock Text="Plano ativo" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding CpActivePlanText}" FontSize="12.5" Foreground="{DynamicResource TextBrush}" TextWrapping="Wrap" Margin="0,3,0,14" />
-                                        <TextBlock Text="Separação obrigatória" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
-                                        <TextBlock Text="Nunca misturado ao perfil Máximo desempenho (CA) nem exibido no Início (AC62/AC65)." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                                        <TextBlock Text="Controle separado" FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Ajustado de forma independente dos planos de energia para manter o controle total." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
                                     </StackPanel>
                                 </Border>
                             </Grid>
@@ -810,20 +810,35 @@
                         </StackPanel>
 
                         <!-- =============================================================== -->
-                        <!-- VIEW 4: DEBLOAT 6.0 — FULL SCM SERVICES + GRANULAR CHECKLIST    -->
+                        <!-- VIEW 4: DEBLOAT E LIMPEZA — PRÉ-DEBLOAT + SERVIÇOS + CHECKLIST  -->
                         <!-- =============================================================== -->
                         <StackPanel Visibility="{Binding IsDebloatChecklistView, Converter={StaticResource BoolToVis}}">
-                            <!-- IGNITE 6.0 Full Windows Services Inventory (AC213-AC221, assets_60/01 & 02) -->
+                            <!-- 1-Click Recommended Pre-Debloat Preset Card -->
+                            <Border Background="{DynamicResource PrimaryPillBgBrush}" BorderBrush="{DynamicResource PrimaryPillBorderBrush}"
+                                    BorderThickness="{DynamicResource CardBorderThickness}" CornerRadius="14" Padding="18,14" Margin="0,0,0,14">
+                                <DockPanel>
+                                    <Button DockPanel.Dock="Right" Content="Pré-debloat Recomendado"
+                                            Command="{Binding ApplyRecommendedPreDebloatPresetCommand}"
+                                            Style="{StaticResource PrimaryButtonStyle}" Height="40" Padding="18,0" VerticalAlignment="Center" Margin="14,0,0,0" />
+                                    <StackPanel VerticalAlignment="Center">
+                                        <TextBlock Text="Pré-debloat Recomendado em 1 clique" FontFamily="{StaticResource DisplayFont}" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" />
+                                        <TextBlock Text="Marca automaticamente apenas serviços opcionais sem uso, programas extras da inicialização e arquivos temporários antigos. Nunca mexe no antivírus, Windows Update, rede, som ou seus arquivos pessoais — e só aplica depois da sua confirmação."
+                                                   FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" Margin="0,4,0,0" />
+                                    </StackPanel>
+                                </DockPanel>
+                            </Border>
+
+                            <!-- Full Windows Services Inventory -->
                             <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,0,14">
                                 <StackPanel>
                                     <StackPanel Margin="0,0,0,10">
-                                        <TextBlock Text="Serviços do Windows (análise completa e seleção livre)" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" TextWrapping="Wrap" />
+                                        <TextBlock Text="Serviços opcionais do Windows" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource TextBrush}" TextWrapping="Wrap" />
                                         <TextBlock Text="{Binding FullServicesSelectionSummary}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,8" />
                                         <WrapPanel>
                                             <Button Content="Analisar serviços" Command="{Binding InspectFullServicesInventoryCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
-                                            <Button Content="Selecionar elegíveis" Command="{Binding SelectAllVisibleEligibleServicesCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
+                                            <Button Content="Marcar disponíveis" Command="{Binding SelectAllVisibleEligibleServicesCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
                                             <Button Content="Limpar seleção" Command="{Binding ClearFullServiceSelectionCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
-                                            <Button Content="Restaurar alterações" Command="{Binding RestoreOptionalServicesCasCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
+                                            <Button Content="Restaurar serviços" Command="{Binding RestoreOptionalServicesCasCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
                                             <Button Content="Revisar e aplicar" Command="{Binding ReviewSelectedFullServicesCommand}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,0,6" />
                                         </WrapPanel>
                                     </StackPanel>
@@ -997,14 +1012,14 @@
                                 <Border Grid.Column="2" Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
                                         <TextBlock Text="Escopo e garantias" FontSize="16" FontWeight="Bold" Margin="0,0,0,12" />
-                                        <TextBlock Text="Exclusões manuais" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
-                                        <TextBlock Text="Desmarcar um item o preserva excluído mesmo ao usar 'Selecionar todos elegíveis' (AC68)." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,12" />
+                                        <TextBlock Text="O que você desmarcar fica preservado" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Se você desmarcar um item, o IGNITE respeita sua escolha e não volta a marcar sozinho." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,12" />
 
-                                        <TextBlock Text="Itens R2" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
-                                        <TextBlock Text="Exigem confirmação individual; WebView2, Defender e sistema ficam sempre bloqueados." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,12" />
+                                        <TextBlock Text="Itens importantes" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Mudanças importantes sempre pedem confirmação. Antivírus, Windows Update e recursos essenciais ficam sempre protegidos." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,12" />
 
-                                        <TextBlock Text="Inventário" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
-                                        <TextBlock Text="Qualquer alteração no inventário invalida o hash do plano automaticamente." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
+                                        <TextBlock Text="Cópia de segurança" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Toda alteração de serviço ou inicialização salva o estado anterior para você desfazer quando quiser." FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,3,0,0" />
                                     </StackPanel>
                                 </Border>
                             </Grid>
@@ -1327,9 +1342,9 @@
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
                                     <StackPanel>
-                                        <TextBlock Text="Temperatura GPU" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Temperatura da GPU" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding MonGpuTempText}" FontFamily="{StaticResource DisplayFont}" FontSize="26" FontWeight="Bold" Typography.NumeralAlignment="Tabular" Margin="0,4,0,2" />
-                                        <TextBlock Text="API oficial user-mode (sem kernel)" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Leitura oficial da placa de vídeo" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                     </StackPanel>
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}">
@@ -1363,7 +1378,7 @@
 
                             <Border Style="{StaticResource CardBorderStyle}">
                                 <StackPanel>
-                                    <TextBlock Text="Provedores e sensores oficiais (zero driver de kernel)" FontSize="15" FontWeight="Bold" Margin="0,0,0,8" />
+                                    <TextBlock Text="Sensores oficiais do computador" FontSize="15" FontWeight="Bold" Margin="0,0,0,8" />
                                     <TextBlock Text="{Binding MonVendorRuntimeText}" FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" Margin="0,0,0,6" />
                                     <TextBlock Text="{Binding MonStorageDetailsText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" />
                                 </StackPanel>
@@ -1377,30 +1392,30 @@
                             <UniformGrid Columns="4" Margin="0,0,0,14">
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
                                     <StackPanel>
-                                        <TextBlock Text="FPS Apresentado" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="FPS em tempo real" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding LiveFpsDisplay}" FontFamily="{StaticResource DisplayFont}" FontSize="28" FontWeight="Bold" Typography.NumeralAlignment="Tabular" Margin="0,4,0,2" />
                                         <TextBlock Text="{Binding LiveFpsSampleBadge}" FontSize="11" Foreground="{DynamicResource SecondaryTextBrush}" />
                                     </StackPanel>
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
                                     <StackPanel>
-                                        <TextBlock Text="FPS Exibido" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="FPS exibido na tela" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding LiveDisplayedFpsDisplay}" FontFamily="{StaticResource DisplayFont}" FontSize="28" FontWeight="Bold" Typography.NumeralAlignment="Tabular" Margin="0,4,0,2" />
-                                        <TextBlock Text="Separado do apresentado" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Quadros efetivamente mostrados no monitor" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
                                     </StackPanel>
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,12,0">
                                     <StackPanel>
-                                        <TextBlock Text="1% Low (FPS)" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Mínimo fluido (quedas)" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding LiveOnePercentLowDisplay}" FontFamily="{StaticResource DisplayFont}" FontSize="28" FontWeight="Bold" Typography.NumeralAlignment="Tabular" Margin="0,4,0,2" />
-                                        <TextBlock Text="Média do 1% mais lento" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Velocidade nos momentos mais pesados" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
                                     </StackPanel>
                                 </Border>
                                 <Border Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
-                                        <TextBlock Text="Frametime P99" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Picos de atraso (ms)" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" />
                                         <TextBlock Text="{Binding LiveP99Display}" FontFamily="{StaticResource DisplayFont}" FontSize="28" FontWeight="Bold" Typography.NumeralAlignment="Tabular" Margin="0,4,0,2" />
-                                        <TextBlock Text="Percentil 99 determinístico" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
+                                        <TextBlock Text="Quanto menor, mais liso está o jogo" FontSize="11" Foreground="{DynamicResource MutedTextBrush}" />
                                     </StackPanel>
                                 </Border>
                             </UniformGrid>
@@ -1408,17 +1423,17 @@
                             <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,0,14">
                                 <StackPanel>
                                     <DockPanel Margin="0,0,0,10">
-                                        <TextBlock Text="Frametime recente (ms) — ETW DXGI/D3D9 nativo &amp; PresentMon (sem injeção)" FontSize="15" FontWeight="Bold" />
+                                        <TextBlock Text="Estabilidade dos quadros ao vivo (modo seguro para anti-cheat)" FontSize="15" FontWeight="Bold" />
                                         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
                                             <Button Content="{Binding HudToggleButtonLabel}" Command="{Binding ToggleHudOverlayCommand}" Style="{StaticResource PrimaryButtonStyle}" Padding="14,7" Margin="0,0,8,0" />
-                                            <Button Content="Alternar Click-Through / Arrastar" Command="{Binding ToggleHudClickThroughCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
-                                            <Button Content="Importar CSV para HUD" Command="{Binding ImportCsvToHudCommand}" Style="{StaticResource SecondaryButtonStyle}" />
+                                            <Button Content="Fixar / Arrastar janelinha" Command="{Binding ToggleHudClickThroughCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
+                                            <Button Content="Importar gravação de teste" Command="{Binding ImportCsvToHudCommand}" Style="{StaticResource SecondaryButtonStyle}" />
                                         </StackPanel>
                                     </DockPanel>
                                     <controls:SparklineControl Values="{Binding FpsFrametimeSparkline}" Stroke="{DynamicResource PrimaryBrush}" Height="100" Margin="0,0,0,10" />
                                     <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
-                                        <Button Content="Iniciar captura ao vivo (ETW)" Command="{Binding StartPresentMonCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
-                                        <Button Content="Parar captura" Command="{Binding StopPresentMonCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" />
+                                        <Button Content="Iniciar medidor ao vivo" Command="{Binding StartPresentMonCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
+                                        <Button Content="Parar medidor" Command="{Binding StopPresentMonCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" />
                                     </StackPanel>
                                     <TextBlock Text="{Binding PresentMonStatusText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" />
                                 </StackPanel>
@@ -1432,29 +1447,29 @@
                             <!-- IGNITE 5.5 Diagnóstico de Métricas Sincronizadas (AC203-AC206) -->
                             <Border Style="{StaticResource CardBorderStyle}" Margin="0,0,0,14">
                                 <StackPanel>
-                                    <TextBlock Text="Diagnóstico de métricas sincronizadas (snapshot único 5.5)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,10" />
+                                    <TextBlock Text="Velocidade de atualização das leituras" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,10" />
                                     <UniformGrid Columns="4" Margin="0,0,0,10">
                                         <Border Background="{DynamicResource ElevatedBrush}" CornerRadius="8" Padding="10,8" Margin="0,0,8,0">
                                             <StackPanel>
-                                                <TextBlock Text="Intervalo" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                                <TextBlock Text="Intervalo de leitura" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                                 <TextBlock Text="{Binding MetricsDiagIntervalText}" FontSize="18" FontWeight="Bold" Margin="0,2,0,0" />
                                             </StackPanel>
                                         </Border>
                                         <Border Background="{DynamicResource ElevatedBrush}" CornerRadius="8" Padding="10,8" Margin="0,0,8,0">
                                             <StackPanel>
-                                                <TextBlock Text="Idade p95" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                                <TextBlock Text="Atraso máximo dos dados" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                                 <TextBlock Text="{Binding MetricsDiagAgeP95Text}" FontSize="15" FontWeight="Bold" Margin="0,2,0,0" />
                                             </StackPanel>
                                         </Border>
                                         <Border Background="{DynamicResource ElevatedBrush}" CornerRadius="8" Padding="10,8" Margin="0,0,8,0">
                                             <StackPanel>
-                                                <TextBlock Text="Render p95" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                                <TextBlock Text="Tempo para desenhar tela" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                                 <TextBlock Text="{Binding MetricsDiagRenderP95Text}" FontSize="15" FontWeight="Bold" Margin="0,2,0,0" />
                                             </StackPanel>
                                         </Border>
                                         <Border Background="{DynamicResource ElevatedBrush}" CornerRadius="8" Padding="10,8">
                                             <StackPanel>
-                                                <TextBlock Text="Pipeline / Drops" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
+                                                <TextBlock Text="Leituras concluídas" FontSize="11.5" Foreground="{DynamicResource MutedTextBrush}" />
                                                 <TextBlock Text="{Binding MetricsDiagLagAndDropsText}" FontSize="12.5" FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,2,0,0" />
                                             </StackPanel>
                                         </Border>
@@ -1479,24 +1494,24 @@
 
                                 <Border Grid.Column="0" Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
-                                        <TextBlock Text="Captura WPR / ETW sob demanda" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,6" />
+                                        <TextBlock Text="Gravação rápida de diagnóstico do Windows (15s)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,6" />
                                         <TextBlock Text="{Binding WprStatusText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,0,0,12" />
                                         <StackPanel Orientation="Horizontal">
-                                            <Button Content="Iniciar captura WPR (15s)" Command="{Binding RunBoundedWprCaptureCommand}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,8,0" />
-                                            <Button Content="Cancelar captura" Command="{Binding CancelWprCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" />
+                                            <Button Content="Gravar diagnóstico (15s)" Command="{Binding RunBoundedWprCaptureCommand}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,8,0" />
+                                            <Button Content="Cancelar" Command="{Binding CancelWprCaptureCommand}" Style="{StaticResource SecondaryButtonStyle}" />
                                         </StackPanel>
                                     </StackPanel>
                                 </Border>
 
                                 <Border Grid.Column="2" Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
-                                        <TextBlock Text="Workload Balance 2.0 (regras reversíveis)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,6" />
+                                        <TextBlock Text="Prioridade segura para jogos e apps de fundo" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,6" />
                                         <TextBlock Text="{Binding WorkloadRulesSummaryText}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,0,0,12" />
                                         <WrapPanel>
-                                            <Button Content="AboveNormal (jogo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="AboveNormal" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
-                                            <Button Content="BelowNormal (fundo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="BelowNormal" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
-                                            <Button Content="EcoQoS (fundo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="EcoQoS" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
-                                            <Button Content="Restaurar todas (CAS)" Command="{Binding RestoreAllWorkloadRulesCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
+                                            <Button Content="Prioridade alta segura (jogo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="AboveNormal" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
+                                            <Button Content="Prioridade baixa (app de fundo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="BelowNormal" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
+                                            <Button Content="Modo economia (app de fundo)" Command="{Binding ApplyWorkloadRuleForSelectedProcessCommand}" CommandParameter="EcoQoS" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,6,6" />
+                                            <Button Content="Restaurar prioridades" Command="{Binding RestoreAllWorkloadRulesCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
                                         </WrapPanel>
                                     </StackPanel>
                                 </Border>
@@ -1504,14 +1519,14 @@
 
                             <Border Style="{StaticResource CardBorderStyle}">
                                 <StackPanel>
-                                    <TextBlock Text="OBS Studio WebSocket local (127.0.0.1 • somente leitura GetStats)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,8" />
+                                    <TextBlock Text="Conexão local com OBS Studio (opcional • somente leitura)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,8" />
                                     <WrapPanel Margin="0,0,0,10">
                                         <TextBlock Text="Porta local:" VerticalAlignment="Center" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,8,0" />
                                         <TextBox Text="{Binding ObsLocalPort, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource ThemedTextBoxStyle}" Width="80" Margin="0,0,14,0" />
-                                        <TextBlock Text="Senha opcional (DPAPI):" VerticalAlignment="Center" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,8,0" />
+                                        <TextBlock Text="Senha do OBS (opcional):" VerticalAlignment="Center" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,8,0" />
                                         <TextBox Text="{Binding ObsPasswordInput, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource ThemedTextBoxStyle}" Width="180" Margin="0,0,10,0" />
-                                        <Button Content="Salvar (DPAPI)" Command="{Binding SaveObsLocalConfigCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
-                                        <Button Content="Consultar OBS local" Command="{Binding QueryObsLocalStatsCommand}" Style="{StaticResource PrimaryButtonStyle}" />
+                                        <Button Content="Salvar senha" Command="{Binding SaveObsLocalConfigCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,0" />
+                                        <Button Content="Testar conexão OBS" Command="{Binding QueryObsLocalStatsCommand}" Style="{StaticResource PrimaryButtonStyle}" />
                                     </WrapPanel>
                                     <TextBlock Text="{Binding ObsStatusText}" FontSize="12.5" Foreground="{DynamicResource TextBrush}" TextWrapping="Wrap" Margin="0,0,0,6" />
                                     <TextBlock Text="{Binding TikTokStatusNote}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" />
@@ -1532,33 +1547,33 @@
 
                                 <Border Grid.Column="0" Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
-                                        <TextBlock Text="Agente de sessão e bandeja (opt-in)" FontSize="16" FontWeight="Bold" Margin="0,0,0,12" />
-                                        <CheckBox Content="Manter agente de monitoramento em segundo plano" IsChecked="{Binding BackgroundAgentEnabled}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
-                                        <CheckBox Content="Minimizar para a bandeja do sistema ao fechar janela" IsChecked="{Binding MinimizeToTrayOnClose}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
-                                        <CheckBox Content="Iniciar minimizado na bandeja junto com o Windows (HKCU\Run)" IsChecked="{Binding StartWithWindows}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
-                                        <CheckBox Content="Reaplicar perfis R1 homologados no logon/retorno (opt-in, com CAS)" IsChecked="{Binding ReapplyApprovedProfilesOnLogon}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
-                                        <CheckBox Content="Animação leve de abertura (pulada em alto contraste / movimento reduzido)" IsChecked="{Binding SplashAnimationEnabled}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,14" />
+                                        <TextBlock Text="Execução em segundo plano e inicialização" FontSize="16" FontWeight="Bold" Margin="0,0,0,12" />
+                                        <CheckBox Content="Manter monitoramento leve em segundo plano" IsChecked="{Binding BackgroundAgentEnabled}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
+                                        <CheckBox Content="Minimizar para o ícone perto do relógio ao fechar a janela" IsChecked="{Binding MinimizeToTrayOnClose}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
+                                        <CheckBox Content="Abrir minimizado automaticamente ao ligar o Windows" IsChecked="{Binding StartWithWindows}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
+                                        <CheckBox Content="Reaplicar ajustes seguros salvos ao entrar no Windows" IsChecked="{Binding ReapplyApprovedProfilesOnLogon}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,10" />
+                                        <CheckBox Content="Animação leve ao abrir o aplicativo" IsChecked="{Binding SplashAnimationEnabled}" Foreground="{DynamicResource TextBrush}" Margin="0,0,0,14" />
 
                                         <WrapPanel>
-                                            <Button Content="Aplicar e verificar readback" Command="{Binding ApplyBackgroundAgentSettingsCommand}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,8,8" />
+                                            <Button Content="Salvar e confirmar" Command="{Binding ApplyBackgroundAgentSettingsCommand}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,8,8" />
                                             <Button Content="Pausar / retomar monitoramento" Command="{Binding ToggleAgentPauseCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,8" />
-                                            <Button Content="Sair completamente" Command="{Binding ExitAgentCompletelyCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,8" />
+                                            <Button Content="Encerrar aplicativo" Command="{Binding ExitAgentCompletelyCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,8" />
                                         </WrapPanel>
                                     </StackPanel>
                                 </Border>
 
                                 <Border Grid.Column="2" Style="{StaticResource CardBorderStyle}">
                                     <StackPanel>
-                                        <TextBlock Text="Verificação independente (readback)" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,10" />
-                                        <TextBlock Text="Estado atual do agente" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Status confirmado no Windows" FontSize="15.5" FontWeight="Bold" Margin="0,0,0,10" />
+                                        <TextBlock Text="Monitoramento atual" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding AgentStatusBadgeText}" FontSize="13.5" FontWeight="Bold" Foreground="{DynamicResource SuccessBrush}" Margin="0,2,0,12" />
 
-                                        <TextBlock Text="Registro de inicialização Windows" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Inicialização com o Windows" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding StartupReadbackSummary}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,12" />
 
-                                        <TextBlock Text="Reaplicação segura (background_policy.json)" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
+                                        <TextBlock Text="Reaplicação automática de perfis" FontSize="12" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                         <TextBlock Text="{Binding SafeReapplyStatusSummary}" FontSize="12" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,2,0,12" />
-                                        <Button Content="Simular reaplicação segura (dry-run)" Command="{Binding TestSafeReapplyDryRunCommand}" Style="{StaticResource SecondaryButtonStyle}" HorizontalAlignment="Left" />
+                                        <Button Content="Testar verificação sem aplicar" Command="{Binding TestSafeReapplyDryRunCommand}" Style="{StaticResource SecondaryButtonStyle}" HorizontalAlignment="Left" />
                                     </StackPanel>
                                 </Border>
                             </Grid>
@@ -1598,12 +1613,11 @@
 
                             <Border Style="{StaticResource CardBorderStyle}">
                                 <StackPanel>
-                                    <TextBlock Text="Cadeia criptográfica de atualização (GitHub Releases + ECDSA P-256 / AC96–AC104)" FontSize="15" FontWeight="Bold" Margin="0,0,0,10" />
-                                    <TextBlock Text="• Publicação automatizada via GitHub Actions (.github/workflows/release-ignite.yml) e CLI Ignite.ReleasePublisher (keygen / configure / sign / serve)." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
-                                    <TextBlock Text="• Assinatura destacada (ECDSA P-256/P-384 ou RSA-PSS SHA-256) verificada sobre os bytes exatos de manifest.json com chave pública pinada em config/update_channel.json." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
-                                    <TextBlock Text="• Anti-downgrade (SemVer estável > atual) e anti-replay (sequence monotônica > atual + janela issued_utc &lt;= now &lt; expires_utc)." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
-                                    <TextBlock Text="• Allowlist HTTPS (porta 443, validação de redirecionamentos), SHA-256 + tamanho exato, WinVerifyTrust Authenticode + publicador." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
-                                    <TextBlock Text="• Staging em diretório com ACL restrita ao usuário/Admin/SYSTEM + Backup Online SQLite automático antes de instalar." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" />
+                                    <TextBlock Text="Como o IGNITE protege suas atualizações" FontSize="15" FontWeight="Bold" Margin="0,0,0,10" />
+                                    <TextBlock Text="• Confere a assinatura digital oficial antes de baixar qualquer nova versão." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
+                                    <TextBlock Text="• Impede versões antigas ou arquivos adulterados de serem instalados." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
+                                    <TextBlock Text="• Verifica a integridade completa do instalador baixado antes de abrir." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,4" TextWrapping="Wrap" />
+                                    <TextBlock Text="• Cria automaticamente uma cópia de segurança do seu histórico antes de atualizar." FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" />
                                 </StackPanel>
                             </Border>
                         </StackPanel>
@@ -1843,17 +1857,17 @@
                                     </DockPanel>
                                     <TextBlock Text="{Binding RepairStatusBanner}" FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" Margin="0,0,0,14" />
 
-                                    <TextBlock Text="1. Diagnóstico somente leitura (R0)" FontSize="12.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
+                                    <TextBlock Text="1. Diagnóstico somente leitura (não altera nada)" FontSize="12.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
                                     <WrapPanel Margin="0,0,0,12">
-                                        <Button Content="DISM /CheckHealth" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.check" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
-                                        <Button Content="DISM /ScanHealth" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.scan" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
-                                        <Button Content="SFC /verifyonly" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.sfc.verify" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
+                                        <Button Content="Checagem rápida do Windows" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.check" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
+                                        <Button Content="Verificação completa da imagem" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.scan" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,8,6" />
+                                        <Button Content="Verificar arquivos do sistema" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.sfc.verify" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
                                     </WrapPanel>
 
-                                    <TextBlock Text="2. Reparação ordenada (R2 • exige confirmação explícita • sem rollback universal)" FontSize="12.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
+                                    <TextBlock Text="2. Reparação guiada (pede confirmação antes de iniciar)" FontSize="12.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
                                     <WrapPanel>
-                                        <Button Content="Passo 1: DISM /RestoreHealth (R2)" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.restore" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,10,6" />
-                                        <Button Content="Passo 2: SFC /scannow (após DISM OK)" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.sfc.repair" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
+                                        <Button Content="Passo 1: Reparar imagem do Windows" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.dism.restore" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,10,6" />
+                                        <Button Content="Passo 2: Reparar arquivos do sistema" Command="{Binding RequestRepairActionCommand}" CommandParameter="repair.sfc.repair" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
                                     </WrapPanel>
                                 </StackPanel>
                             </Border>
@@ -2052,10 +2066,10 @@
                                     <TextBlock Text="{Binding BoostCapabilitySummary}" FontSize="12.5" Foreground="{DynamicResource SecondaryTextBrush}" TextWrapping="Wrap" Margin="0,0,0,12" />
                                     <WrapPanel Margin="0,0,0,12">
                                         <ComboBox SelectedIndex="{Binding SelectedBoostPresetIndex}" Width="380" Margin="0,0,12,6" AutomationProperties.Name="Perfil de energia na tomada">
-                                            <ComboBoxItem Content="Equilibrado / padrão do fabricante" />
-                                            <ComboBoxItem Content="Desempenho adaptativo na tomada (mantém turbo de fábrica)" />
-                                            <ComboBoxItem Content="Boost de fábrica CA (PERFBOOSTMODE + PROCFREQMAX dentro dos limites OEM)" />
-                                            <ComboBoxItem Content="Máximo desempenho na tomada (requer telemetria térmica válida)" />
+                                            <ComboBoxItem Content="Equilibrado (padrão do Windows)" />
+                                            <ComboBoxItem Content="Desempenho adaptativo na tomada (recomendado)" />
+                                            <ComboBoxItem Content="Modo turbo de fábrica na tomada (sem overclock arriscado)" />
+                                            <ComboBoxItem Content="Máximo desempenho na tomada (exige sensor de temperatura)" />
                                         </ComboBox>
                                         <Button Content="Aplicar perfil de energia" Command="{Binding ApplyNativeCpuBoostCommand}" IsEnabled="{Binding BoostCanApply}" Style="{StaticResource PrimaryButtonStyle}" Margin="0,0,8,6" />
                                         <Button Content="Restaurar plano anterior" Command="{Binding RestoreCpuBoostCasCommand}" Style="{StaticResource SecondaryButtonStyle}" Margin="0,0,0,6" />
@@ -2435,15 +2449,15 @@
                             <!-- IGNITE 4.0 Action Ledger (F17) -->
                             <Border Visibility="{Binding IsRecoveryView, Converter={StaticResource BoolToVis}}" Style="{StaticResource CardBorderStyle}" Margin="0,0,0,14">
                                 <StackPanel>
-                                    <TextBlock Text="Action Ledger (execuções reais, readback e durabilidade)" FontSize="15" FontWeight="Bold" Margin="0,0,0,8" />
+                                    <TextBlock Text="Histórico de alterações verificadas" FontSize="15" FontWeight="Bold" Margin="0,0,0,8" />
                                     <DataGrid ItemsSource="{Binding ActionLedgerRows}" Style="{StaticResource NexcoreDataGridStyle}" MaxHeight="200">
                                         <DataGrid.Columns>
                                             <DataGridTextColumn Header="Ação" Binding="{Binding ActionId}" Width="1.2*" />
-                                            <DataGridTextColumn Header="Alvo" Binding="{Binding Scope}" Width="1*" />
-                                            <DataGridTextColumn Header="Estado" Binding="{Binding StateLabel}" Width="0.8*" />
-                                            <DataGridTextColumn Header="Durabilidade" Binding="{Binding DurabilityLabel}" Width="0.9*" />
+                                            <DataGridTextColumn Header="Item" Binding="{Binding Scope}" Width="1*" />
+                                            <DataGridTextColumn Header="Situação" Binding="{Binding StateLabel}" Width="0.8*" />
+                                            <DataGridTextColumn Header="Duração" Binding="{Binding DurabilityLabel}" Width="0.9*" />
                                             <DataGridTextColumn Header="Antes -> Depois" Binding="{Binding BeforeAfterSummary}" Width="1.5*" />
-                                            <DataGridTextColumn Header="Readback" Binding="{Binding ReadbackUtcLabel}" Width="0.8*" />
+                                            <DataGridTextColumn Header="Confirmado em" Binding="{Binding ReadbackUtcLabel}" Width="0.8*" />
                                         </DataGrid.Columns>
                                     </DataGrid>
                                 </StackPanel>
@@ -2536,14 +2550,14 @@
                     <ScrollViewer VerticalScrollBarVisibility="Auto">
                         <StackPanel>
                             <DockPanel Margin="0,0,0,10">
-                                <TextBlock Text="Otimização • prévia (OP01)" FontFamily="{StaticResource DisplayFont}" FontSize="20" FontWeight="Bold" />
+                                <TextBlock Text="Prévia da otimização" FontFamily="{StaticResource DisplayFont}" FontSize="20" FontWeight="Bold" />
                                 <Border Background="{DynamicResource PrimaryPillBgBrush}" BorderBrush="{DynamicResource PrimaryPillBorderBrush}" BorderThickness="{DynamicResource CardBorderThickness}" CornerRadius="8" Padding="10,4" HorizontalAlignment="Right">
                                     <TextBlock Text="{Binding PlanPreviewHash}" FontSize="11.5" FontWeight="SemiBold" Foreground="{DynamicResource SecondaryTextBrush}" />
                                 </Border>
                             </DockPanel>
                             <TextBlock Text="{Binding PlanPreviewSummary}" FontSize="13" Foreground="{DynamicResource MutedTextBrush}" TextWrapping="Wrap" Margin="0,0,0,14" />
 
-                            <TextBlock Text="Unidades seguras incluídas neste plano" FontSize="13.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
+                            <TextBlock Text="Ajustes seguros prontos para aplicar" FontSize="13.5" FontWeight="Bold" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,0,0,6" />
                             <ItemsControl ItemsSource="{Binding PlanActionableUnits}" Margin="0,0,0,14">
                                 <ItemsControl.ItemTemplate>
                                     <DataTemplate>
@@ -2560,7 +2574,7 @@
                                 </ItemsControl.ItemTemplate>
                             </ItemsControl>
 
-                            <TextBlock Text="Excluído do fluxo rápido (política flow_contract.json)" FontSize="13.5" FontWeight="Bold" Foreground="{DynamicResource WarningBrush}" Margin="0,0,0,6" />
+                            <TextBlock Text="Itens mantidos fora da otimização rápida por segurança" FontSize="13.5" FontWeight="Bold" Foreground="{DynamicResource WarningBrush}" Margin="0,0,0,6" />
                             <ItemsControl ItemsSource="{Binding PlanExcludedUnits}" Margin="0,0,0,18">
                                 <ItemsControl.ItemTemplate>
                                     <DataTemplate>
@@ -2632,7 +2646,7 @@
                 <Border MaxWidth="780" MaxHeight="560" Margin="24" Style="{StaticResource CardBorderStyle}" VerticalAlignment="Center" HorizontalAlignment="Center" Padding="22">
                     <ScrollViewer VerticalScrollBarVisibility="Auto">
                         <StackPanel>
-                            <TextBlock Text="Otimização • resultado (OP03)" FontFamily="{StaticResource DisplayFont}" FontSize="21" FontWeight="Bold" />
+                            <TextBlock Text="Resultado da otimização" FontFamily="{StaticResource DisplayFont}" FontSize="21" FontWeight="Bold" />
                             <TextBlock Text="{Binding ReportMetaLine}" FontSize="12" Foreground="{DynamicResource SecondaryTextBrush}" Margin="0,4,0,8" />
                             <TextBlock Text="{Binding ReportExecutiveSummary}" FontSize="13" Foreground="{DynamicResource TextBrush}" TextWrapping="Wrap" Margin="0,0,0,14" />
 

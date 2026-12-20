@@ -265,7 +265,7 @@ public sealed class NativeEtwFpsSession : IDisposable
             _pinnedPid = targetPid ?? 0;
             _activePid = targetPid ?? 0;
             _lastPresentQpc = 0;
-            _activeProcessName = targetPid.HasValue ? TryGetProcessName(targetPid.Value) : "Auto (janela em foco)";
+            _activeProcessName = targetPid.HasValue ? TryGetProcessName(targetPid.Value) : "Automático (janela do jogo)";
 
             int propsSize = Marshal.SizeOf<EVENT_TRACE_PROPERTIES>() + 1024;
             nint pProps = Marshal.AllocHGlobal(propsSize);
@@ -281,8 +281,8 @@ public sealed class NativeEtwFpsSession : IDisposable
                 if (rc != 0)
                 {
                     string msg = rc == 5
-                        ? "Captura ETW nativa exige permissão de Performance Log Users ou sessão elevada (use PresentMon.exe ou importação CSV)."
-                        : $"StartTraceW retornou código Win32 {rc}.";
+                        ? "A medição de FPS ao vivo precisa de permissão de monitoramento de desempenho ou execução como administrador."
+                        : $"Não foi possível iniciar o medidor de FPS ao vivo (código {rc}).";
                     return (false, rc, msg);
                 }
 
@@ -340,7 +340,7 @@ public sealed class NativeEtwFpsSession : IDisposable
                 };
                 _consumerThread.Start();
 
-                return (true, 0, $"Captura ETW nativa ativa (DXGI/D3D9 sem injeção • {_activeProcessName}).");
+                return (true, 0, $"Medidor de FPS ao vivo ativo (modo seguro • {_activeProcessName}).");
             }
             finally
             {
@@ -521,7 +521,7 @@ public sealed class NativeEtwFpsSession : IDisposable
                 Flags = WNODE_FLAG_TRACED_GUID,
                 ClientContext = 1 // QPC high-resolution timer
             },
-            BufferSize = 64,
+            BufferSize = 16,
             MinimumBuffers = 4,
             MaximumBuffers = 16,
             LogFileMode = EVENT_TRACE_REAL_TIME_MODE,

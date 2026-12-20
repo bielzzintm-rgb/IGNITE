@@ -66,7 +66,7 @@ public sealed class AdaptiveMonitorService : IDisposable
 
     private CancellationTokenSource? _cts;
     private Task? _loopTask;
-    private int _activeIntervalMs = 1000;
+    private int _activeIntervalMs = 850;
     private int _backgroundIntervalMs = 10000;
     private bool _isBackground;
     private bool _isPaused;
@@ -300,7 +300,9 @@ public sealed class AdaptiveMonitorService : IDisposable
                 ? 2000
                 : _isBackground
                     ? _backgroundIntervalMs
-                    : (_isBenchmarkOrGamingReduced ? Math.Max(_activeIntervalMs * 2, 2000) : _activeIntervalMs);
+                    : (tick == 1 && _lastWarming)
+                        ? 250
+                        : (_isBenchmarkOrGamingReduced ? Math.Max(_activeIntervalMs * 2, 1800) : _activeIntervalMs);
 
             try
             {

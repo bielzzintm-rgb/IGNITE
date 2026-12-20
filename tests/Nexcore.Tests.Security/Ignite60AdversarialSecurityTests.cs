@@ -186,16 +186,22 @@ public sealed class Ignite60AdversarialSecurityTests
     {
         string repoRoot = FindRepoRoot();
         var cfg = IndependentDriverCatalogService.LoadDriverFeedConfigFromAppDirectory(repoRoot);
-        Assert.False(cfg.Configured);
-        Assert.Null(cfg.ManifestUrl);
+        Assert.True(cfg.Configured);
+        Assert.NotNull(cfg.ManifestUrl);
+        Assert.StartsWith("https://github.com/bielzzintm-rgb/IGNITE/", cfg.ManifestUrl!, StringComparison.OrdinalIgnoreCase);
+        Assert.False(string.IsNullOrWhiteSpace(cfg.DedicatedPublicKeyPem));
 
-        var svc = new IndependentDriverCatalogService(cfg);
-        var scan = svc.RunDefaultIndependentScan(presentDevices: []);
+        // Ensure driver catalog dedicated public key is strictly distinct from app updater public key!
+        var appUpdCfg = AppUpdaterService.LoadChannelConfigFromAppDirectory(repoRoot);
+        Assert.NotEqual(appUpdCfg.PinnedManifestKey, cfg.DedicatedPublicKeyPem);
 
-        Assert.Equal(0, scan.WuaInvocationsDuringScan);
-        Assert.Equal(0, svc.WuaInvocationCount);
-        Assert.False(scan.CatalogConfigured);
-        Assert.Equal("catalog_unavailable", scan.ProviderUsed);
+        // Unconfigured config MUST still fail closed with catalog_unavailable and 0 WUA calls!
+        var uncfgSvc = new IndependentDriverCatalogService(DriverFeedConfig.DefaultUnconfigured);
+        var uncfgScan = uncfgSvc.RunDefaultIndependentScan(presentDevices: []);
+        Assert.Equal(0, uncfgScan.WuaInvocationsDuringScan);
+        Assert.Equal(0, uncfgSvc.WuaInvocationCount);
+        Assert.False(uncfgScan.CatalogConfigured);
+        Assert.Equal("catalog_unavailable", uncfgScan.ProviderUsed);
     }
 
     [Fact]
@@ -245,8 +251,8 @@ public sealed class Ignite60AdversarialSecurityTests
                 PinnedManifestKey = pubPem
             };
             using var updater = new AppUpdaterService(journal, policy);
-            Assert.Equal("6.0.1", updater.CurrentBuild.Version);
-            Assert.Equal(5, updater.CurrentBuild.Sequence);
+            Assert.Equal("6.0.2", updater.CurrentBuild.Version);
+            Assert.Equal(6, updater.CurrentBuild.Sequence);
 
             byte[] SignManifest(string version, int sequence, out string sigB64)
             {
@@ -275,15 +281,18 @@ public sealed class Ignite60AdversarialSecurityTests
             byte[] m55 = SignManifest("5.5.0", 3, out string s55);
             Assert.Equal("VERSION_NOT_NEWER", updater.EvaluateDownloadedManifestBytes(m55, s55, FixedNow).ReasonCode);
 
-            byte[] m60Same = SignManifest("6.0.1", 5, out string s60Same);
+            byte[] m601Old = SignManifest("6.0.1", 5, out string s601Old);
+            Assert.Equal("VERSION_NOT_NEWER", updater.EvaluateDownloadedManifestBytes(m601Old, s601Old, FixedNow).ReasonCode);
+
+            byte[] m60Same = SignManifest("6.0.2", 6, out string s60Same);
             var sameRes = updater.EvaluateDownloadedManifestBytes(m60Same, s60Same, FixedNow);
             Assert.False(sameRes.UpdateAvailable);
             Assert.Equal("UP_TO_DATE", sameRes.ReasonCode);
 
-            byte[] m61Replay = SignManifest("6.1.0", 5, out string s61Replay);
+            byte[] m61Replay = SignManifest("6.1.0", 6, out string s61Replay);
             Assert.Equal("SEQUENCE_REPLAY", updater.EvaluateDownloadedManifestBytes(m61Replay, s61Replay, FixedNow).ReasonCode);
 
-            byte[] m61Valid = SignManifest("6.1.0", 6, out string s61Valid);
+            byte[] m61Valid = SignManifest("6.1.0", 7, out string s61Valid);
             var okRes = updater.EvaluateDownloadedManifestBytes(m61Valid, s61Valid, FixedNow);
             Assert.True(okRes.UpdateAvailable);
             Assert.Equal("UPDATE_AVAILABLE", okRes.ReasonCode);

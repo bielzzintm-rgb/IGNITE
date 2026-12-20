@@ -21,7 +21,22 @@
   "preview_frozen": true,
   "native_manual_risk": "R1",
   "native_disable_risk": "R2",
-  "default_services_write_allowlist": [],
+  "default_services_write_allowlist": [
+    "RetailDemo",
+    "MapsBroker",
+    "Fax",
+    "RemoteRegistry",
+    "WalletService",
+    "PhoneSvc",
+    "WMPNetworkSvc",
+    "icssvc",
+    "WiaRpc",
+    "SEMgrSvc",
+    "SCardSvr",
+    "ScDeviceEnum",
+    "WpcMonSvc",
+    "workfolderssvc"
+  ],
   "restore": "CAS exact prior fields; no automatic start; separate runtime status",
   "criteria": "AC213–224"
 }

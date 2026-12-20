@@ -78,14 +78,14 @@ public sealed partial class MainViewModel
     // F22 FPS / HUD
     [ObservableProperty] private bool _isHudVisible;
     [ObservableProperty] private bool _hudClickThrough = true;
-    [ObservableProperty] private string _hudToggleButtonLabel = "Mostrar HUD externo";
+    [ObservableProperty] private string _hudToggleButtonLabel = "Mostrar medidor na tela";
     [ObservableProperty] private string _liveFpsDisplay = "N/D";
     [ObservableProperty] private string _liveDisplayedFpsDisplay = "N/D";
     [ObservableProperty] private string _liveOnePercentLowDisplay = "N/D";
     [ObservableProperty] private string _liveP99Display = "N/D";
-    [ObservableProperty] private string _liveFpsSampleBadge = "0 quadros • N/D";
+    [ObservableProperty] private string _liveFpsSampleBadge = "Aguardando jogo abrir";
     [ObservableProperty] private bool _liveFpsIsPreliminary = true;
-    [ObservableProperty] private string _presentMonStatusText = "Aguardando captura PresentMon externa ou CSV.";
+    [ObservableProperty] private string _presentMonStatusText = "Abra um jogo ou clique em 'Iniciar medidor ao vivo' para ver o FPS em tempo real.";
     [ObservableProperty] private bool _isPresentMonCapturing;
 
     // F23 Segundo plano & Bandeja
@@ -94,23 +94,23 @@ public sealed partial class MainViewModel
     [ObservableProperty] private bool _minimizeToTrayOnClose;
     [ObservableProperty] private bool _reapplyApprovedProfilesOnLogon;
     [ObservableProperty] private bool _splashAnimationEnabled = true;
-    [ObservableProperty] private string _startupReadbackSummary = "Desativado (padrão opt-in preservado).";
-    [ObservableProperty] private string _safeReapplyStatusSummary = "Reaplicação automática desativada por padrão (background_policy.json).";
+    [ObservableProperty] private string _startupReadbackSummary = "Desativado (só liga com o Windows se você marcar acima).";
+    [ObservableProperty] private string _safeReapplyStatusSummary = "Desativado por padrão — nada é reaplicado automaticamente sem sua escolha.";
 
-    // F24 Diagnóstico avançado (WPR/ETW + Workload 2.0 + OBS WebSocket local)
+    // F24 Diagnóstico avançado
     [ObservableProperty] private bool _isWprRunning;
-    [ObservableProperty] private string _wprStatusText = "Pronto para captura WPR/ETW limitada sob demanda (15s, nunca contínua em segundo plano).";
+    [ObservableProperty] private string _wprStatusText = "Pronto para gravar 15 segundos de diagnóstico do sistema sob demanda.";
     [ObservableProperty] private int _activeWorkloadRulesCount;
-    [ObservableProperty] private string _workloadRulesSummaryText = "Nenhuma regra ativa. Somente AboveNormal/BelowNormal/EcoQoS/CPU Sets com CAS (nunca High/Realtime ou anti-cheat).";
+    [ObservableProperty] private string _workloadRulesSummaryText = "Nenhuma regra de prioridade ativa. Nunca interfere em sistemas anti-cheat.";
     [ObservableProperty] private int _obsLocalPort = 4455;
     [ObservableProperty] private string _obsPasswordInput = string.Empty;
-    [ObservableProperty] private string _obsStatusText = "OBS WebSocket local não consultado (opcional, somente 127.0.0.1, leitura GetStats).";
-    [ObservableProperty] private string _tikTokStatusNote = "TikTok Live Studio: quadros descartados = N/D (sem API oficial local; monitorado apenas via CPU/GPU/RAM do processo).";
+    [ObservableProperty] private string _obsStatusText = "OBS Studio não conectado (opcional — usado apenas para ler estatísticas da sua live).";
+    [ObservableProperty] private string _tikTokStatusNote = "TikTok Live Studio: acompanhado pelo uso real de processador, placa de vídeo e memória.";
 
     // F25 Atualizações in-app (GitHub Releases + ECDSA P-256 + Download Progress)
     [ObservableProperty] private bool _autoCheckAppUpdates;
     [ObservableProperty] private string _updaterChannelStatus = "Canal não configurado";
-    [ObservableProperty] private string _updaterBuildSummary = "IGNITE 6.0.1-dev • seq 5 • canal stable • win-x64";
+    [ObservableProperty] private string _updaterBuildSummary = "IGNITE 6.0.2-dev • seq 6 • canal dev • win-x64";
     [ObservableProperty] private string _updaterFeedUrlDisplay = "Endpoint GitHub Releases: aguardando configuração em config/update_channel.json";
     // L-06 fix: honest cryptographic algorithm description matching AppUpdaterService (RSA-PSS + ECDSA P-256/P-384 SHA-256)
     [ObservableProperty] private string _updaterDetailText = "Canal oficial de atualizações (feed_url) e chave pública pinada ainda não configurados neste build dev. Todas as verificações criptográficas (RSA-PSS / ECDSA SHA-256, SemVer, sequence, SHA-256, WinVerifyTrust com revogação e backup SQLite) estão implementadas e validadas.";
@@ -202,7 +202,7 @@ public sealed partial class MainViewModel
     public void NotifyHudVisibilityChanged(bool visible)
     {
         IsHudVisible = visible;
-        HudToggleButtonLabel = visible ? "Ocultar HUD externo" : "Mostrar HUD externo";
+        HudToggleButtonLabel = visible ? "Ocultar medidor na tela" : "Mostrar medidor na tela";
     }
 
     private void UpdateIgnite40Telemetry(TelemetryFrame? frame)
@@ -258,10 +258,10 @@ public sealed partial class MainViewModel
         LiveP99Display = snap.P99FrametimeMs.HasValue ? $"{snap.P99FrametimeMs.Value:F2} ms" : "N/D";
         LiveFpsIsPreliminary = snap.IsPreliminary;
         LiveFpsSampleBadge = snap.SampleCount == 0
-            ? "0 quadros • N/D"
+            ? "Aguardando jogo abrir"
             : snap.IsPreliminary
-                ? $"{snap.SampleCount} quadros • PRELIMINAR (< 1000)"
-                : $"{snap.SampleCount} quadros • Estável";
+                ? $"{snap.SampleCount} quadros • Calibrando"
+                : $"{snap.SampleCount} quadros • Leitura estável";
         PresentMonStatusText = snap.StatusNote;
         UpdateHudFooterFromSnapshot(snap);
         SyncDoubleSeries(FpsFrametimeSparkline, snap.RecentFrametimesMs);
@@ -347,8 +347,8 @@ public sealed partial class MainViewModel
         }
         SaveIgnite40PreferencesQuiet();
         ShowToast(HudClickThrough
-            ? "HUD bloqueado em modo Click-Through (cliques passam através do HUD)."
-            : "HUD desbloqueado para arrastar com o mouse.");
+            ? "Medidor fixado na tela — seus cliques passam direto para o jogo."
+            : "Medidor destravado — arraste com o mouse para posicionar onde preferir.");
     }
 
     [RelayCommand]

@@ -30,10 +30,15 @@ public sealed class PresentMonLiveCaptureService : IDisposable
 {
     private const int MaxRingSamples = 2000;
     private const int SparklinePoints = 60;
+    private const long LiveFpsWindowMs = 800;
+    private const int MaxRecentWindowSamples = 300;
+    private const long LiveEmitIntervalMs = 180;
 
     private readonly object _sync = new();
     private readonly Queue<double> _presentedRing = new();
     private readonly Queue<double> _displayedRing = new();
+    private readonly Queue<(long TickMs, double IntervalMs)> _recentPresentedWindow = new();
+    private readonly Queue<(long TickMs, double IntervalMs)> _recentDisplayedWindow = new();
     private NativeEtwFpsSession? _nativeEtw;
 
     private Process? _process;
@@ -41,10 +46,12 @@ public sealed class PresentMonLiveCaptureService : IDisposable
     private Task? _readerTask;
     private int? _targetPid;
     private DateTime? _targetStartUtc;
-    private string _targetName = "Aguardando jogo DXGI/D3D";
+    private string _targetName = "Aguardando um jogo abrir";
     private string _swapChain = "N/D";
-    private string _statusNote = "Pronto para captura ETW nativa sem injeção, PresentMon ou importação CSV.";
+    private string _statusNote = "Pronto para medir FPS ao vivo em modo seguro ou importar arquivo de teste.";
     private long _lastEtwEmitMs;
+    private long _lastLiveFrameTickMs;
+    private bool _hasLiveFrames;
     private bool _disposed;
 
     public event EventHandler<LiveFpsSnapshot>? SnapshotUpdated;
@@ -76,7 +83,7 @@ public sealed class PresentMonLiveCaptureService : IDisposable
         return null;
     }
 
-    public LiveFpsSnapshot GetCurrentSnapshot()
+    public LiveFpsSnapshot GetCurrentSnapshot(long? nowTickMsOverride = null)
     {
         lock (_sync)
         {
@@ -93,15 +100,38 @@ public sealed class PresentMonLiveCaptureService : IDisposable
             var presMetrics = Ignite40Contracts.CalculateFramesV4(presentedArr);
             var dispMetrics = Ignite40Contracts.CalculateFramesV4(displayedArr);
 
+            // Fast sliding 0.8s window for instantaneous live FPS (drops from 144 -> 40 FPS show 40 FPS within <1s instead of 50s!)
+            long nowMs = nowTickMsOverride ?? Environment.TickCount64;
+            double? instantPresentedFps = presMetrics?.Fps;
+            double? instantDisplayedFps = dispMetrics?.Fps;
+
+            if (_hasLiveFrames && _recentPresentedWindow.Count > 0)
+            {
+                long referenceNow = Math.Max(nowMs, _lastLiveFrameTickMs);
+                PruneRecentWindow(_recentPresentedWindow, referenceNow, LiveFpsWindowMs);
+                double? fastFps = ComputeInstantFps(_recentPresentedWindow);
+                if (fastFps.HasValue)
+                    instantPresentedFps = fastFps.Value;
+            }
+
+            if (_hasLiveFrames && _recentDisplayedWindow.Count > 0)
+            {
+                long referenceNow = Math.Max(nowMs, _lastLiveFrameTickMs);
+                PruneRecentWindow(_recentDisplayedWindow, referenceNow, LiveFpsWindowMs);
+                double? fastDisp = ComputeInstantFps(_recentDisplayedWindow);
+                if (fastDisp.HasValue)
+                    instantDisplayedFps = fastDisp.Value;
+            }
+
             double[] spark = presentedArr.Length <= SparklinePoints
                 ? presentedArr
                 : presentedArr[^SparklinePoints..];
 
             string sourceLabel = etwRunning
-                ? "Windows ETW DXGI/D3D9 nativo (sem injeção)"
+                ? "Medidor ao vivo do Windows (modo seguro)"
                 : procRunning
-                    ? "PresentMon CLI/ETW (externo, sem injeção)"
-                    : (presentedArr.Length > 0 ? "Amostras carregadas (CSV/sessão)" : "Inativo");
+                    ? "PresentMon externo (modo seguro)"
+                    : (presentedArr.Length > 0 ? "Amostras carregadas" : "Inativo");
 
             return new LiveFpsSnapshot(
                 IsCapturing: running,
@@ -110,8 +140,8 @@ public sealed class PresentMonLiveCaptureService : IDisposable
                 TargetPid: _targetPid,
                 TargetProcessName: _targetName,
                 SwapChainLabel: _swapChain,
-                PresentedFps: presMetrics?.Fps,
-                DisplayedFps: dispMetrics?.Fps,
+                PresentedFps: instantPresentedFps,
+                DisplayedFps: instantDisplayedFps,
                 OnePercentLowFps: presMetrics?.OnePercentLowFps,
                 P99FrametimeMs: presMetrics?.P99Ms,
                 LatestFrametimeMs: presentedArr.Length > 0 ? presentedArr[^1] : null,
@@ -135,7 +165,10 @@ public sealed class PresentMonLiveCaptureService : IDisposable
         {
             _presentedRing.Clear();
             _displayedRing.Clear();
-            _targetName = string.IsNullOrWhiteSpace(targetProcessName) ? "Sessão CSV" : targetProcessName;
+            _recentPresentedWindow.Clear();
+            _recentDisplayedWindow.Clear();
+            _hasLiveFrames = false;
+            _targetName = string.IsNullOrWhiteSpace(targetProcessName) ? "Sessão de teste" : targetProcessName;
             _swapChain = swapChain;
 
             foreach (double ms in presentedMs)
@@ -173,9 +206,12 @@ public sealed class PresentMonLiveCaptureService : IDisposable
         {
             _presentedRing.Clear();
             _displayedRing.Clear();
+            _recentPresentedWindow.Clear();
+            _recentDisplayedWindow.Clear();
+            _hasLiveFrames = false;
             _targetPid = targetPid;
-            _targetName = targetPid.HasValue ? $"PID {targetPid.Value}" : "Auto (janela em foco)";
-            _swapChain = "ETW/DXGI Nativo";
+            _targetName = targetPid.HasValue ? $"Jogo #{targetPid.Value}" : "Automático (janela do jogo)";
+            _swapChain = "Modo seguro";
             _lastEtwEmitMs = 0;
         }
 
@@ -198,29 +234,43 @@ public sealed class PresentMonLiveCaptureService : IDisposable
         return (false, msg);
     }
 
-    private void OnNativeEtwFrameInterval(int pid, string processName, double intervalMs, bool isDirectDxgiOrD3d9)
+    private void OnNativeEtwFrameInterval(int pid, string processName, double intervalMs, bool isDirectDxgiOrD3d9) =>
+        IngestLiveFrameSample(pid, processName, intervalMs, isDirectDxgiOrD3d9, tickMsOverride: null);
+
+    /// <summary>
+    /// Ingests a live frame interval into both the 2,000-frame statistical buffer (1% Low / P99)
+    /// and the fast 800 ms sliding window used for instantaneous live FPS responsiveness.
+    /// </summary>
+    public void IngestLiveFrameSample(int pid, string processName, double intervalMs, bool isDirectDxgiOrD3d9, long? tickMsOverride = null)
     {
+        if (!double.IsFinite(intervalMs) || intervalMs <= 0) return;
         bool emit = false;
+        long nowMs = tickMsOverride ?? Environment.TickCount64;
+
         lock (_sync)
         {
             if (_targetPid != pid)
             {
                 _presentedRing.Clear();
                 _displayedRing.Clear();
+                _recentPresentedWindow.Clear();
+                _recentDisplayedWindow.Clear();
                 _targetPid = pid;
                 _targetName = processName;
-                _swapChain = isDirectDxgiOrD3d9 ? "ETW/DXGI-D3D9" : "ETW/DWM";
+                _swapChain = isDirectDxgiOrD3d9 ? "Direto" : "Janela";
             }
 
             EnqueueCapped(_presentedRing, intervalMs);
+            EnqueueRecentWindow(_recentPresentedWindow, nowMs, intervalMs);
+            _hasLiveFrames = true;
+            _lastLiveFrameTickMs = nowMs;
             // H-06 fix (AC83-AC85): NEVER duplicate PresentStart into _displayedRing; DisplayedFps stays honestly N/D unless real display-flip timestamps are captured!
 
             _statusNote = _presentedRing.Count < 1000
-                ? $"Capturando ETW nativo (sem injeção): {_targetName} ({_presentedRing.Count} quadros • preliminar)."
-                : $"Capturando ETW nativo (sem injeção): {_targetName} ({_presentedRing.Count} quadros).";
+                ? $"Medindo {_targetName} ao vivo ({_presentedRing.Count} quadros • calibrando estatísticas)."
+                : $"Medindo {_targetName} ao vivo ({_presentedRing.Count} quadros • estável).";
 
-            long nowMs = Environment.TickCount64;
-            if (nowMs - _lastEtwEmitMs >= 350)
+            if (nowMs - _lastEtwEmitMs >= LiveEmitIntervalMs)
             {
                 _lastEtwEmitMs = nowMs;
                 emit = true;
@@ -229,7 +279,7 @@ public sealed class PresentMonLiveCaptureService : IDisposable
 
         if (emit)
         {
-            SnapshotUpdated?.Invoke(this, GetCurrentSnapshot());
+            SnapshotUpdated?.Invoke(this, GetCurrentSnapshot(nowMs));
         }
     }
 
@@ -412,7 +462,11 @@ public sealed class PresentMonLiveCaptureService : IDisposable
                         double.TryParse(cols[msBetweenPresentsIdx], NumberStyles.Float, CultureInfo.InvariantCulture, out double presMs) &&
                         double.IsFinite(presMs) && presMs > 0)
                     {
+                        long sampleTick = Environment.TickCount64;
                         EnqueueCapped(_presentedRing, presMs);
+                        EnqueueRecentWindow(_recentPresentedWindow, sampleTick, presMs);
+                        _hasLiveFrames = true;
+                        _lastLiveFrameTickMs = sampleTick;
                         added = true;
                     }
 
@@ -420,16 +474,18 @@ public sealed class PresentMonLiveCaptureService : IDisposable
                         double.TryParse(cols[msBetweenDisplayIdx], NumberStyles.Float, CultureInfo.InvariantCulture, out double dispMs) &&
                         double.IsFinite(dispMs) && dispMs > 0)
                     {
+                        long sampleTick = Environment.TickCount64;
                         EnqueueCapped(_displayedRing, dispMs);
+                        EnqueueRecentWindow(_recentDisplayedWindow, sampleTick, dispMs);
                     }
                 }
 
-                // Coalesce UI/HUD updates to at most ~2 Hz to keep overhead minimal
+                // Coalesce UI/HUD updates to ~5.5 Hz for snappy real-time FPS responsiveness with minimal CPU
                 long nowMs = Environment.TickCount64;
-                if (added && nowMs - lastEmitMs >= 500)
+                if (added && nowMs - lastEmitMs >= LiveEmitIntervalMs)
                 {
                     lastEmitMs = nowMs;
-                    SnapshotUpdated?.Invoke(this, GetCurrentSnapshot());
+                    SnapshotUpdated?.Invoke(this, GetCurrentSnapshot(nowMs));
                 }
             }
         }
@@ -448,6 +504,39 @@ public sealed class PresentMonLiveCaptureService : IDisposable
     {
         if (queue.Count >= MaxRingSamples) queue.Dequeue();
         queue.Enqueue(val);
+    }
+
+    private static void EnqueueRecentWindow(Queue<(long TickMs, double IntervalMs)> window, long tickMs, double intervalMs)
+    {
+        window.Enqueue((tickMs, intervalMs));
+        PruneRecentWindow(window, tickMs, LiveFpsWindowMs);
+    }
+
+    private static void PruneRecentWindow(Queue<(long TickMs, double IntervalMs)> window, long nowTickMs, long maxAgeMs)
+    {
+        while (window.Count > MaxRecentWindowSamples)
+            window.Dequeue();
+
+        // Keep at least 3 recent frames so low FPS (e.g. 10-40 FPS) stays smooth without collapsing to N/D
+        while (window.Count > 3 && nowTickMs - window.Peek().TickMs > maxAgeMs)
+            window.Dequeue();
+    }
+
+    private static double? ComputeInstantFps(Queue<(long TickMs, double IntervalMs)> window)
+    {
+        if (window.Count == 0) return null;
+        double sum = 0;
+        int n = 0;
+        foreach (var (_, ms) in window)
+        {
+            if (double.IsFinite(ms) && ms > 0)
+            {
+                sum += ms;
+                n++;
+            }
+        }
+        if (n == 0 || sum <= 0) return null;
+        return Math.Round(1000.0 * n / sum, 1);
     }
 
     public void Dispose()

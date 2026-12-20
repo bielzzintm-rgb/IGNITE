@@ -1,5 +1,24 @@
 # CHANGELOG — IGNITE (anteriormente NEXCORE)
 
+## [6.0.2-dev] — 2026-12-20 (Debloat 1-Clique, FPS Instantâneo, Energia/Suspensão, Servidor de Drivers e Linguagem Simples)
+
+### Melhorias e Correções
+- **Medidor de FPS instantâneo (correção do atraso ao cair para 40 FPS):**
+  - Adicionada janela deslizante rápida de 800 ms em `PresentMonLiveCaptureService` para o FPS em tempo real (antes fazia média de 2.000 quadros, levando até 50 s para refletir 40 FPS) + redução do intervalo de atualização para 180 ms e buffer ETW de 16 KB. Estatísticas de Mínimo fluido (1% Low) e Picos de atraso (P99) preservam a janela estatística completa.
+- **Debloat funcional + Pré-debloat Recomendado em 1 clique + integração em Desempenho:**
+  - Habilitados 14 serviços opcionais auditados, seguros e reversíveis na política central (`catalog/service_selection_policy.json` + `OptionalServicesDebloatService`), mantendo Defender, Windows Update, Firewall, Rede, Áudio, Bluetooth, Biometria, Store, Xbox e Anti-cheat permanentemente protegidos.
+  - Adicionado botão **Pré-debloat Recomendado** (marca automaticamente serviços opcionais sem uso, inicialização extra do usuário e arquivos temporários antigos, sempre exigindo confirmação antes de aplicar) e limpeza efetiva de temporários confirmados no checklist.
+  - **Debloat e limpeza** integrado organizadamente como sub-aba dentro de **Desempenho** (preservando navegação e todos os testes).
+- **Conferência de Energia, Suspensão e velocidade de resposta:**
+  - Corrigido o GUID real do Windows para `PERFEPP` (`36687f9e-e3a5-4dbf-b1dc-15eb381c6863`, verificado via `powercfg /qh`) em `PowerPlanService` e `NativeCpuBoostService`.
+  - Adicionada leitura real dos tempos de **Suspensão automática** e **Hibernação automática** (`SUB_SLEEP` / `STANDBYIDLE` / `HIBERNATEIDLE`).
+  - Reduzido o aquecimento inicial da telemetria de 1.000 ms para 250 ms e intervalo ativo para 850 ms.
+- **Servidor independente de drivers ativo no GitHub Releases:**
+  - Configurado `config/driver_catalog.json` apontando para `https://github.com/bielzzintm-rgb/IGNITE/releases/latest/download/driver_manifest.json` com chave pública ECDSA P-256 dedicada (separada da atualização do app), redirecionamento HTTPS validado contra allowlist e 0 chamadas automáticas ao Windows Update.
+- **Linguagem amigável em português claro:**
+  - Substituídos códigos internos e jargões intimidadores (`P99 MS`, `1% LOW`, `CLICK-THROUGH`, `OP01/02/03`, `CAS`, `readback`, `HKCU\Run`, `WPR/ETW`, `AboveNormal/BelowNormal/EcoQoS`, `DISM /CheckHealth`) por explicações simples em todo o HUD, telas principais e janelas de confirmação.
+- **Validação:** `160/160` testes xUnit PASS, `100/100` ciclos `--stress-optimize-100` PASS (`p95 = 1,54 ms`), `FORBIDDEN_DRIVERS=0`, `Ignite.AdminBroker v6.0.2`.
+
 ## [6.0.1-dev] — 2026-12-19 (Qualidade, Estabilidade, Segurança e Auditoria Integral)
 
 ### Correções Críticas e Estruturais (`B01`–`B08` + 13 Achados da Auditoria Independente)

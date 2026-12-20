@@ -118,42 +118,90 @@ public sealed class OptionalServicesDebloatService
 
     public static readonly IReadOnlyList<OptionalServiceCuratedEntry> ConservativeAllowlist =
     [
-        new("RetailDemo", "Serviço de Demonstração de Loja (RetailDemo)", ServiceDisabled, "R2",
-            "Exclusivo para PCs de mostruário em lojas físicas; sem função em desktops/notebooks domésticos.",
-            "Desativa o modo de demonstração de varejo do Windows.",
-            "Modo de Demonstração de Loja",
-            "Microsoft Win32 Service Configuration + auditoria conservadora de serviços opcionais (v5.5)",
-            "Reduz atividade residual em segundo plano se estiver em Automático; sem garantia de ganho de FPS."),
-        new("MapsBroker", "Gerenciador de Mapas Baixados (MapsBroker)", ServiceDemandStart, "R1",
-            "Mantém atualização automática de mapas offline do aplicativo Mapas do Windows; seguro mudar de Automático para Manual quando mapas offline não são usados.",
-            "Atualizações em segundo plano de mapas offline passam a ocorrer somente sob demanda ao abrir o app Mapas.",
+        new("RetailDemo", "Modo de demonstração de loja", ServiceDisabled, "R2",
+            "Usado apenas em computadores expostos em vitrines de lojas; não tem função em PCs domésticos.",
+            "Desativa o modo de mostruário de loja do Windows.",
+            "Demonstração de loja",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita inicialização de recurso de vitrine; totalmente reversível."),
+        new("RemoteRegistry", "Acesso remoto ao Registro pela rede", ServiceDisabled, "R2",
+            "Permite que outros computadores alterem configurações internas pela rede; desnecessário em casa e mais seguro desativado.",
+            "Bloqueia edição remota de configurações pela rede local.",
+            "Administração remota do Registro",
+            "Boas práticas de segurança Microsoft",
+            "Aumenta a segurança do computador sem impactar jogos ou programas."),
+        new("WalletService", "Carteira legada da Microsoft", ServiceDisabled, "R2",
+            "Serviço antigo de carteira digital que não é mais utilizado na maioria dos computadores.",
+            "Desativa o serviço legado da Carteira Microsoft (pode ser restaurado em 1 clique).",
+            "Carteira Microsoft antiga",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Remove serviço opcional sem uso; totalmente reversível."),
+        new("SCardSvr", "Leitor de cartão inteligente (Smart Card)", ServiceDisabled, "R2",
+            "Usado apenas para leitores corporativos de crachá/cartão inteligente; desnecessário em PCs comuns e gamers.",
+            "Desativa o suporte a leitores físicos de cartão inteligente corporativo.",
+            "Cartões inteligentes corporativos",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Mantém o sistema mais enxuto quando não há leitor de cartão inteligente."),
+        new("ScDeviceEnum", "Detecção de leitor de cartão inteligente", ServiceDisabled, "R2",
+            "Detecta leitores de cartão inteligente corporativos conectados ao computador.",
+            "Desativa a detecção automática de leitores de cartão inteligente.",
+            "Leitores de cartão inteligente",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Complementa a limpeza de recursos corporativos não utilizados."),
+        new("WpcMonSvc", "Controles dos Pais (Microsoft Family)", ServiceDisabled, "R2",
+            "Monitoramento de controle parental do Windows; pode ser desativado com segurança em PCs sem restrição infantil.",
+            "Desativa o monitoramento local de Controle dos Pais.",
+            "Controles dos Pais do Windows",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Reduz serviços opcionais sem uso em PCs de uso individual."),
+        new("workfolderssvc", "Pastas de Trabalho corporativas", ServiceDisabled, "R2",
+            "Sincroniza pastas de servidores de empresas; não é usado em computadores domésticos.",
+            "Desativa a sincronização de Pastas de Trabalho corporativas.",
+            "Pastas de Trabalho (empresas)",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Remove recurso corporativo sem uso; totalmente reversível."),
+        new("MapsBroker", "Atualização de Mapas Offline", ServiceDemandStart, "R1",
+            "Baixa atualizações de mapas offline em segundo plano; seguro deixar em Manual quando você não usa o app Mapas offline.",
+            "Mapas offline passam a atualizar apenas quando você abrir o aplicativo Mapas.",
             "Mapas Offline do Windows",
-            "Microsoft Win32 Service Configuration + revisão conservadora (Automático -> Manual)",
-            "Evita inicialização automática em segundo plano; sem garantia de ganho de FPS."),
-        new("Fax", "Serviço de Fax (Fax)", ServiceDemandStart, "R1",
-            "Permite envio/recebimento de fax por modem; seguro em Manual quando não há dispositivo de fax instalado.",
-            "Serviço de fax inicia somente sob demanda em vez de no boot.",
-            "Fax e Scanner do Windows",
-            "Microsoft Win32 Service Configuration + revisão conservadora",
-            "Evita serviço automático sem hardware de fax; sem garantia de ganho de FPS."),
-        new("RemoteRegistry", "Registro Remoto (RemoteRegistry)", ServiceDisabled, "R2",
-            "Permite edição remota do Registro do Windows pela rede; desnecessário em PCs domésticos/gaming e endurece superfície de ataque.",
-            "Impede administração remota do Registro a partir de outros computadores na rede.",
-            "Administração Remota do Registro",
-            "Microsoft Security Baseline + Win32 SCM",
-            "Melhoria de higiene e redução de superfície sem impacto em jogos."),
-        new("WalletService", "Serviço de Carteira (WalletService)", ServiceDemandStart, "R1",
-            "Serviço legado da Carteira Microsoft; seguro em Manual quando está configurado em Automático sem uso.",
-            "Inicia apenas se algum aplicativo legado requisitar a Carteira Microsoft.",
-            "Microsoft Wallet (legado)",
-            "Microsoft Win32 Service Configuration + revisão conservadora",
-            "Evita inicialização automática desnecessária; sem garantia de ganho de FPS."),
-        new("PhoneSvc", "Serviço de Telefone (PhoneSvc)", ServiceDemandStart, "R1",
-            "Gerencia estado de telefonia/vínculo telefônico; seguro mudar de Automático para Manual quando o recurso não está em uso.",
-            "Inicia sob demanda quando um app de telefonia/vínculo solicitar.",
-            "Telefonia / Vínculo com Celular",
-            "Microsoft Win32 Service Configuration + revisão conservadora",
-            "Evita inicialização automática ociosa; sem garantia de ganho de FPS.")
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita atividade em segundo plano ao ligar o computador."),
+        new("Fax", "Serviço de Fax do Windows", ServiceDemandStart, "R1",
+            "Serve apenas para enviar ou receber fax por modem telefônico; seguro deixar em Manual.",
+            "Inicia somente se você abrir o recurso de Fax.",
+            "Fax do Windows",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita carregar serviço antigo de fax ao iniciar."),
+        new("PhoneSvc", "Integração de telefonia / celular", ServiceDemandStart, "R1",
+            "Gerencia chamadas e vínculo telefônico no Windows; seguro deixar em Manual quando não usa celular vinculado.",
+            "Inicia automaticamente sob demanda se você abrir o app Vincular ao Celular.",
+            "Vincular ao Celular / Telefonia",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita inicialização automática ociosa."),
+        new("WMPNetworkSvc", "Compartilhamento do Windows Media Player", ServiceDemandStart, "R1",
+            "Compartilha músicas e vídeos do antigo Windows Media Player pela rede local.",
+            "Compartilhamento de mídia do Media Player passa a iniciar apenas sob demanda.",
+            "Windows Media Player em rede",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita atividade de rede desnecessária em segundo plano."),
+        new("icssvc", "Hotspot móvel (rotear internet do PC)", ServiceDemandStart, "R1",
+            "Permite compartilhar a internet do computador com outros aparelhos; seguro manter em Manual.",
+            "O Hotspot móvel continua funcionando normalmente quando você ativá-lo manualmente.",
+            "Hotspot móvel do Windows",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Inicia apenas quando você realmente ativar o Hotspot."),
+        new("WiaRpc", "Eventos de scanner antigo", ServiceDemandStart, "R1",
+            "Escuta botões físicos de scanners conectados; seguro manter em Manual quando não há scanner conectado.",
+            "Scanners continuam funcionando sob demanda ao abrir o aplicativo de digitalização.",
+            "Botões físicos de scanner",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita serviço aguardando scanner sem necessidade."),
+        new("SEMgrSvc", "Pagamentos e NFC do Windows", ServiceDemandStart, "R1",
+            "Gerencia leitores de aproximação NFC e pagamentos integrados; raro em PCs desktop.",
+            "Pagamentos por aproximação NFC passam a iniciar apenas sob demanda.",
+            "NFC e Pagamentos",
+            "Auditoria segura de serviços opcionais do Windows",
+            "Evita inicialização automática em PCs sem leitor NFC.")
     ];
 
     [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
@@ -387,10 +435,10 @@ public sealed class OptionalServicesDebloatService
                         else if (!policyAuthorized)
                         {
                             bucket = ServiceInventoryBucket.ContextOnly;
-                            bucketLabel = "Não homologado";
+                            bucketLabel = "Somente consulta";
                             proposedLabel = "Manter";
                             proposedStart = -1;
-                            reason = "Aguardando homologação na política central (catalog/service_selection_policy.json: default_services_write_allowlist=[]); exibido somente para consulta.";
+                            reason = "Serviço mantido apenas para consulta pela política de segurança do IGNITE.";
                         }
                         else if (model.IsEligible)
                         {
@@ -399,8 +447,8 @@ public sealed class OptionalServicesDebloatService
                             selectable = true;
                             proposedStart = curated.ProposedStartType;
                             proposedLabel = curated.ProposedStartType == ServiceDisabled ? "Desativar" : "Manual";
-                            riskLabel = curated.ProposedStartType == ServiceDisabled ? "Atenção: mudança importante" : "Alteração reversível";
-                            reason = $"Elegível para mudar de {startLabel} para {proposedLabel} com cópia de segurança.";
+                            riskLabel = curated.ProposedStartType == ServiceDisabled ? "Mudança reversível" : "Ajuste leve";
+                            reason = $"Pode ser alterado de {startLabel} para {proposedLabel} com cópia de segurança para restaurar quando quiser.";
                         }
                         else
                         {

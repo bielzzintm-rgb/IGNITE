@@ -1,14 +1,18 @@
 {
-  "configured": false,
-  "manifest_url": null,
-  "dedicated_public_key_pem": "",
+  "configured": true,
+  "manifest_url": "https://github.com/bielzzintm-rgb/IGNITE/releases/latest/download/driver_manifest.json",
+  "dedicated_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE7wC3IbW2d8aKnFVpC8MNNe4AEHzA\ncWAhZIdLQnwCAkhgx7/RjsWmuxtlECeoSb7GZNppf7nhLR5CFioAiQSS5g==\n-----END PUBLIC KEY-----",
   "allowed_hosts": [
     "github.com",
     "objects.githubusercontent.com",
     "release-assets.githubusercontent.com",
     "raw.githubusercontent.com",
+    "downloadmirror.intel.com",
+    "drivers.amd.com",
+    "us.download.nvidia.com",
+    "download.nvidia.com",
     "downloads.dell.com"
   ],
   "wua_enabled_by_default": false,
-  "notes": "Catálogo independente de drivers IGNITE (chave dedicada separada do updater do app). Enquanto configured=false, a rota padrão exibe 'Servidor ainda não configurado' e mantém inventário PnP offline + importação local INF/CAT sem consultar Windows Update."
+  "notes": "Servidor independente de drivers do IGNITE hospedado no GitHub Releases com assinatura digital própria (separada da atualização do aplicativo). Nunca recorre ao Windows Update automaticamente."
 }

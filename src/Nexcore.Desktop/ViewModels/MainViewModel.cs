@@ -477,8 +477,8 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             ? $"Dados migrados para {BrandMigrationService.GetIgniteDataDirectory()} (pasta legada NEXCORE preservada)."
             : $"Diretório de dados IGNITE ativo em {BrandMigrationService.GetIgniteDataDirectory()}.";
 
-        string elevLabel = inv.IsElevated ? "Elevado (sessão herdada)" : "Usuário padrão (asInvoker)";
-        FooterStatusText = $"Alterações requerem prévia, compatibilidade e confirmação.  •  IGNITE v6.0.1-dev  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
+        string elevLabel = inv.IsElevated ? "Administrador" : "Usuário padrão";
+        FooterStatusText = $"Nenhuma alteração acontece sem sua confirmação.  •  IGNITE v6.0.2  •  {inv.OsCaption} (Build {inv.OsBuild})  •  {elevLabel}";
         RefreshAdvancedCapabilitySummary();
     }
 
@@ -516,8 +516,9 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             SubTabs.Add(new SubTabVm(s.Id, s.Title, s.Id == screenId));
         }
 
+        var activeArea = NavigationRegistry.GetArea(areaId);
         var descriptor = NavigationRegistry.GetScreen(screenId);
-        BreadcrumbText = $"{descriptor.AreaTitle} / {descriptor.Title}";
+        BreadcrumbText = $"{activeArea.Title} / {descriptor.Title}";
         ScreenTitle = descriptor.Title;
         ScreenSubtitle = descriptor.Subtitle;
         PrimaryActionLabel = descriptor.PrimaryActionLabel;
@@ -577,7 +578,12 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
     private void SelectScreen(string screenId)
     {
         var desc = NavigationRegistry.GetScreen(screenId);
-        BuildNavigation(desc.AreaId, desc.Id);
+        // Stay inside the current area (e.g., Desempenho > Debloat e limpeza) when the screen belongs to it
+        var curArea = NavigationRegistry.GetArea(CurrentAreaId);
+        string targetAreaId = curArea.ScreenIds.Contains(desc.Id, StringComparer.OrdinalIgnoreCase)
+            ? curArea.Id
+            : desc.AreaId;
+        BuildNavigation(targetAreaId, desc.Id);
         SearchQuery = string.Empty;
         IsSearchDropdownOpen = false;
     }
@@ -838,16 +844,16 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             LoaderIsIndeterminate = true;
             LoaderPercent = 0;
             LoaderPercentLabel = "Descobrindo...";
-            LoaderPhaseBadge = "OP01 • Descoberta (somente leitura)";
-            LoaderStepTitle = "Analisando estado do sistema";
-            LoaderSubtask = "Coletando diagnóstico somente leitura antes de montar o plano...";
-            LoaderUnitsLabel = "Unidades: calculando escopo...";
+            LoaderPhaseBadge = "Análise (somente leitura)";
+            LoaderStepTitle = "Analisando seu computador";
+            LoaderSubtask = "Verificando opções seguras antes de montar o plano...";
+            LoaderUnitsLabel = "Etapas: verificando itens...";
             LoaderCanCancel = true;
             LoaderCompletedItems.Clear();
 
             var outcome = await _orchestrator.RunAsync(
                 "optimize.preview",
-                "Otimizar agora • Análise OP01",
+                "Analisar otimizações seguras",
                 "guided_optimize",
                 isHeavyOperation: true,
                 canCancelSafely: true,
@@ -875,7 +881,7 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
                             foreach (var e in prepared.ExcludedOrBlockedUnits) PlanExcludedUnits.Add(e);
 
                             PlanPreviewSummary = prepared.Summary;
-                            PlanPreviewHash = $"SHA-256 congelado: {prepared.PlanHash[..Math.Min(16, prepared.PlanHash.Length)]}…";
+                            PlanPreviewHash = "Verificado • pronto para confirmar";
 
                             IsLoaderModalOpen = false;
                             IsPlanPreviewModalOpen = true;
@@ -975,15 +981,15 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
             LoaderIsIndeterminate = false;
             LoaderPercent = 0;
             LoaderPercentLabel = "0%";
-            LoaderPhaseBadge = "OP02 • Execução controlada";
-            LoaderStepTitle = "Iniciando execução controlada";
-            LoaderSubtask = "Validando hash congelado do plano antes de executar...";
+            LoaderPhaseBadge = "Aplicando ajustes seguros";
+            LoaderStepTitle = "Aplicando otimizações";
+            LoaderSubtask = "Criando cópia de segurança antes de aplicar cada ajuste...";
             LoaderCanCancel = true;
             LoaderCompletedItems.Clear();
 
             var outcome = await _orchestrator.RunAsync(
                 "optimize.execute",
-                "Otimizar agora • Execução OP02",
+                "Aplicar otimizações confirmadas",
                 "guided_optimize",
                 isHeavyOperation: true,
                 canCancelSafely: true,
@@ -1187,7 +1193,15 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
     private void PopulateReportModal(GuidedOptimizationReport report)
     {
         ReportExecutiveSummary = report.ExecutiveSummary;
-        ReportMetaLine = $"Estado: {report.TerminalState}  •  Plano SHA-256: {report.PlanHash[..Math.Min(16, report.PlanHash.Length)]}…  •  Snapshot: {report.SnapshotId ?? "N/D"}  •  Duração: {report.Duration.TotalSeconds:F1}s";
+        string stateLabel = report.TerminalState switch
+        {
+            FlowPhaseState.Done => "Concluído",
+            FlowPhaseState.Partial => "Parcial",
+            FlowPhaseState.Blocked => "Bloqueado por segurança",
+            FlowPhaseState.Cancelled => "Cancelado",
+            _ => "Finalizado"
+        };
+        ReportMetaLine = $"Resultado: {stateLabel}  •  Cópia de segurança: {(string.IsNullOrWhiteSpace(report.SnapshotId) ? "Nenhuma mudança" : "Salva")}  •  Tempo: {report.Duration.TotalSeconds:F1}s";
         ReportRebootLine = report.RebootRequiredItems.Count == 0
             ? "Nenhuma reinicialização do Windows é necessária."
             : $"{report.RebootRequiredItems.Count} item(ns) exigem reinicialização.";
@@ -1282,52 +1296,76 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
         var preview = DebloatChecklistService.BuildPlanPreview(_cachedDebloatItems, _debloatSelectedIds, _debloatManualExclusions);
         string itemsList = preview.SelectedItems.Count == 0
             ? "(Nenhum item selecionado)"
-            : string.Join("\n", preview.SelectedItems.Take(20).Select(i => $"• [{i.Risk}] {i.DisplayName} ({i.GroupName})"));
+            : string.Join("\n", preview.SelectedItems.Take(20).Select(i => $"• {i.DisplayName} ({i.GroupName})"));
 
         string body =
-            $"{preview.Summary}\n\n" +
-            $"Hash congelado do plano: {preview.PlanHash[..16]}…\n" +
-            $"Exclusões manuais preservadas: {preview.ManuallyExcludedCount}\n" +
-            $"Invalidação automática: qualquer mudança no inventário invalida este hash.\n\n" +
-            $"Itens selecionados:\n{itemsList}";
+            $"Itens prontos para revisão: {preview.SelectedItems.Count}\n" +
+            $"Itens que você desmarcou manualmente (preservados): {preview.ManuallyExcludedCount}\n\n" +
+            $"O que será feito:\n{itemsList}";
 
         if (preview.SelectedItems.Count == 0)
         {
-            OpenInfoModal("Revisão do Checklist de Debloat (DB02)", "R0 • Prévia", body);
+            OpenInfoModal("Revisar itens de Debloat e limpeza", "Somente visualização", body + "\n\nMarque os itens desejados ou clique em 'Pré-debloat Recomendado' acima.");
             return;
         }
 
         OpenConfirmModal(
-            "Revisão do Checklist de Debloat (DB02)",
-            preview.R2Count > 0 ? "R2 • Confirmação Explícita" : "R1 • Execução Reversível",
-            body + "\n\nApenas itens elegíveis de inicialização HKCU (reversível via CAS) e temporários confirmados (F11) serão aplicados; apps Win32/AppX abrem o desinstalador oficial individual.",
-            $"Confirmar plano ({preview.SelectedItems.Count})",
-            () =>
+            "Confirmar limpeza e ajustes",
+            preview.R2Count > 0 ? "Requer sua confirmação" : "Alteração reversível",
+            body + "\n\n• Programas de inicialização selecionados serão desativados com opção de reativar em 1 clique.\n• Arquivos temporários selecionados serão apagados com segurança (seus arquivos pessoais nunca são tocados).",
+            $"Confirmar e aplicar ({preview.SelectedItems.Count})",
+            async () =>
             {
-                int applied = 0;
+                int startupApplied = 0;
+                int tempDeleted = 0;
+                long reclaimedBytes = 0;
                 int delegated = 0;
-                foreach (var item in preview.SelectedItems)
+
+                await Task.Run(() =>
                 {
-                    if (item.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase))
+                    foreach (var item in preview.SelectedItems)
                     {
-                        var st = _cachedStartup.FirstOrDefault(s =>
-                            string.Equals(s.Name, item.DisplayName, StringComparison.OrdinalIgnoreCase) &&
-                            s.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase) &&
-                            !s.IsProtected);
-                        if (st is not null)
+                        if (item.GroupName.Contains("Inicialização", StringComparison.OrdinalIgnoreCase))
                         {
-                            var outcome = _actionExecutor.ExecuteStartupToggle(st.Name, enable: false, explicitUserConfirmed: true);
-                            if (outcome.Executed) applied++;
-                            RecordActionOutcomeUi(outcome);
+                            var st = _cachedStartup.FirstOrDefault(s =>
+                                string.Equals(s.Name, item.DisplayName, StringComparison.OrdinalIgnoreCase) &&
+                                s.Scope.Contains("HKCU", StringComparison.OrdinalIgnoreCase) &&
+                                !s.IsProtected);
+                            if (st is not null)
+                            {
+                                var outcome = _actionExecutor.ExecuteStartupToggle(st.Name, enable: false, explicitUserConfirmed: true);
+                                if (outcome.Executed) startupApplied++;
+                                continue;
+                            }
+                        }
+                        else if (item.Id.Equals("storage:temp.eligible", StringComparison.OrdinalIgnoreCase) && _cachedTempScan is not null)
+                        {
+                            var eligibleFiles = _cachedTempScan.Items.Where(f => f.IsEligible && !f.IsReparsePoint).ToList();
+                            string[] allowedRoots =
+                            [
+                                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "IGNITE", "temp"),
+                                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "NEXCORE", "temp"),
+                                Path.GetTempPath()
+                            ];
+                            var delOutcome = _storageCleanup.DeleteConfirmedFiles(eligibleFiles, allowedRoots);
+                            tempDeleted += delOutcome.DeletedCount;
+                            reclaimedBytes += delOutcome.ReclaimedBytes;
                             continue;
                         }
+                        delegated++;
                     }
-                    delegated++;
-                }
-                _cachedStartup = _startup.GetStartupItems();
-                RebuildDebloatChecklistRows();
-                ShowToast($"Plano Debloat processado: {applied} alteração(ões) HKCU verificada(s), {delegated} item(ns) mantido(s) para revisão individual em Aplicativos/Armazenamento.");
-                return Task.CompletedTask;
+                    _cachedStartup = _startup.GetStartupItems();
+                    _cachedTempScan = _storageCleanup.ScanEligibleTempFiles();
+                }).ConfigureAwait(false);
+
+                await InvokeUiSafeAsync(() =>
+                {
+                    _debloatSelectedIds.Remove("storage:temp.eligible");
+                    RebuildDebloatChecklistRows();
+                    RefreshActionLedger();
+                    double mb = reclaimedBytes / (1024.0 * 1024.0);
+                    ShowToast($"Limpeza concluída: {startupApplied} inicialização(ões) ajustada(s) e {tempDeleted} arquivo(s) temporário(s) removidos ({mb:F1} MB livres).");
+                }).ConfigureAwait(false);
             });
     }
 
@@ -1709,6 +1747,8 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
                         _cachedServices = _cachedServices.Count == 0 ? _services.GetServices() : _cachedServices;
                         _cachedTempScan ??= _storageCleanup.ScanEligibleTempFiles();
                         _cachedFeaturesTasks = _cachedFeaturesTasks.Count == 0 ? _debloat.InspectFeaturesAndTasksReadOnly() : _cachedFeaturesTasks;
+                        if (_fullServicesSnapshot is null)
+                            _fullServicesSnapshot = _optionalServices.InspectFullServicesInventory(_plainCatalog);
                         break;
                     case "DB01":
                         _cachedFeaturesTasks = _debloat.InspectFeaturesAndTasksReadOnly();
@@ -1746,8 +1786,9 @@ public sealed partial class MainViewModel : ObservableObject, IDisposable
                 if (screenId == "F07")
                 {
                     RebuildDebloatChecklistRows();
+                    if (_fullServicesSnapshot is not null)
+                        ApplyFullServicesSnapshotOnUi(_fullServicesSnapshot);
                     if (OptionalServiceRows.Count == 0) _ = InspectOptionalServicesPresetAsync();
-                    if (_fullServicesSnapshot is null) _ = InspectFullServicesInventoryAsync();
                 }
                 if (screenId == "F20")
                 {

@@ -43,15 +43,18 @@ public sealed class PowerPlanService
 {
     private const uint AccessScheme = 16;
 
-    // GUID_PROCESSOR_SETTINGS_SUBGROUP
+    // GUID_PROCESSOR_SETTINGS_SUBGROUP & GUID_SLEEP_SUBGROUP (verified via Windows powercfg /qh)
     private static readonly Guid SubProcessor = new("54533251-82be-4824-96c1-47b60b740d00");
-    // PROCTHROTTLEMIN, PROCTHROTTLEMAX, PERFEPP, PERFBOOSTMODE, CPMINCORES, CPMAXCORES
+    private static readonly Guid SubSleep = new("238c9fa8-0aad-41ed-83f4-97be242c8f20");
+    // PROCTHROTTLEMIN, PROCTHROTTLEMAX, PERFEPP (fixed real Windows GUID ...6863!), PERFBOOSTMODE, CPMINCORES, CPMAXCORES
     private static readonly Guid SettingProcMin = new("893dee8e-2bef-41e0-89c6-b55d0929964c");
     private static readonly Guid SettingProcMax = new("bc5038f7-23e0-4960-96da-33abaf5935ec");
-    private static readonly Guid SettingPerfEpp = new("36687f9e-e3a5-4dbf-b1dc-15eb381c50ef");
+    private static readonly Guid SettingPerfEpp = new("36687f9e-e3a5-4dbf-b1dc-15eb381c6863");
     private static readonly Guid SettingPerfBoost = new("be337238-0d82-4146-a960-4f3749d470c7");
     private static readonly Guid SettingCpMinCores = new("0cc5b647-c1df-4637-891a-dec35c318583");
     private static readonly Guid SettingCpMaxCores = new("ea062031-0e34-4ff1-9b6d-eb1059334028");
+    private static readonly Guid SettingStandbyIdle = new("29f6c1db-86da-48c5-9fdb-f2b67b1f44da");
+    private static readonly Guid SettingHibernateIdle = new("9d7815a6-7ee4-497e-8888-515a05f02364");
 
     [StructLayout(LayoutKind.Sequential)]
     private struct SYSTEM_POWER_STATUS
@@ -192,6 +195,8 @@ public sealed class PowerPlanService
         uint? perfBoost = activeGuid.HasValue ? ReadAcIndex(activeGuid.Value, SettingPerfBoost) : null;
         uint? cpMin = activeGuid.HasValue ? ReadAcIndex(activeGuid.Value, SettingCpMinCores) : null;
         uint? cpMax = activeGuid.HasValue ? ReadAcIndex(activeGuid.Value, SettingCpMaxCores) : null;
+        uint? standbyAcSec = activeGuid.HasValue ? ReadAcIndexInSubgroup(activeGuid.Value, SubSleep, SettingStandbyIdle) : null;
+        uint? hibernateAcSec = activeGuid.HasValue ? ReadAcIndexInSubgroup(activeGuid.Value, SubSleep, SettingHibernateIdle) : null;
 
         bool minSupported = procMin.HasValue;
         bool maxSupported = procMax.HasValue;
@@ -213,36 +218,37 @@ public sealed class PowerPlanService
 
         var gates = new List<PowerGateCheck>
         {
-            new("Fonte CA estável", isAc, isAc ? "Conectado à energia CA" : "Em bateria — aplicação CA bloqueada"),
-            new("Índices de energia suportados", minSupported && maxSupported,
-                $"PROCTHROTTLEMIN={(procMin.HasValue ? procMin + "%" : "N/D")}, PROCTHROTTLEMAX={(procMax.HasValue ? procMax + "%" : "N/D")}, PERFEPP={(perfEpp.HasValue ? perfEpp.Value.ToString() : "N/D")}"),
-            new("Sem conflito de otimizadores", !hasConflictingOptimizers,
-                hasConflictingOptimizers ? "Otimizador concorrente em execução" : "Nenhum otimizador concorrente detectado"),
-            new("Journal durável pronto", journalReady, journalReady ? "SQLite WAL + rollback CAS ativo" : "Journal indisponível"),
-            new("Limites térmicos/energia comprovados", false, "Leitura térmica de CPU requer provedor homologado sem driver de kernel inseguro"),
-            new("Homologação física Windows", physicalHomologated,
-                physicalHomologated ? "Homologado em hardware físico" : "Pendente (power_profiles.json: default=read_only, approved_profiles=[])")
+            new("Conectado na tomada", isAc, isAc ? "Conectado à energia elétrica" : "Na bateria — ajustes de desempenho máximo ficam bloqueados para economizar carga"),
+            new("Controles de energia disponíveis", minSupported && maxSupported,
+                $"Mínimo: {(procMin.HasValue ? procMin + "%" : "N/D")} • Máximo: {(procMax.HasValue ? procMax + "%" : "N/D")} • Preferência de desempenho: {(perfEpp.HasValue ? perfEpp.Value.ToString() : "N/D")}"),
+            new("Sem conflito com outros otimizadores", !hasConflictingOptimizers,
+                hasConflictingOptimizers ? "Outro otimizador ativo detectado no momento" : "Nenhum programa concorrente detectado"),
+            new("Histórico de restauração pronto", journalReady, journalReady ? "Cópia de segurança ativa para desfazer alterações" : "Histórico indisponível"),
+            new("Monitoramento de temperatura do processador", false, "Sem sensor oficial de temperatura do processador; o modo agressivo fica protegido"),
+            new("Status de liberação", physicalHomologated,
+                physicalHomologated ? "Liberado neste computador" : "Em modo de visualização — use CPU > Boost de fábrica para ajustes adaptativos seguros")
         };
 
         var previewRows = new List<PowerSettingRow>
         {
-            new("PROCTHROTTLEMIN", "Estado mínimo do processador (CA)", procMin.HasValue ? $"{procMin}%" : "N/D", "100%", minSupported ? "Suportado (prévia)" : "Índice indisponível"),
-            new("PROCTHROTTLEMAX", "Estado máximo do processador (CA)", procMax.HasValue ? $"{procMax}%" : "N/D", "100%", maxSupported ? "Suportado (prévia)" : "Índice indisponível"),
-            new("PERFEPP", "Preferência de energia / EPP (CA)", perfEpp.HasValue ? perfEpp.Value.ToString() : "N/D", "0", eppSupported ? "Suportado (prévia)" : "Não exposto nesta CPU"),
-            new("PERFBOOSTMODE", "Boost de fábrica", FormatBoostMode(perfBoost), "Preservar OEM", "Sem overclock físico ou MSR"),
-            new("DC_AND_PARKING", "Bateria (DC) e estacionamento", "Sem alteração", "Sem alteração", "Isolado em CPU / Estacionamento (CP01)")
+            new("PROCTHROTTLEMIN", "Desempenho mínimo do processador (na tomada)", procMin.HasValue ? $"{procMin}%" : "N/D", "100%", minSupported ? "Compatível" : "Indisponível"),
+            new("PROCTHROTTLEMAX", "Desempenho máximo do processador (na tomada)", procMax.HasValue ? $"{procMax}%" : "N/D", "100%", maxSupported ? "Compatível" : "Indisponível"),
+            new("PERFEPP", "Preferência de energia (0 = foco em desempenho)", perfEpp.HasValue ? perfEpp.Value.ToString() : "N/D", "0", eppSupported ? "Compatível" : "Não exposto neste processador"),
+            new("PERFBOOSTMODE", "Modo turbo de fábrica", FormatBoostMode(perfBoost), "Manter padrão de fábrica", "Sem overclock arriscado"),
+            new("STANDBYIDLE", "Suspensão automática (na tomada)", FormatSleepTimeout(standbyAcSec), "Preservada", $"Hibernação automática: {FormatSleepTimeout(hibernateAcSec)}"),
+            new("DC_AND_PARKING", "Uso na bateria e estacionamento de núcleos", "Sem alteração", "Sem alteração", "Ajustado separadamente em CPU > Estacionamento")
         };
 
         string maxSummary = approvedPreview is not null
-            ? "Prévia pronta para clonagem segura do plano ativo (somente CA; sem estacionamento)."
-            : "Ação candidata em modo somente leitura: prévia disponível, aplicação bloqueada até homologação física e limites comprovados (AC63/AC65).";
+            ? "Prévia pronta: cria uma cópia segura do plano atual (somente na tomada, preservando bateria e núcleos)."
+            : "Visualização pronta. O perfil Máximo desempenho exige sensor de temperatura válido; para uso diário, aplique os perfis seguros em CPU > Boost de fábrica.";
 
         // Fail-closed per catalog/power_profiles.json ("CPMAXCORES": "must support 100 or block")
         bool cpReady = isAc && oemPermits && cpMin.HasValue && cpMax.HasValue && cpMax.Value >= 100 &&
                        !hasConflictingOptimizers && journalReady && physicalHomologated;
         string cpSummary = cpMin.HasValue
-            ? $"Mínimo não estacionado atual: {cpMin}% | Máximo (CPMAXCORES): {(cpMax.HasValue ? cpMax + "%" : "N/D (bloqueia escrita)")} | Proposta de revisão: 100% (somente CA, ação candidata não aplicada automaticamente)."
-            : "Índice CPMINCORES não exposto no plano ativo; consulta por CPU Set permanece somente leitura.";
+            ? $"Núcleos sempre ativos hoje: {cpMin}% • Limite máximo: {(cpMax.HasValue ? cpMax + "%" : "N/D")} • Proposta: 100% na tomada (somente após sua confirmação)."
+            : "Este plano de energia não expõe o controle de estacionamento de núcleos; exibição apenas para acompanhamento.";
 
         return new PowerProfileDiagnostics(
             activeGuid,
@@ -274,11 +280,14 @@ public sealed class PowerPlanService
         catch { return false; }
     }
 
-    private static uint? ReadAcIndex(Guid schemeGuid, Guid settingGuid)
+    private static uint? ReadAcIndex(Guid schemeGuid, Guid settingGuid) =>
+        ReadAcIndexInSubgroup(schemeGuid, SubProcessor, settingGuid);
+
+    private static uint? ReadAcIndexInSubgroup(Guid schemeGuid, Guid subgroupGuid, Guid settingGuid)
     {
         try
         {
-            Guid sub = SubProcessor;
+            Guid sub = subgroupGuid;
             Guid setting = settingGuid;
             uint res = PowerReadACValueIndex(nint.Zero, ref schemeGuid, ref sub, ref setting, out uint val);
             return res == 0 ? val : null;
@@ -287,6 +296,18 @@ public sealed class PowerPlanService
         {
             return null;
         }
+    }
+
+    private static string FormatSleepTimeout(uint? seconds)
+    {
+        if (!seconds.HasValue) return "N/D";
+        if (seconds.Value == 0) return "Nunca";
+        if (seconds.Value < 60) return $"{seconds.Value} seg";
+        uint mins = seconds.Value / 60;
+        if (mins < 60) return $"{mins} min";
+        uint hrs = mins / 60;
+        uint rem = mins % 60;
+        return rem == 0 ? $"{hrs} h" : $"{hrs} h {rem} min";
     }
 
     private static string FormatBoostMode(uint? mode) => mode switch
